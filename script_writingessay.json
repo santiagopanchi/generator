@@ -1,0 +1,891 @@
+[
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d01"
+    },
+    "id": 1,
+    "role": 4,
+    "description": "Government investment in science education",
+    "text": "The government should invest more money in science education rather than other subjects to develop the country. To what extent do you agree or disagree with this statement?",
+    "keywords": [
+      "science",
+      "education",
+      "government",
+      "investment",
+      "STEM",
+      "curriculum",
+      "innovation",
+      "humanities",
+      "balanced",
+      "development",
+      "funding",
+      "creativity",
+      "skills",
+      "technology"
+    ],
+    "response": "Science education is undeniably vital for national development, yet the question of whether governments should invest in it exclusively over other subjects deserves careful consideration.\n\nOn one hand, investing in science produces engineers, researchers, and medical professionals who drive innovation and economic growth. Countries with strong STEM foundations have consistently outperformed others in technological advancement and global competitiveness. Science education equips students with critical thinking and problem-solving skills applicable across all industries.\n\nHowever, prioritising science at the expense of humanities, arts, and social sciences would be shortsighted. A well-rounded education nurtures creativity, cultural understanding, and communication skills essential in the modern workplace. Businesses increasingly seek graduates who combine technical knowledge with emotional intelligence and collaboration. Furthermore, disciplines like philosophy and history provide ethical frameworks necessary for responsible scientific application.\n\nA more balanced approach would be for governments to increase science funding while maintaining support for other subjects. Targeted scholarships, modern laboratory facilities, and industry partnerships can elevate science education without neglecting broader academic development.\n\nIn conclusion, while greater investment in science education is justified, it should complement rather than replace other disciplines. A diverse curriculum produces adaptable, innovative citizens capable of addressing complex global challenges. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d02"
+    },
+    "id": 2,
+    "role": 4,
+    "description": "Remote work and productivity",
+    "text": "Working from home has become increasingly common. Discuss the advantages and disadvantages of remote work for both employees and employers.",
+    "keywords": [
+      "remote",
+      "work",
+      "productivity",
+      "flexibility",
+      "commute",
+      "collaboration",
+      "work-life",
+      "costs",
+      "isolation",
+      "technology",
+      "employers",
+      "employees",
+      "balance"
+    ],
+    "response": "Remote work has transformed the modern workplace, offering both significant benefits and notable challenges for employees and employers alike.\n\nFor employees, the advantages include greater flexibility, elimination of commuting time and costs, and improved work-life balance. Many workers report higher productivity when freed from office distractions. Remote arrangements also allow people to live in more affordable areas and care for family members while working.\n\nEmployers benefit from reduced office expenses, access to a broader talent pool, and often higher employee satisfaction and retention. However, managing distributed teams requires strong communication tools and trust.\n\nOn the downside, remote work can lead to isolation, blurred boundaries between work and home, and difficulties in collaboration and innovation. Some employees struggle with motivation without in-person interaction. Employers face challenges in monitoring performance and maintaining company culture.\n\nIn conclusion, remote work offers substantial advantages but is not suitable for every role or person. A hybrid model, combining remote and office-based work, may offer the best balance for many organisations. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d03"
+    },
+    "id": 3,
+    "role": 4,
+    "description": "Social media and society",
+    "text": "Social media has changed how people communicate and obtain information. Do the benefits of social media outweigh the drawbacks?",
+    "keywords": [
+      "social",
+      "media",
+      "communication",
+      "information",
+      "connectivity",
+      "misinformation",
+      "privacy",
+      "mental",
+      "health",
+      "networks",
+      "addiction",
+      "awareness"
+    ],
+    "response": "Social media has revolutionised communication and information sharing, yet its impact remains deeply contested.\n\nThe benefits are considerable. Platforms enable instant connectivity across distances, helping families and friends stay in touch. Social media has amplified social movements, raised awareness of global issues, and given marginalised voices a platform. Businesses use it for marketing and customer engagement. Educational content and professional networks have expanded opportunities for learning and career development.\n\nHowever, the drawbacks are significant. Misinformation spreads rapidly, undermining trust in institutions. Privacy concerns and data exploitation have raised serious ethical questions. Studies link heavy social media use to anxiety, depression, and poor body image, especially among young people. Addiction and time-wasting are common complaints.\n\nWhether benefits outweigh drawbacks depends on usage patterns and platform design. Regulation, digital literacy, and mindful use can mitigate harms while preserving benefits. In conclusion, social media is a powerful tool that requires responsible engagement from users, companies, and policymakers alike. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d04"
+    },
+    "id": 4,
+    "role": 4,
+    "description": "Climate change responsibility",
+    "text": "Some people believe that individuals can do little to address climate change and that only governments and large organisations can make a real difference. To what extent do you agree or disagree?",
+    "keywords": [
+      "climate",
+      "change",
+      "individuals",
+      "governments",
+      "responsibility",
+      "emissions",
+      "policy",
+      "lifestyle",
+      "collective",
+      "sustainability"
+    ],
+    "response": "The question of whether individuals or institutions bear primary responsibility for addressing climate change is complex.\n\nGovernments and large organisations undoubtedly have the greatest impact. They set regulations, invest in renewable energy, and control industrial emissions. International agreements and corporate commitments are essential for systemic change. Without strong policy, individual efforts may seem insignificant.\n\nNevertheless, individual actions matter. Consumer choices influence markets; demand for sustainable products drives corporate change. Lifestyle changes, such as reducing car use, cutting meat consumption, and conserving energy, collectively reduce emissions. Public pressure has pushed governments and companies to act. Individual behaviour also shapes social norms, making sustainable living more acceptable.\n\nIn reality, both are necessary. Policy creates the framework within which individual choices become easier and more effective. Individuals, in turn, create political will for stronger policy. Neither alone is sufficient.\n\nIn conclusion, while governments and organisations must lead, individuals play a crucial role through consumption, advocacy, and voting. Collective action at all levels is required to address climate change. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d05"
+    },
+    "id": 5,
+    "role": 4,
+    "description": "Technology and employment",
+    "text": "Advances in technology and automation will lead to widespread job losses. Do you agree or disagree? What role should governments play in preparing for this future?",
+    "keywords": [
+      "technology",
+      "automation",
+      "jobs",
+      "employment",
+      "governments",
+      "retraining",
+      "education",
+      "innovation",
+      "displacement",
+      "skills"
+    ],
+    "response": "The impact of technology and automation on employment is one of the defining questions of our time.\n\nThere is no doubt that automation displaces some jobs. Routine tasks in manufacturing, retail, and administration are increasingly performed by machines. However, history suggests that technology also creates new roles. The rise of computers eliminated many clerical jobs but generated countless positions in software, design, and digital services. The net effect depends on the pace of change and the ability of workers to adapt.\n\nGovernments have a vital role to play. Investment in education and lifelong learning can help workers acquire skills for emerging industries. Social safety nets, including unemployment insurance and potential universal basic income, could cushion transitions. Policies that encourage innovation while supporting displaced workers may strike a balance.\n\nIn conclusion, automation will transform rather than simply destroy employment. The outcome depends on policy choices. Governments must invest in retraining, strengthen safety nets, and foster an environment where new jobs can emerge. With thoughtful preparation, societies can harness technology for broad benefit. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d06"
+    },
+    "id": 6,
+    "role": 4,
+    "description": "University education value",
+    "text": "A university degree is the best route to a successful career. To what extent do you agree or disagree?",
+    "keywords": [
+      "university",
+      "degree",
+      "career",
+      "success",
+      "vocational",
+      "skills",
+      "experience",
+      "opportunities",
+      "employers",
+      "alternatives"
+    ],
+    "response": "The value of a university degree for career success is widely debated in an era of rising tuition and diverse career paths.\n\nProponents argue that degrees signal knowledge, discipline, and analytical ability to employers. Graduates typically earn more over their lifetimes and have access to professional networks. University develops critical thinking and communication skills valued across industries. For fields like medicine, law, and engineering, formal qualification is essential.\n\nHowever, success is not guaranteed by a degree alone. Vocational training, apprenticeships, and self-directed learning can lead to rewarding careers in trades, technology, and creative fields. Some employers prioritise experience and portfolios over credentials. Student debt can burden graduates for years, and not all degrees lead to relevant employment.\n\nIn conclusion, a university degree remains valuable for many careers but is not the only or always the best route. Success depends on the field, individual goals, and the quality of education or training chosen. A balanced view recognises both academic and alternative pathways to fulfilling work. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d07"
+    },
+    "id": 7,
+    "role": 4,
+    "description": "Globalisation and local culture",
+    "text": "Globalisation has led to the loss of local cultures and traditions. To what extent do you agree or disagree?",
+    "keywords": [
+      "globalisation",
+      "culture",
+      "traditions",
+      "identity",
+      "diversity",
+      "exchange",
+      "homogenisation",
+      "preservation",
+      "language",
+      "heritage"
+    ],
+    "response": "Globalisation has profoundly affected cultures worldwide, though its impact is more nuanced than simple loss or preservation.\n\nCritics argue that global brands, media, and commerce spread a uniform culture, eroding local traditions. Languages disappear, traditional crafts decline, and local identities are overshadowed by global trends. Urbanisation and migration can weaken community ties and customs.\n\nHowever, globalisation also enables cultural exchange. People discover and adopt elements from other cultures while sharing their own. Technology helps preserve and promote minority languages and traditions to global audiences. Hybrid identities emerge, blending local and global influences. Tourism and interest in authenticity can revive interest in heritage.\n\nThe outcome depends on choices. Communities that actively preserve and teach traditions can sustain them alongside global engagement. Policies supporting local languages, arts, and cultural institutions matter. Education can foster pride in heritage while embracing diversity.\n\nIn conclusion, globalisation poses risks to local culture but also creates opportunities for exchange and preservation. With intentional effort, societies can maintain distinct identities while participating in a connected world. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d08"
+    },
+    "id": 8,
+    "role": 4,
+    "description": "Banning fast food near schools",
+    "text": "Some people argue that fast food restaurants should be banned from opening near schools to combat childhood obesity. Do you agree or disagree?",
+    "keywords": [
+      "fast",
+      "food",
+      "schools",
+      "obesity",
+      "children",
+      "health",
+      "ban",
+      "education",
+      "choice",
+      "regulation"
+    ],
+    "response": "Childhood obesity is a serious public health concern, and the proximity of fast food to schools is often cited as a contributing factor.\n\nSupporters of a ban argue that easy access to unhealthy food undermines efforts to teach children good nutrition. Schools promote healthy eating, yet nearby outlets offer cheap, high-calorie alternatives. Restricting placement could reduce temptation and support parental and educational efforts.\n\nOpponents counter that bans are overly paternalistic and unlikely to work. Children can obtain fast food elsewhere; families make the real decisions. Education and parental responsibility matter more than location. Businesses have a right to operate, and some families rely on affordable options.\n\nA middle ground might involve zoning that limits new outlets near schools while improving food education and cafeteria quality. Subsidising healthy options could make them more competitive. Addressing poverty and food deserts is also essential.\n\nIn conclusion, a ban alone is unlikely to solve obesity, but reducing unhealthy food proximity to schools, combined with education and broader policy, could support healthier choices for children. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d09"
+    },
+    "id": 9,
+    "role": 4,
+    "description": "Space exploration funding",
+    "text": "Governments spend billions on space exploration while many problems remain unsolved on Earth. Should space programmes be cut in favour of spending on terrestrial issues?",
+    "keywords": [
+      "space",
+      "exploration",
+      "funding",
+      "Earth",
+      "problems",
+      "technology",
+      "benefits",
+      "priorities",
+      "research",
+      "scientific"
+    ],
+    "response": "The tension between investing in space exploration and addressing earthly problems is a legitimate ethical and practical question.\n\nCritics argue that poverty, disease, climate change, and inequality demand resources. Space programmes consume billions that could fund healthcare, education, or environmental protection. Until basic needs are met, exploring other planets seems indulgent.\n\nSupporters point out that space research yields tangible benefits. Satellite technology enables weather forecasting, communications, and navigation. Medical and materials research in space has produced spin-off technologies. Exploration inspires young people to pursue science and engineering. Long-term, understanding space may be essential for humanity's survival.\n\nThe framing as either-or is misleading. Space budgets are a tiny fraction of government spending. The real question is balance. Modest investment in space can coexist with substantial spending on terrestrial priorities. International cooperation can share costs and benefits.\n\nIn conclusion, space exploration should not be abandoned, but neither should it take precedence over urgent human needs. A balanced approach that funds both space science and terrestrial priorities is both feasible and desirable. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d10"
+    },
+    "id": 10,
+    "role": 4,
+    "description": "Tourism and local communities",
+    "text": "Tourism brings economic benefits but often harms local cultures and the environment. Discuss both views and give your opinion.",
+    "keywords": [
+      "tourism",
+      "economy",
+      "culture",
+      "environment",
+      "locals",
+      "benefits",
+      "sustainable",
+      "community",
+      "preservation",
+      "sustainable"
+    ],
+    "response": "Tourism is a double-edged sword, offering economic opportunity while posing risks to local cultures and ecosystems.\n\nProponents emphasise job creation, infrastructure development, and revenue for local businesses. Many communities depend on tourism for livelihoods. It can fund conservation and heritage preservation when managed responsibly. Cultural exchange can foster understanding and pride in local traditions.\n\nCritics point to overcrowding, pollution, and strain on natural resources. Mass tourism can commodify culture, reducing traditions to performances for visitors. Property prices may rise, displacing residents. Fragile environments suffer from overuse and poor planning.\n\nThe key is sustainable tourism. Limits on visitor numbers, environmental fees, and community-led initiatives can spread benefits while reducing harm. Ecotourism and cultural tourism models prioritise preservation. Governments and operators must regulate and invest in infrastructure that protects both people and places.\n\nIn conclusion, tourism can support or undermine communities depending on how it is managed. With careful planning and regulation, the economic benefits can be realised while safeguarding culture and environment for future generations. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d11"
+    },
+    "id": 11,
+    "role": 4,
+    "description": "Advertising and consumer behaviour",
+    "text": "Advertising has too much influence on what people buy. To what extent do you agree or disagree?",
+    "keywords": [
+      "advertising",
+      "influence",
+      "consumers",
+      "choices",
+      "persuasion",
+      "awareness",
+      "brands",
+      "media",
+      "marketing",
+      "marketing"
+    ],
+    "response": "Advertising is ubiquitous in modern life, but its power over consumer behaviour is debated.\n\nThose who see strong influence argue that ads are designed by experts to create desire and bypass rational decision-making. Repeated exposure shapes preferences and norms. Children are especially vulnerable. Advertising drives overconsumption and debt, encouraging people to buy things they do not need.\n\nOthers contend that consumers are more sophisticated than this view suggests. People compare prices, read reviews, and make informed choices. Advertising provides information about products and services. In competitive markets, it helps new entrants reach customers. Many consumers are sceptical of claims and resistant to manipulation.\n\nThe truth likely lies between. Advertising undoubtedly influences behaviour, especially for impulse purchases and brand loyalty. Regulation, media literacy, and consumer awareness can mitigate excessive influence. Transparency about targeted advertising and data use is increasingly important.\n\nIn conclusion, advertising has significant but not unlimited influence. Responsible regulation and educated consumers can ensure that advertising informs rather than overwhelms decision-making. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d12"
+    },
+    "id": 12,
+    "role": 4,
+    "description": "Prison rehabilitation vs punishment",
+    "text": "Some people believe that prisons should focus on rehabilitating offenders rather than punishing them. To what extent do you agree or disagree?",
+    "keywords": [
+      "prison",
+      "rehabilitation",
+      "punishment",
+      "offenders",
+      "crime",
+      "reintegration",
+      "society",
+      "justice",
+      "recidivism",
+      "recidivism"
+    ],
+    "response": "The purpose of prison—rehabilitation or punishment—is a fundamental question of criminal justice.\n\nAdvocates of rehabilitation argue that the primary goal should be to prepare offenders for lawful life after release. Education, therapy, and vocational training reduce recidivism and benefit society. Punishment alone often breeds resentment and fails to address root causes of crime. Many offenders come from disadvantaged backgrounds; addressing those factors can break cycles of offending.\n\nSupporters of punishment emphasise that justice requires consequences for wrongdoing. Victims and the public deserve retribution. Some offenders pose ongoing risks and must be incapacitated. Rehabilitation programmes can be expensive and are not always successful.\n\nA balanced approach recognises both goals. Prison must hold offenders accountable and protect the public. At the same time, evidence suggests that rehabilitation programmes, when well-designed, reduce reoffending and save costs in the long term. Support for mental health and addiction is often essential.\n\nIn conclusion, rehabilitation and punishment need not be mutually exclusive. Prisons can impose consequences while offering opportunities for change. Evidence-based programmes that reduce recidivism serve both justice and public safety. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d13"
+    },
+    "id": 13,
+    "role": 4,
+    "description": "Single-sex vs co-educational schools",
+    "text": "Some people believe that single-sex schools provide a better education than co-educational schools. Discuss both views and give your opinion.",
+    "keywords": [
+      "schools",
+      "single-sex",
+      "co-educational",
+      "education",
+      "academic",
+      "social",
+      "environment",
+      "students",
+      "performance",
+      "academic"
+    ],
+    "response": "The debate between single-sex and co-educational schooling involves academic, social, and practical considerations.\n\nSupporters of single-sex education argue that it removes distractions and allows teaching to be tailored to typical developmental differences. Some studies suggest improved academic performance, especially for girls in maths and science. Advocates claim that students feel freer to participate and take leadership roles without gender dynamics.\n\nProponents of co-education contend that mixed schools better prepare students for the real world, where they will work and live alongside all genders. Social skills, empathy, and respect develop through daily interaction. Segregation can reinforce stereotypes. Research on academic outcomes is mixed, and many factors beyond school type influence performance.\n\nIndividual needs vary. Some students thrive in single-sex environments; others prefer mixed settings. School quality, teaching, and resources matter more than gender composition. Choice allows families to find the best fit.\n\nIn conclusion, there is no universal answer. Both models have merit. The best approach is to offer choice and focus on high-quality teaching and inclusive environments in whichever structure is chosen. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d14"
+    },
+    "id": 14,
+    "role": 4,
+    "description": "Retirement age increase",
+    "text": "As people live longer, the retirement age should be raised. To what extent do you agree or disagree?",
+    "keywords": [
+      "retirement",
+      "age",
+      "pensions",
+      "workforce",
+      "health",
+      "elderly",
+      "economy",
+      "flexibility",
+      "sustainability",
+      "pensions"
+    ],
+    "response": "Rising life expectancy has prompted calls to raise the retirement age, though the issue is complex.\n\nProponents argue that longer lives mean longer retirements, straining pension systems. Raising the age keeps people in the workforce, supporting economic growth and tax revenues. Many older workers are healthy and capable. Delaying pensions improves sustainability and allows higher benefits for those who work longer.\n\nOpponents point out that not everyone ages equally. Manual workers may be physically unable to continue. Health problems, care responsibilities, and age discrimination affect many. Raising the age could deepen inequality between those who can work longer and those who cannot. Some argue that automation will reduce job availability for older workers.\n\nA flexible approach may work best. Gradually raising the retirement age while allowing early retirement with reduced benefits gives choice. Support for retraining and age-friendly workplaces can help those who wish to continue. Protecting those unable to work remains essential.\n\nIn conclusion, a higher retirement age may be necessary for pension sustainability, but it must be implemented with flexibility and support for those who cannot work into their late sixties or beyond. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d15"
+    },
+    "id": 15,
+    "role": 4,
+    "description": "Animal testing for medicine",
+    "text": "Medical research that uses animals is necessary and justified. To what extent do you agree or disagree?",
+    "keywords": [
+      "animal",
+      "testing",
+      "medical",
+      "research",
+      "ethics",
+      "alternatives",
+      "benefits",
+      "suffering",
+      "regulation",
+      "science"
+    ],
+    "response": "Animal testing in medical research raises difficult ethical and scientific questions.\n\nSupporters argue that it has been essential for major medical advances, including vaccines, cancer treatments, and surgical techniques. Before human trials, animal studies help identify risks and potential benefits. In many jurisdictions, animal testing is legally required for certain products. Proponents contend that human lives saved justify the cost to animals when conducted under strict welfare standards.\n\nOpponents maintain that causing suffering to sentient beings is morally wrong regardless of benefit. Advances in cell cultures, computer modelling, and organ-on-a-chip technology offer alternatives that may reduce or eventually replace animal use. Some animal models poorly predict human responses, leading to failed drugs and wasted effort.\n\nA balanced view acknowledges both the historical contribution of animal research and the moral imperative to minimise harm. Regulation should ensure the three Rs: replacement, reduction, and refinement. Investment in alternatives should accelerate. Where animal use continues, welfare must be paramount.\n\nIn conclusion, animal testing has contributed to medicine but raises serious ethical concerns. The goal should be to reduce reliance on animals through innovation while maintaining high standards where use remains necessary. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d16"
+    },
+    "id": 16,
+    "role": 4,
+    "description": "Censorship of the internet",
+    "text": "Governments should have the right to censor or restrict access to certain content on the internet. To what extent do you agree or disagree?",
+    "keywords": [
+      "censorship",
+      "internet",
+      "governments",
+      "freedom",
+      "harmful",
+      "content",
+      "regulation",
+      "rights",
+      "safety",
+      "freedom"
+    ],
+    "response": "The question of government control over internet content touches on freedom, safety, and the role of the state.\n\nThose who support censorship argue that some content causes real harm. Child abuse material, terrorism recruitment, and hate speech have no place in public discourse. Fraud and misinformation can damage individuals and societies. Governments have a duty to protect citizens, and the internet should not be a lawless space.\n\nCritics warn that censorship is easily abused. Authoritarian regimes use it to suppress dissent and control information. Definitions of harmful content are subjective; today's legitimate debate can become tomorrow's banned topic. Filtering systems are imperfect and may block legitimate material. Free expression is a cornerstone of democracy.\n\nA middle ground might involve targeted restrictions on clearly harmful content—such as illegal material—while protecting political and social debate. Independent oversight and transparent criteria could limit abuse. International cooperation could address cross-border challenges without giving any single government excessive power.\n\nIn conclusion, some regulation of harmful online content may be justified, but broad censorship poses grave risks to freedom. Any restrictions must be narrowly defined, subject to review, and consistent with democratic principles. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d17"
+    },
+    "id": 17,
+    "role": 4,
+    "description": "Urbanisation and city life",
+    "text": "Living in a large city has more advantages than disadvantages. To what extent do you agree or disagree?",
+    "keywords": [
+      "city",
+      "urban",
+      "advantages",
+      "opportunities",
+      "infrastructure",
+      "pollution",
+      "cost",
+      "community",
+      "lifestyle",
+      "noise"
+    ],
+    "response": "City life offers both compelling benefits and significant drawbacks, and the balance depends on individual priorities.\n\nUrban centres provide unparalleled access to jobs, education, healthcare, and culture. Public transport, entertainment, and diversity enrich daily life. Networking and career opportunities concentrate in cities. For many, the energy and anonymity of city life are liberating.\n\nYet disadvantages are substantial. Housing costs are often prohibitive. Pollution, noise, and crowding can harm physical and mental health. Commutes are long and stressful. Community ties may be weaker than in smaller towns. Crime and inequality are often more visible.\n\nFor young professionals and those prioritising opportunity, cities may offer net benefits. For families seeking space and tranquillity, or those on limited incomes, suburbs or rural areas may be preferable. Policy can improve city life through investment in housing, transport, and green space.\n\nIn conclusion, whether city life is advantageous overall depends on personal circumstances and what one values. Cities offer opportunity and dynamism but at a cost. The ideal may be choice: well-planned cities and viable alternatives elsewhere. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d18"
+    },
+    "id": 18,
+    "role": 4,
+    "description": "Professional athletes' salaries",
+    "text": "Professional athletes are paid too much money compared to other professions such as teachers and nurses. Do you agree or disagree?",
+    "keywords": [
+      "athletes",
+      "salaries",
+      "teachers",
+      "nurses",
+      "profession",
+      "market",
+      "value",
+      "fairness",
+      "entertainment",
+      "sport"
+    ],
+    "response": "The huge salaries earned by top athletes compared to teachers and nurses often provoke criticism about societal values.\n\nCritics argue that teachers and nurses perform essential work that shapes young minds and saves lives. Their compensation does not reflect their contribution. Athletes, by contrast, entertain; their work, while demanding, is not vital in the same way. The disparity suggests that society values spectacle over substance.\n\nDefenders of high athlete pay point out that salaries are determined by market forces. Sports generate billions in revenue from broadcasting, tickets, and sponsorships. Athletes have short careers and face significant physical risk. Top performers attract audiences; their labour drives the industry. Teachers and nurses are paid from public budgets, which are subject to political choices, not market demand.\n\nThe real issue may be not athlete pay but underinvestment in public services. Raising teacher and nurse salaries does not require cutting athlete wages. Taxing high earnings could fund better pay for essential workers.\n\nIn conclusion, athlete salaries reflect market dynamics rather than moral worth. The solution is not to begrudge athletes their earnings but to ensure that society adequately values and rewards those who educate and care for us. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d19"
+    },
+    "id": 19,
+    "role": 4,
+    "description": "History in the curriculum",
+    "text": "Learning about the past has no value for those living in the present. To what extent do you agree or disagree?",
+    "keywords": [
+      "history",
+      "past",
+      "present",
+      "lessons",
+      "identity",
+      "understanding",
+      "mistakes",
+      "culture",
+      "relevance",
+      "heritage"
+    ],
+    "response": "The claim that history has no value for the present is deeply flawed; understanding the past is essential for informed citizenship and progress.\n\nHistory provides context for current events. Political systems, borders, and conflicts often stem from past decisions. Without historical knowledge, people cannot fully understand why the world looks as it does. History also teaches critical thinking: evaluating sources, recognising bias, and distinguishing fact from myth.\n\nFurthermore, the past offers lessons, though not simple ones. Societies can learn from previous mistakes—whether economic crises, wars, or injustices. Cultural and national identity is often rooted in shared history. Literature, art, and philosophy from the past continue to inform contemporary thought.\n\nCritics may argue that history is irrelevant in a fast-changing technological age. Yet innovation itself has a history; understanding it helps anticipate future trends. Human nature and social dynamics change slowly; historical patterns remain instructive.\n\nIn conclusion, history is not a luxury but a necessity. It fosters critical thinking, informs policy, and enriches identity. A society that ignores its past is poorly equipped to shape its future. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d20"
+    },
+    "id": 20,
+    "role": 4,
+    "description": "International aid effectiveness",
+    "text": "Rich countries have a moral obligation to help poorer countries. To what extent do you agree or disagree?",
+    "keywords": [
+      "aid",
+      "rich",
+      "poor",
+      "moral",
+      "development",
+      "poverty",
+      "responsibility",
+      "effectiveness",
+      "global",
+      "inequality"
+    ],
+    "response": "Whether wealthy nations have a moral duty to assist poorer ones is a question of ethics, effectiveness, and global solidarity.\n\nProponents argue that affluence in one part of the world coexists with extreme poverty elsewhere. Those with resources have a responsibility to share. Historical injustices, including colonialism and unequal trade, have contributed to global inequality. Aid can save lives, fund development, and address crises such as famine and disease.\n\nSceptics question whether aid is effective. Corruption, dependency, and poorly designed programmes have sometimes done more harm than good. Some argue that trade, investment, and fairer global rules would help more than aid. Others contend that charity begins at home and that domestic needs should take priority.\n\nA nuanced view accepts moral obligation but emphasises quality. Aid should be well-designed, transparent, and aligned with local priorities. Supporting governance, education, and infrastructure may matter more than short-term handouts. Addressing unfair trade and tax avoidance could have greater impact than aid alone.\n\nIn conclusion, rich countries do have a moral obligation to support development and relieve suffering. Fulfilling that obligation requires not just generosity but intelligent, accountable aid and broader reforms to the global economic system. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d21"
+    },
+    "id": 21,
+    "role": 4,
+    "description": "Mandatory volunteering for students",
+    "text": "Some people believe that all students should be required to do volunteer work in their local community. To what extent do you agree or disagree?",
+    "keywords": [
+      "volunteering",
+      "students",
+      "community",
+      "mandatory",
+      "character",
+      "skills",
+      "education",
+      "compulsion",
+      "benefits",
+      "policy"
+    ],
+    "response": "Requiring students to volunteer raises questions about the nature of altruism and the role of schools in character development.\n\nSupporters argue that volunteer work builds empathy, civic responsibility, and practical skills. Students gain exposure to different lives and problems, fostering maturity. Communities benefit from youthful energy and assistance. Making it mandatory ensures that all students, not only the motivated, gain these experiences.\n\nOpponents contend that compulsory volunteering is a contradiction. True charity springs from choice; forced service may breed resentment. Some students lack time due to jobs or family responsibilities. Logistical challenges in placing and supervising large numbers of volunteers could overwhelm community organisations.\n\nA middle approach might make volunteer hours a graduation requirement while offering flexibility in type and timing. Students could choose from approved activities that match their interests. Reflective assignments could help them process the experience.\n\nIn conclusion, the benefits of youth volunteering are real, but mandating it has drawbacks. A flexible requirement that allows choice may capture the benefits while respecting individual circumstances. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d22"
+    },
+    "id": 22,
+    "role": 4,
+    "description": "Plastic bags ban",
+    "text": "Plastic bags should be banned because they harm the environment. Do you agree or disagree?",
+    "keywords": [
+      "plastic",
+      "bags",
+      "environment",
+      "ban",
+      "pollution",
+      "alternatives",
+      "recycling",
+      "waste",
+      "regulation",
+      "policy"
+    ],
+    "response": "Plastic bag pollution is a visible and pervasive problem, yet the case for an outright ban involves trade-offs.\n\nPlastic bags contribute to marine and terrestrial pollution, harm wildlife, and persist for centuries. They are often used only once. Bans have been implemented in many places with apparent success, reducing bag litter and encouraging reusable alternatives. Proponents argue that the environmental benefit outweighs the inconvenience.\n\nCritics note that alternatives have their own impacts. Paper bags require more energy and water to produce. Cotton totes must be reused many times to match the footprint of plastic. Bags are a small part of overall plastic waste. Some argue that improved recycling and disposal would suffice.\n\nA ban can work as part of a broader strategy. Charging for bags has also reduced use significantly. The goal should be reducing single-use consumption overall, not merely switching materials.\n\nIn conclusion, banning plastic bags is a reasonable policy that can reduce pollution, though it is not a complete solution. Combined with charges, recycling, and public education, it can contribute to a more sustainable approach to packaging. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d23"
+    },
+    "id": 23,
+    "role": 4,
+    "description": "Exams vs continuous assessment",
+    "text": "Examinations are a better way of assessing students than continuous assessment. To what extent do you agree or disagree?",
+    "keywords": [
+      "exams",
+      "assessment",
+      "students",
+      "continuous",
+      "performance",
+      "stress",
+      "fairness",
+      "learning",
+      "evaluation",
+      "policy"
+    ],
+    "response": "The debate between final examinations and continuous assessment reflects different views of learning and fairness.\n\nExams test knowledge under pressure and create a clear, comparable measure. They encourage systematic revision and can reduce teacher bias. For some students, a single high-stakes moment suits their strengths better than sustained coursework. Employers and universities often value standardised results.\n\nContinuous assessment spreads evaluation across the term, reducing the impact of a bad day. It rewards consistent effort and diverse skills such as projects and presentations. It may better reflect real-world performance, where work is ongoing rather than examined in isolation. Critics worry about inconsistency between teachers and potential for plagiarism.\n\nA hybrid approach is common: coursework plus a final exam captures both sustained work and summative knowledge. The balance depends on the subject and level.\n\nIn conclusion, neither method is universally superior. Exams offer clarity and comparability; continuous assessment rewards consistency and variety. The best systems combine both, tailored to the goals of the course and the needs of learners. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d24"
+    },
+    "id": 24,
+    "role": 4,
+    "description": "Limiting air travel for climate",
+    "text": "Air travel should be restricted or taxed heavily to reduce its impact on the environment. To what extent do you agree or disagree?",
+    "keywords": [
+      "air",
+      "travel",
+      "environment",
+      "tax",
+      "emissions",
+      "climate",
+      "restriction",
+      "aviation",
+      "sustainable",
+      "policy"
+    ],
+    "response": "Aviation contributes significantly to greenhouse gas emissions, yet restricting or heavily taxing air travel involves economic and equity considerations.\n\nFlying is carbon-intensive, and its share of emissions is growing. Taxes or limits could reduce demand and encourage alternatives. Revenue could fund green transport or offsets. Proponents argue that the climate crisis justifies strong measures.\n\nOpponents point out that aviation connects people and economies. Many rely on it for family visits, business, and tourism that supports jobs. Heavy taxes would disproportionately affect those who fly for necessity rather than leisure. Emerging economies might see restrictions as preventing their development. Technological advances, including sustainable fuels, could reduce emissions without curbing travel.\n\nA balanced approach might involve moderate taxes, investment in cleaner technology, and carbon offsets. Premium classes and frequent leisure flyers could bear more of the cost. The goal is reducing emissions while preserving connectivity.\n\nIn conclusion, some measure to address aviation emissions is justified, but outright restriction or punitive taxation may be inequitable. A mix of technological innovation, moderate pricing, and offsets offers a more balanced path. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d25"
+    },
+    "id": 25,
+    "role": 4,
+    "description": "Printed books vs e-books",
+    "text": "Printed books will eventually disappear as e-books become more popular. Do you agree or disagree?",
+    "keywords": [
+      "books",
+      "printed",
+      "e-books",
+      "digital",
+      "reading",
+      "publishing",
+      "tradition",
+      "convenience",
+      "future",
+      "policy"
+    ],
+    "response": "The rise of e-books has transformed reading, but the death of the printed book may be overstated.\n\nE-books offer convenience: thousands of titles on one device, adjustable text, and instant purchase. They reduce the environmental cost of printing and shipping. For many, especially commuters and students, digital is preferable. The market share of e-books has grown substantially.\n\nNevertheless, printed books retain advantages. Many readers prefer the tactile experience and the lack of screens. Books require no battery or connection. They can be shared, collected, and displayed. Libraries and bookshops remain important social and cultural spaces. Gifts and special editions are often physical. Sales of printed books have stabilised or grown in some markets after an initial dip.\n\nDifferent formats may serve different purposes. Academic and reference works may trend digital; literary and gift books may stay physical. Coexistence seems likely.\n\nIn conclusion, e-books will not wholly replace printed books. Both formats will persist, serving different readers and occasions. The future of reading is likely plural rather than exclusively digital. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d26"
+    },
+    "id": 26,
+    "role": 4,
+    "description": "Video games and violence",
+    "text": "Playing violent video games leads to aggressive behaviour in young people. To what extent do you agree or disagree?",
+    "keywords": [
+      "video",
+      "games",
+      "violence",
+      "aggression",
+      "youth",
+      "research",
+      "media",
+      "behaviour",
+      "regulation",
+      "policy"
+    ],
+    "response": "The link between violent video games and real-world aggression has been debated for decades, with research yielding mixed results.\n\nSome studies find short-term increases in aggressive thoughts or behaviour after playing violent games. Critics argue that repeated exposure may desensitise players to violence and normalise it. Parents and policymakers have called for restrictions, especially for younger players.\n\nHowever, correlation does not imply causation. Many factors influence aggression: family environment, mental health, and peer relationships. Longitudinal studies have not consistently shown that game exposure predicts long-term violence. Violent crime has decreased in many countries during the rise of gaming. Games can also offer cognitive benefits, problem-solving, and social connection.\n\nContent ratings and parental controls already exist. Education about media literacy may be more effective than bans. Individual differences matter; some players may be more susceptible than others.\n\nIn conclusion, the evidence for a strong causal link between violent games and aggression is weak. Prudent supervision and age-appropriate choices make sense, but alarmism is not justified. Further rigorous research is needed. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d27"
+    },
+    "id": 27,
+    "role": 4,
+    "description": "Age limits for politicians",
+    "text": "There should be a maximum age limit for politicians holding public office. To what extent do you agree or disagree?",
+    "keywords": [
+      "age",
+      "politicians",
+      "limit",
+      "office",
+      "leadership",
+      "youth",
+      "experience",
+      "democracy",
+      "representation",
+      "policy"
+    ],
+    "response": "Age limits for politicians touch on representation, competence, and democratic choice.\n\nSupporters of a maximum age argue that cognitive decline can affect decision-making in later years. Younger leaders may be more in touch with contemporary challenges such as technology and climate. Age limits would create turnover and opportunities for new voices. Some countries already have mandatory retirement ages for judges and other officials.\n\nOpponents argue that age brings experience, wisdom, and stability. Voters should be free to choose whom they want; excluding candidates limits democracy. Ability varies widely among individuals; a blanket age limit is arbitrary. Some of the most effective leaders have served in their seventies or beyond.\n\nA compromise might involve cognitive assessments or term limits rather than age alone. Ensuring diverse representation, including younger candidates, could be achieved through other means such as quotas or support for new entrants.\n\nIn conclusion, age limits are a blunt instrument. While concerns about competence and renewal are valid, democratic choice and individual variation suggest that voters are best placed to decide. Supporting diversity of age in politics may be preferable to rigid rules. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d28"
+    },
+    "id": 28,
+    "role": 4,
+    "description": "Vegetarian and vegan diets",
+    "text": "Everyone should adopt a vegetarian or vegan diet for environmental and ethical reasons. To what extent do you agree or disagree?",
+    "keywords": [
+      "vegetarian",
+      "vegan",
+      "diet",
+      "environment",
+      "ethics",
+      "health",
+      "choice",
+      "agriculture",
+      "animal",
+      "policy"
+    ],
+    "response": "The case for plant-based diets on environmental and ethical grounds is strong, though the degree of obligation is contested.\n\nLivestock farming contributes significantly to greenhouse gas emissions, land use, and water consumption. Reducing meat consumption would ease pressure on the planet. Ethically, many object to industrial animal farming and the suffering it involves. Plant-based diets can also support health when well-planned.\n\nNevertheless, dietary change is complex. Cultural traditions, accessibility, and nutritional needs vary. Some communities depend on livestock for livelihoods and nutrition. Forcing universal adoption would be impractical and culturally insensitive. Personal choice and bodily autonomy matter.\n\nA more inclusive approach encourages reduced meat consumption rather than absolute conversion. Flexitarian diets, where meat is occasional, can achieve much of the environmental benefit. Improving farming practices and offering more plant-based options can shift behaviour without mandating it.\n\nIn conclusion, the arguments for reducing meat consumption are compelling, but a universal requirement is neither feasible nor desirable. Encouraging and enabling dietary shift through information, availability, and policy is a more realistic and respectful path. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d29"
+    },
+    "id": 29,
+    "role": 4,
+    "description": "Year-round schooling",
+    "text": "Schools should operate year-round with shorter breaks instead of long summer holidays. Do you agree or disagree?",
+    "keywords": [
+      "school",
+      "year-round",
+      "holidays",
+      "learning",
+      "retention",
+      "family",
+      "teachers",
+      "calendar",
+      "breaks",
+      "policy"
+    ],
+    "response": "The traditional long summer break is being reconsidered in light of learning loss and changing family needs.\n\nSupporters of year-round schooling argue that long holidays cause students to forget material, especially in maths and reading. Shorter, more frequent breaks could reduce this \"summer slide\" and improve outcomes. Year-round calendars can ease overcrowding through staggered schedules. Parents juggling work and childcare might prefer more consistent coverage.\n\nOpponents value summer as a time for family, travel, and unstructured play. Teachers need extended rest to avoid burnout. Many summer camps and programmes depend on the traditional calendar. Changing schedules would disrupt established patterns and require broad coordination.\n\nResearch on academic benefits is mixed; some studies show gains, others do not. The optimal calendar may depend on context and implementation.\n\nIn conclusion, year-round schooling has potential benefits but also significant practical and cultural barriers. Pilot programmes and flexible options could allow communities to test what works. There is no single best calendar for all. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d30"
+    },
+    "id": 30,
+    "role": 4,
+    "description": "Fame and celebrity culture",
+    "text": "Celebrity culture has a negative influence on young people. To what extent do you agree or disagree?",
+    "keywords": [
+      "celebrity",
+      "culture",
+      "youth",
+      "influence",
+      "media",
+      "values",
+      "role",
+      "models",
+      "social",
+      "policy"
+    ],
+    "response": "Celebrity culture is pervasive, and its influence on young people is often cited as a concern.\n\nCritics argue that celebrities promote superficial values: appearance, wealth, and fame over substance. Social media amplifies curated, often unrealistic images that can harm body image and self-esteem. Young people may aspire to fame rather than meaningful achievement. Scandals and drama can normalise poor behaviour.\n\nDefenders note that many celebrities use their platform for positive causes: charity, activism, and raising awareness. Role models in sport, music, and film can inspire ambition and perseverance. Young people have always looked to public figures; the internet has simply changed who and how. Blaming celebrities may deflect from broader societal issues.\n\nThe impact likely depends on the celebrity, the message, and the individual. Media literacy and parental guidance can help young people critically engage with celebrity culture.\n\nIn conclusion, celebrity culture can have negative effects, but it is not monolithic. Some influences are harmful; others are benign or positive. Education and dialogue may be more productive than blanket condemnation. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d31"
+    },
+    "id": 31,
+    "role": 4,
+    "description": "Work-life balance and legislation",
+    "text": "Governments should legislate to ensure that employees have a better work-life balance. To what extent do you agree or disagree?",
+    "keywords": [
+      "work-life",
+      "balance",
+      "legislation",
+      "employees",
+      "hours",
+      "rights",
+      "employers",
+      "wellbeing",
+      "policy",
+      "policy"
+    ],
+    "response": "Work-life balance affects health, families, and productivity, but the appropriate role of government is debated.\n\nProponents of legislation argue that market forces alone have failed to protect workers. Long hours, constant connectivity, and limited leave harm physical and mental health. Legal standards for maximum hours, right to disconnect, and parental leave can establish a floor that benefits everyone. Some employers would not offer such benefits voluntarily.\n\nOpponents worry about one-size-fits-all rules. Industries and roles differ; flexibility can be valuable. Regulation may reduce competitiveness and job creation. Individuals and employers can negotiate terms; government intervention may be unnecessary or counterproductive.\n\nExisting laws in many countries already set limits on working time and mandate leave. The question is whether to strengthen them. Evidence from countries with shorter workweeks or strong leave provisions suggests that productivity need not suffer.\n\nIn conclusion, some government role in supporting work-life balance is justified. Excessive working hours harm individuals and society. Sensible regulation can set minimum standards while allowing flexibility. The exact mix of rules and choice should be tailored to national context. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d32"
+    },
+    "id": 32,
+    "role": 4,
+    "description": "Preservation of old buildings",
+    "text": "Old buildings should be preserved rather than replaced with modern structures. To what extent do you agree or disagree?",
+    "keywords": [
+      "buildings",
+      "preservation",
+      "heritage",
+      "modern",
+      "architecture",
+      "history",
+      "development",
+      "culture",
+      "urban",
+      "policy"
+    ],
+    "response": "The tension between preserving historic buildings and allowing urban development reflects competing values.\n\nHeritage buildings connect us to the past and contribute to character and identity. They can attract tourism and support local distinctiveness. Demolition is irreversible; once lost, historic fabric cannot be recovered. Preservation can be environmentally sound, as reuse avoids the carbon cost of new construction.\n\nHowever, cities must evolve. Old structures may be inefficient, inaccessible, or unsuitable for contemporary needs. Replacement can enable housing, jobs, and improved infrastructure. Not every old building is worth preserving; selection criteria are needed. Cost of restoration can be prohibitive.\n\nA balanced approach preserves significant buildings while allowing sensitive development. Adaptive reuse can modernise interiors while retaining facades. Planning policy can designate protected areas and encourage compatibility. The goal is neither wholesale demolition nor freezing cities in time.\n\nIn conclusion, preserving buildings of heritage value is important, but blanket preservation is impractical. Selective protection, combined with sensitive new development, can maintain character while allowing cities to grow and change. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d33"
+    },
+    "id": 33,
+    "role": 4,
+    "description": "Languages taught in schools",
+    "text": "Schools should prioritise teaching a global language such as English over local or minority languages. To what extent do you agree or disagree?",
+    "keywords": [
+      "language",
+      "schools",
+      "English",
+      "global",
+      "minority",
+      "education",
+      "culture",
+      "opportunity",
+      "identity",
+      "policy"
+    ],
+    "response": "The choice of which languages to teach in schools involves practical opportunity, cultural identity, and educational goals.\n\nEnglish is the dominant language of international business, academia, and diplomacy. Proficiency opens doors globally. Parents and policymakers often prioritise it for economic reasons. In many contexts, English is essential for higher education and career advancement.\n\nYet prioritising global languages at the expense of local or minority tongues has costs. Language carries culture and identity; loss of native languages can weaken communities. Bilingual education has cognitive benefits. Minority languages often need institutional support to survive. A curriculum that neglects them may marginalise speakers and signal that their heritage is unimportant.\n\nIdeally, schools can teach both. Bilingual or multilingual programmes have succeeded in many places. The goal need not be either-or; fluency in a global language and competence in a local one can coexist.\n\nIn conclusion, English and other global languages are valuable, but they should not entirely displace local and minority languages. A balanced curriculum that supports multilingualism serves both practical and cultural goals. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d34"
+    },
+    "id": 34,
+    "role": 4,
+    "description": "Technology in the classroom",
+    "text": "Technology such as tablets and laptops should replace traditional textbooks in schools. To what extent do you agree or disagree?",
+    "keywords": [
+      "technology",
+      "tablets",
+      "textbooks",
+      "schools",
+      "learning",
+      "digital",
+      "traditional",
+      "students",
+      "education",
+      "policy"
+    ],
+    "response": "The digitisation of education has accelerated, but whether technology should fully replace textbooks is debatable.\n\nDigital devices offer advantages: up-to-date content, multimedia, interactive exercises, and reduced physical load. They can personalise learning and provide immediate feedback. Cost savings over time are possible. Many students are comfortable with screens and find them engaging.\n\nTraditional textbooks have benefits too. They require no battery or connection. Reading on paper may support comprehension and retention for some learners. Screens can distract; temptation to switch to non-educational content is real. Equity is a concern: not all students have reliable devices or internet at home. Eye strain and excessive screen time are health considerations.\n\nA hybrid approach may be best. Technology can supplement and enrich learning; textbooks can remain for core reading. Ensuring access for all students is essential before mandating digital-only resources.\n\nIn conclusion, technology has a valuable place in education but need not wholly replace textbooks. The optimal mix depends on subject, age, and context. Equity and evidence of learning outcomes should guide decisions. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d35"
+    },
+    "id": 35,
+    "role": 4,
+    "description": "Capital punishment",
+    "text": "Capital punishment should be abolished worldwide. To what extent do you agree or disagree?",
+    "keywords": [
+      "capital",
+      "punishment",
+      "death",
+      "penalty",
+      "justice",
+      "human",
+      "rights",
+      "deterrent",
+      "irreversible",
+      "policy"
+    ],
+    "response": "Capital punishment remains one of the most divisive moral and legal issues globally.\n\nOpponents argue that the death penalty violates the right to life and is inherently cruel. The risk of executing the innocent is irreparable; numerous cases of wrongful conviction have been uncovered. Evidence does not support the claim that it deters crime more effectively than imprisonment. Its application is often biased by race, class, and geography. Most democracies have abolished it.\n\nSupporters maintain that the most serious crimes deserve the ultimate penalty. Some believe it provides closure for victims' families. In regions with weak prison systems, it may be seen as the only secure option. Public opinion in some countries favours retention.\n\nInternational bodies and human rights organisations advocate abolition. Where it persists, due process and proportionality are essential.\n\nIn conclusion, the case for abolition is strong on moral, practical, and human rights grounds. The irrevocable nature of the penalty and the risk of error make it unacceptable. Life imprisonment without parole can achieve public safety without those costs. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d36"
+    },
+    "id": 36,
+    "role": 4,
+    "description": "Genetic modification of crops",
+    "text": "Genetically modified crops are necessary to feed the world's growing population. To what extent do you agree or disagree?",
+    "keywords": [
+      "genetic",
+      "modification",
+      "crops",
+      "food",
+      "population",
+      "agriculture",
+      "safety",
+      "yield",
+      "sustainability",
+      "policy"
+    ],
+    "response": "Genetically modified crops are promoted as a solution to food security, but their necessity and safety remain contested.\n\nProponents argue that GM crops can increase yields, resist pests and drought, and reduce the need for chemicals. With the population projected to reach nearly ten billion, innovation in agriculture is essential. GM technology has been used for decades; major scientific bodies have found approved varieties safe to eat. Opposition, they say, is often ideological rather than evidence-based.\n\nCritics worry about long-term health and environmental effects. Contamination of non-GM crops, corporate control of seeds, and loss of biodiversity are concerns. Some argue that the problem is not production but distribution and waste; reducing loss and inequality could feed the world without GM. Organic and agroecological methods can also improve productivity.\n\nThe answer may be context-dependent. GM may help in some regions and crops; elsewhere, other approaches may suffice. Rigorous regulation and independent research are essential.\n\nIn conclusion, GM crops can contribute to food security but are not the only solution. They should be evaluated case by case, with attention to safety, equity, and alternatives. A diversified approach to agriculture is prudent. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d37"
+    },
+    "id": 37,
+    "role": 4,
+    "description": "Professional sports and doping",
+    "text": "Athletes who use performance-enhancing drugs should be banned from competition for life. To what extent do you agree or disagree?",
+    "keywords": [
+      "doping",
+      "athletes",
+      "ban",
+      "sports",
+      "fairness",
+      "performance",
+      "penalty",
+      "integrity",
+      "competition",
+      "policy"
+    ],
+    "response": "Doping undermines the integrity of sport, but the appropriate penalty is debated.\n\nSupporters of lifetime bans argue that doping is cheating that damages the essence of fair competition. A strong deterrent is needed to protect clean athletes and public trust. Second chances may send the message that doping is forgivable. Severe punishment reflects the seriousness of the offence.\n\nOpponents of lifetime bans point to varying degrees of intent and circumstance. Some athletes may have taken banned substances unknowingly. Young athletes may have been pressured by coaches. Rehabilitation and eventual return could be possible for those who demonstrate genuine remorse. A permanent ban may be disproportionate for first-time or minor offences.\n\nA graduated system might impose longer bans for serious or repeated violations while allowing return after suspension for others. Lifetime bans could be reserved for the most egregious cases.\n\nIn conclusion, doping must be strongly penalised, but a blanket lifetime ban may be too rigid. A tiered approach that considers intent, substance, and history could balance deterrence with fairness. Protecting clean sport remains the priority. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d38"
+    },
+    "id": 38,
+    "role": 4,
+    "description": "Unpaid internships",
+    "text": "Unpaid internships are exploitative and should be outlawed. To what extent do you agree or disagree?",
+    "keywords": [
+      "internships",
+      "unpaid",
+      "exploitation",
+      "experience",
+      "opportunity",
+      "labour",
+      "fair",
+      "career",
+      "regulation",
+      "policy"
+    ],
+    "response": "Unpaid internships have grown common, raising questions about fairness and opportunity.\n\nCritics argue that requiring work without pay is exploitative. It restricts opportunity to those who can afford to work for free, reinforcing class inequality. Interns often perform valuable labour that would otherwise be paid. The line between learning and free labour can be blurred.\n\nDefenders contend that internships provide experience and connections that launch careers. Some organisations, especially non-profits, cannot afford to pay. Short, structured placements with clear learning goals may be mutually beneficial. Banning them could reduce opportunities overall.\n\nRegulation could distinguish between genuine learning experiences and disguised unpaid work. Criteria might include duration, supervision, and whether the intern displaces a paid worker. Stipends or academic credit could make placements more accessible.\n\nIn conclusion, unpaid internships can be exploitative, especially when they function as prolonged free labour. Outright prohibition may be too blunt, but stronger regulation to ensure fairness and access is justified. The goal is to preserve opportunity while preventing abuse. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d39"
+    },
+    "id": 39,
+    "role": 4,
+    "description": "Dress codes in workplaces",
+    "text": "Employers should be allowed to impose strict dress codes on their employees. To what extent do you agree or disagree?",
+    "keywords": [
+      "dress",
+      "code",
+      "workplace",
+      "employers",
+      "professional",
+      "expression",
+      "uniform",
+      "standards",
+      "comfort",
+      "policy"
+    ],
+    "response": "Dress codes at work balance professionalism, safety, and individual expression.\n\nEmployers may justify dress codes for several reasons. In customer-facing roles, a consistent image can reinforce branding. Some industries require protective or hygienic clothing. Formal dress may signal seriousness in certain contexts. Standards can prevent distracting or inappropriate attire.\n\nCritics argue that rigid codes can be discriminatory, especially when they disproportionately affect certain genders, religions, or cultures. Requirements for heels or specific hairstyles have faced legal challenge. Allowing more flexibility can improve comfort and morale. In creative or tech industries, casual dress is often the norm.\n\nReasonable standards that serve a clear purpose may be acceptable. Codes should be inclusive, allowing religious and cultural accommodation. The nature of the work should guide policy: a hospital or restaurant may need stricter rules than an office.\n\nIn conclusion, employers may set dress standards when justified by the role, but codes should be proportionate, non-discriminatory, and open to accommodation. Blanket strictness is rarely necessary. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve. Ultimately, a balanced and nuanced approach that considers multiple perspectives is likely to yield the best outcomes for society."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938d40"
+    },
+    "id": 40,
+    "role": 4,
+    "description": "Artificial intelligence in creative work",
+    "text": "Artificial intelligence will eventually replace human creativity in fields such as art, music, and writing. To what extent do you agree or disagree?",
+    "keywords": [
+      "artificial",
+      "intelligence",
+      "creativity",
+      "art",
+      "music",
+      "writing",
+      "human",
+      "technology",
+      "replacement",
+      "policy"
+    ],
+    "response": "AI has begun to produce art, music, and text, prompting debate about the future of human creativity.\n\nAI can now generate images, compose music, and write prose that sometimes rivals human output. In commercial contexts, it may displace some work. Efficiency and cost could favour machine-generated content for certain applications. Skeptics of human exceptionalism argue that creativity is a form of pattern recognition that machines can approximate.\n\nYet human creativity involves more than output. It is tied to experience, emotion, intention, and cultural context. Art and literature derive meaning from the human condition they reflect. Audiences often value the story behind a work—the artist's life and vision. AI lacks consciousness and lived experience; its \"creativity\" is derivative of human training data.\n\nAI may become a tool that augments rather than replaces creators. Collaboration between human and machine could produce new forms. The role of human artists may shift but need not vanish.\n\nIn conclusion, AI will transform creative fields but is unlikely to fully replace human creativity. The value we place on human-made art and the irreplaceable elements of lived experience suggest that human creators will retain a central place, perhaps in new and evolving roles. Policymakers and citizens alike must engage with these issues thoughtfully. Finding common ground and evidence-based solutions will be essential for progress. The debate will undoubtedly continue as circumstances evolve."
+  }
+]

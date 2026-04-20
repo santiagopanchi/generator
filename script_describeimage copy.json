@@ -1,0 +1,26 @@
+[
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c8"
+    },
+    "id": 1,
+    "skill": "describe_image",
+    "name": "image1.png",
+    "role": 1,
+    "keywords": [
+      "Rome",
+      "Colosseum",
+      "Italy",
+      "ancient",
+      "landmark",
+      "Europe"
+    ],
+    "test": "A photo of the Colosseum in Rome, Italy.",
+    "summary": "Photograph of the ancient Colosseum in Rome.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Rome Colosseum"
+    },
+    "image_path": "describeimage/image40.png",
+    "isReal": false
+  }]

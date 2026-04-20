@@ -1,0 +1,482 @@
+[
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938691"
+    },
+    "id": 1,
+    "skill": "highlight_correct_summary",
+    "name": "Digital Reading",
+    "role": 10,
+    "text": "Over the past decade, digital reading has become a normal part of everyday life. Many students now complete most of their coursework on tablets, phones, and laptops, while printed books are used less often. At first glance this seems entirely positive. Digital devices are light to carry, can store thousands of texts, and allow readers to search for a word or highlight a passage with a single tap. However, researchers have started to ask whether reading on a screen leads to the same level of understanding and memory as reading on paper. In one study, university students were divided into two groups. One group read a short academic article on a tablet, and the other group read the same article in a printed booklet. Afterwards, both groups answered detailed questions about the content. Although students who used the tablet finished slightly faster, those who read the printed version remembered more specific facts and were better at placing events in the correct order. The researchers suggested that the fixed layout of a physical page helps readers build a mental map of the text. When you remember that a diagram was on the left-hand page near the bottom, it may be easier to recall the related explanation. On a digital device, the text often scrolls continuously, so this spatial information is lost. The study does not claim that digital reading is bad, but it does highlight that the convenience of screens may come with subtle costs for memory.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Screens make reading convenient but in the study people remembered detailed information better from printed which remains important for policy.",
+      "Digital reading devices are always better than printed books for learning because they are faster which remains important for policy.",
+      "How to design new tablet computers for university students who want to read electronic textbooks which remains important for policy.",
+      "Reading novels is more enjoyable than reading textbooks so everyone should read more fiction which remains important for policy and."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Screens make reading convenient but in the study people remembered detailed information better from printed which remains important for policy."
+    ],
+    "audio_path": "hcs/Digital Reading.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Digital Reading.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938692"
+    },
+    "id": 2,
+    "skill": "highlight_correct_summary",
+    "name": "Sleep And Learning",
+    "role": 10,
+    "text": "Sleep plays a crucial role in how we learn and remember. When we take in new information during the day, the brain first stores it in a fragile, temporary form. During the night, especially in deep sleep, that information is replayed and gradually transferred into more stable, long-term networks. In experiments, participants learned new word pairs or motor skills before going to bed. Those who slept a full night did significantly better on tests the next day than those who stayed awake for the same period. Both the amount and the quality of sleep matter. Short or broken sleep can interrupt this process even if the total hours look acceptable. Different stages of sleep also seem to support different kinds of learning. Deep slow-wave sleep is especially important for facts and vocabulary, while rapid eye movement sleep helps with emotional memories and creative thinking. So when students skip sleep to study all night, they may actually weaken their performance. A better approach is to review material during the day and then give the brain enough time to strengthen those memories while the body rests.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Sleep stages consolidate new information good rest supports learning while all night cramming often weakens which remains important for policy.",
+      "The brain only learns effectively in the early morning so students should always study very which remains important for policy.",
+      "Dreams predict the future students should record dreams to remember course material which remains important for policy and practice in.",
+      "Coffee before exams prevents tiredness the next day with no downside which remains important for policy and practice in contemporary."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Sleep stages consolidate new information good rest supports learning while all night cramming often weakens which remains important for policy."
+    ],
+    "audio_path": "hcs/Sleep And Learning.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Sleep And Learning.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938693"
+    },
+    "id": 3,
+    "skill": "highlight_correct_summary",
+    "name": "Urban Green Spaces",
+    "role": 10,
+    "text": "Many city residents live in crowded neighbourhoods with heavy traffic, constant noise and very little access to nature. Yet even small patches of greenery can have a strong effect on health. Studies compare people who regularly visit parks with those who spend most of their time indoors or on busy streets. A short walk through a park can lower blood pressure and reduce stress hormones. Even trees along a street or a rooftop garden can make an area more pleasant for walking and cycling and encourage everyday physical activity. Green spaces also seem to support mental well-being and concentration. Children in schools near parks often do slightly better on attention tests, perhaps because natural settings give the brain a chance to recover from constant stimulation. For green spaces to be used regularly, they need to feel safe, accessible and welcoming for all ages. Investing in urban parks and trees is therefore not only about beauty; it is a practical way to reduce stress, promote activity and support the long-term health of the community.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Well designed urban green spaces can reduce stress encourage exercise and improve concentration so investing which remains important for policy.",
+      "Only people living in the countryside can enjoy good health while city residents are always which remains important for policy.",
+      "How to design shopping centres and car parks in order to attract more tourists to which remains important for policy.",
+      "Planting trees in cities is mainly useful for lowering house prices and discouraging new building which remains important for policy."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Well designed urban green spaces can reduce stress encourage exercise and improve concentration so investing which remains important for policy."
+    ],
+    "audio_path": "hcs/Urban Green Spaces.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Urban Green Spaces.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938694"
+    },
+    "id": 4,
+    "skill": "highlight_correct_summary",
+    "name": "Plastic Waste",
+    "role": 10,
+    "text": "Plastic is everywhere because it is cheap, light and durable. That makes it ideal for packaging and everyday products, but it also means plastic items can stay in the environment for hundreds of years. Every year, millions of tonnes of plastic are washed into rivers and carried into the sea. There, sunlight and waves break larger pieces into tiny fragments called microplastics. Fish, seabirds and other marine animals swallow these particles, which can block their digestive systems or expose them to harmful chemicals. Microplastics are now found not only in remote oceans but also in coastal waters near big cities and even in seafood sold in shops. Recycling and bans on single-use bags help, but they are not enough on their own. Products need to be redesigned to use less plastic and to be reused many times, and we need materials that break down more quickly in the environment. Solving the plastic problem will require governments, companies and consumers to work together.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Plastic s durability causes long lasting ocean pollution and harms wildlife through microplastics real solutions which remains important for policy.",
+      "Stronger plastic bottles are needed so they survive rough seas without breaking which remains important for policy and practice in.",
+      "Plastic is harmless and reports of river and sea pollution are exaggerated which remains important for policy and practice in.",
+      "The recording is only about recycling glass and metal not plastic which remains important for policy and practice in contemporary."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Plastic s durability causes long lasting ocean pollution and harms wildlife through microplastics real solutions which remains important for policy."
+    ],
+    "audio_path": "hcs/Plastic Waste.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Plastic Waste.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938695"
+    },
+    "id": 5,
+    "skill": "highlight_correct_summary",
+    "name": "Group Projects",
+    "role": 10,
+    "text": "Group projects at university often cause frustration, but they are meant to mirror real workplaces where people with different skills and personalities must collaborate. Students often complain that some members do not contribute, others try to control every decision, and finding time to meet is difficult. Research shows that teams that clearly divide tasks, set deadlines and agree on how to communicate tend to do better and feel more satisfied. Conflict does not always mean failure; when handled respectfully, it can push people to explain their ideas and consider alternatives. Simple steps help: agree on a short team contract at the start and hold brief check-in meetings to review progress. Lecturers usually design group work to assess not only the final report or presentation but also how well students plan, negotiate and share responsibility. These skills matter to employers. So although group projects can be stressful, they offer a relatively safe place to practise working with others before entering professional life.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Group projects can be frustrating yet with careful planning and managed conflict they build collaboration which remains important for policy.",
+      "All university assessment should be based on individual exams and that group work has no which remains important for policy.",
+      "Strict penalties for late arrivals to group meetings are the only way to improve teamwork which remains important for policy.",
+      "Types of laboratory equipment and how to share them safely during science experiments which remains important for policy and practice."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Group projects can be frustrating yet with careful planning and managed conflict they build collaboration which remains important for policy."
+    ],
+    "audio_path": "hcs/Group Projects.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Group Projects.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938696"
+    },
+    "id": 6,
+    "skill": "highlight_correct_summary",
+    "name": "Climate Migration",
+    "role": 10,
+    "text": "Climate migration means people moving because conditions in their home region are changing. Rising sea levels, long droughts and more frequent storms are already making some areas less livable. On coasts, salt water is getting into freshwater and flooding farmland; in dry regions, crops are failing because of lack of rain. Some small island nations and rural communities have had to relocate entire villages. At the same time, many communities are adapting by changing crops, building sea walls or finding new ways to earn a living. The issue is also legal and political. Current international refugee rules do not clearly cover people who move mainly for climate reasons, so their rights and access to support are often unclear. Governments and organisations need to plan ahead for more movement: investing in adaptation where possible and creating fair policies for when relocation is necessary. Climate migration is therefore not only an environmental issue but a social and ethical one that will need cooperation between countries.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Climate change is already moving some communities adaptation helps locally but current law barely covers which remains important for policy.",
+      "People should relocate to warm countries for better beaches and cheaper holidays which remains important for policy and practice in.",
+      "Climate change will not change where people live and existing refugee law is already enough which remains important for policy.",
+      "Air conditioned housing design for wealthy urban residents for most which remains important for policy and practice in contemporary academic."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Climate change is already moving some communities adaptation helps locally but current law barely covers which remains important for policy."
+    ],
+    "audio_path": "hcs/Climate Migration.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Climate Migration.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938697"
+    },
+    "id": 7,
+    "skill": "highlight_correct_summary",
+    "name": "Coalition Governments",
+    "role": 10,
+    "text": "When no single party wins a majority of seats in an election, two or more parties may form a coalition and share power. They negotiate a common programme, decide who gets which ministerial roles and set rules for resolving disagreements. Coalitions can give voters broader representation because different viewpoints sit in government. They can also be unstable if partners clash on big issues such as tax or foreign policy. If one party withdraws, the government can fall and an early election may follow. Coalition government is not inherently weak; it works when parties make clear agreements and are willing to compromise over time.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "When no party wins a majority parties form coalitions they can govern well if programmes which remains important for policy.",
+      "Only single party governments are legitimate coalitions should be banned which remains important for policy and practice in contemporary academic.",
+      "How presidential candidates can win with less than half the popular vote which remains important for policy and practice in.",
+      "How to build voting machines that resist hacking for most which remains important for policy and practice in contemporary academic."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "When no party wins a majority parties form coalitions they can govern well if programmes which remains important for policy."
+    ],
+    "audio_path": "hcs/Coalition Governments.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Coalition Governments.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938698"
+    },
+    "id": 8,
+    "skill": "highlight_correct_summary",
+    "name": "Gene Editing",
+    "role": 10,
+    "text": "New tools allow scientists to edit specific sections of DNA with high precision. That opens the possibility of correcting genes that cause serious inherited diseases. But if we edit genes in embryos, those changes can be passed to future generations, and those people have not consented. There are also concerns about so-called designer babies, where parents might choose traits or enhance abilities for non-medical reasons. We need clear international guidelines to separate treating serious illness from making cosmetic or speculative changes. Society must decide where to draw the line before this technology becomes widely available.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Precise gene editing could treat serious inherited disease but embryo editing and designer traits raise which remains important for policy.",
+      "Gene editing has no medical value and should be abandoned for traditional medicine alone which remains important for policy and.",
+      "Only crop and livestock breeding is discussed human genes and ethics are not mentioned which remains important for policy and.",
+      "Parents should freely engineer any child trait with no regulation which remains important for policy and practice in contemporary academic."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Precise gene editing could treat serious inherited disease but embryo editing and designer traits raise which remains important for policy."
+    ],
+    "audio_path": "hcs/Gene Editing.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Gene Editing.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938699"
+    },
+    "id": 9,
+    "skill": "highlight_correct_summary",
+    "name": "Industrial Revolution",
+    "role": 10,
+    "text": "The Industrial Revolution began in Britain in the late eighteenth century and spread to other parts of Europe and North America. Factories replaced many small workshops, and steam power replaced muscle and water. Railways and steamships made it easier to move raw materials and finished goods. Cities grew quickly as people left the countryside to work in mills and factories. Living and working conditions were often harsh, and the gap between rich and poor widened. Over time, laws were introduced to limit child labour, improve safety and allow workers to organise. The same period saw major advances in science, medicine and education. The Industrial Revolution laid the foundations for the modern economy and for the environmental and social challenges we still deal with today.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Workshops gave way to factories and steam power cities swelled amid harsh living conditions reforms which remains important for policy.",
+      "Ordinary life and production methods were unchanged by the Industrial Revolution which remains important for policy and practice in contemporary.",
+      "Ancient Rome is the main topic factories and steam are not discussed which remains important for policy and practice in.",
+      "Twenty first century high speed rail engineering for most learners which remains important for policy and practice in contemporary academic."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Workshops gave way to factories and steam power cities swelled amid harsh living conditions reforms which remains important for policy."
+    ],
+    "audio_path": "hcs/Industrial Revolution.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Industrial Revolution.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993869a"
+    },
+    "id": 10,
+    "skill": "highlight_correct_summary",
+    "name": "Carbon Pricing",
+    "role": 10,
+    "text": "When companies and consumers do not pay for the damage that burning fossil fuels does to the climate, markets get the wrong signal. Carbon pricing fixes that by putting a cost on every tonne of carbon dioxide released, either through a tax or an emissions trading scheme. Polluting options become more expensive and cleaner alternatives become relatively cheaper. Different countries have tried different designs; the details matter. If the price is too low or full of exemptions, behaviour barely changes. Well-designed systems can cut emissions and raise revenue that governments can use to cut other taxes or support poorer households. Carbon pricing is not a magic fix, but it is an important part of a broader strategy that includes regulation and investment in low-carbon technology.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Carbon pricing corrects distorted market signals can cut emissions and raise public revenue and belongs which remains important for policy.",
+      "Fossil fuels do not affect the climate and carbon taxes only damage the economy which remains important for policy and.",
+      "Only new coal fired plants are discussed emissions are ignored which remains important for policy and practice in contemporary academic.",
+      "Voluntary pledges alone are enough taxes and emissions trading should never be used which remains important for policy and practice."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Carbon pricing corrects distorted market signals can cut emissions and raise public revenue and belongs which remains important for policy."
+    ],
+    "audio_path": "hcs/Carbon Pricing.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Carbon Pricing.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993869b"
+    },
+    "id": 11,
+    "skill": "highlight_correct_summary",
+    "name": "Social Media And News",
+    "role": 10,
+    "text": "Many people now get their news from social media feeds rather than from a single newspaper or broadcaster. Algorithms choose stories based on what users have clicked or liked before, which can create filter bubbles where people mainly see views that match their own. That can deepen political division and make it harder to agree on basic facts. At the same time, social media can spread information quickly in a crisis and give a voice to groups that were once ignored by traditional media. Users need better skills to judge sources and spot misleading content. Technology companies and governments may need to adjust their policies to protect both free expression and healthy public debate.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Personalised feeds encourage filter bubbles and polarisation yet social platforms also spread news fast in which remains important for policy.",
+      "Television news has vanished and no one follows current events anymore which remains important for policy and practice in contemporary.",
+      "All social platforms should be closed because they only entertain which remains important for policy and practice in contemporary academic.",
+      "Semiconductor design for faster chips with no reference to news or politics which remains important for policy and practice in."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Personalised feeds encourage filter bubbles and polarisation yet social platforms also spread news fast in which remains important for policy."
+    ],
+    "audio_path": "hcs/Social Media And News.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Social Media And News.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993869c"
+    },
+    "id": 12,
+    "skill": "highlight_correct_summary",
+    "name": "Renewable Energy",
+    "role": 10,
+    "text": "Wind and solar power have become much cheaper over the past decade, and in many regions they are now the lowest-cost option for new electricity. Unlike coal or gas, they do not produce carbon dioxide or local air pollution when they run. The main challenge is that the wind does not always blow and the sun does not always shine, so we need better ways to store energy and to balance supply and demand across grids. Batteries, pumped storage and interconnectors between countries can help. Governments have used subsidies and targets to speed up the shift to renewables, and many companies are now committing to run on clean power. The transition also creates jobs in manufacturing, installation and maintenance, although some fossil-fuel jobs will disappear and workers will need support to retrain.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Wind and solar costs have fallen sharply storage flexible grids and policy support make them which remains important for policy.",
+      "Renewables always cost more than coal and will never scale which remains important for policy and practice in contemporary academic.",
+      "Underground coal mining safety with no mention of wind or solar which remains important for policy and practice in contemporary.",
+      "Governments should forbid support for clean power and rely only on fossil fuels which remains important for policy and practice."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Wind and solar costs have fallen sharply storage flexible grids and policy support make them which remains important for policy."
+    ],
+    "audio_path": "hcs/Renewable Energy.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Renewable Energy.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993869d"
+    },
+    "id": 13,
+    "skill": "highlight_correct_summary",
+    "name": "Voting Systems",
+    "role": 10,
+    "text": "Different countries use different rules to turn votes into seats or winners. In a first-past-the-post system, the candidate with the most votes in each district wins, even if that is less than half the total. That can produce strong single-party governments but also leave many voters feeling that their vote did not count. Proportional systems allocate seats to parties based on their share of the national or regional vote, so the legislature better reflects how people actually voted. Coalition governments are more common, and small parties can gain influence. There are also mixed systems that combine local winners with proportional top-ups. Each approach involves trade-offs between stability, representation and accountability. Reform is often controversial because the choice of system can benefit some parties more than others.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "First past the post and proportional systems shape representation and government stability differently reform is which remains important for policy.",
+      "Every country s voting rules produce identical outcomes for most which remains important for policy and practice in contemporary academic.",
+      "Ballot graphic design only substantive electoral rules are skipped for which remains important for policy and practice in contemporary academic.",
+      "Only autocracies run fair elections democracy is impossible for most which remains important for policy and practice in contemporary academic."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "First past the post and proportional systems shape representation and government stability differently reform is which remains important for policy."
+    ],
+    "audio_path": "hcs/Voting Systems.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Voting Systems.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993869e"
+    },
+    "id": 14,
+    "skill": "highlight_correct_summary",
+    "name": "Ocean Acidification",
+    "role": 10,
+    "text": "The oceans absorb a large share of the carbon dioxide that we release into the atmosphere. When CO2 dissolves in seawater, it triggers chemical reactions that make the water more acidic. That shift is already measurable and is affecting marine life. Many shellfish and corals rely on carbonate ions to build their skeletons and shells; in more acidic water, those structures can weaken or dissolve. That threatens reefs, fisheries and the food chains that depend on them. The change is happening fast by geological standards, and some species may not adapt in time. Reducing CO2 emissions is the only lasting solution, but local measures such as reducing pollution and overfishing can help some ecosystems resist or recover. Scientists continue to monitor pH and to study how different species respond.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Oceans absorb CO2 acidifying seawater and threatening shellfish corals and food webs deep emission cuts which remains important for policy.",
+      "Ocean chemistry is unrelated to atmospheric carbon dioxide for most which remains important for policy and practice in contemporary academic.",
+      "Home aquarium fish breeding with no link to climate or chemistry which remains important for policy and practice in contemporary.",
+      "Dumping more CO2 into the sea would improve marine health which remains important for policy and practice in contemporary academic."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Oceans absorb CO2 acidifying seawater and threatening shellfish corals and food webs deep emission cuts which remains important for policy."
+    ],
+    "audio_path": "hcs/Ocean Acidification.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Ocean Acidification.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993869f"
+    },
+    "id": 15,
+    "skill": "highlight_correct_summary",
+    "name": "Antibiotic Resistance",
+    "role": 10,
+    "text": "Antibiotics have saved countless lives by killing bacteria that cause infections. But when antibiotics are overused or used incorrectly, bacteria can evolve to resist them. Resistant infections are harder to treat and sometimes fatal. Resistance is encouraged by prescribing antibiotics for viral illnesses where they have no effect, by patients not finishing their course of treatment, and by the heavy use of antibiotics in farming. Once resistance appears, it can spread quickly within and between countries. New antibiotics are difficult to develop and are often kept as a last resort. To slow resistance, we need to use existing antibiotics more carefully, improve hygiene and vaccination, and reduce unnecessary use in agriculture. This is a global problem that requires coordination between doctors, hospitals, governments and international agencies.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Misused antibiotics drive resistance careful prescribing hygiene vaccination and farm stewardship need global coordination which remains important for policy and.",
+      "Antibiotics never worked and resistance is imaginary for most learners which remains important for policy and practice in contemporary academic.",
+      "Organic vegetable gardening without reference to bacteria or drugs for which remains important for policy and practice in contemporary academic.",
+      "Maximise antibiotic use for every illness for most learners today which remains important for policy and practice in contemporary academic."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Misused antibiotics drive resistance careful prescribing hygiene vaccination and farm stewardship need global coordination which remains important for policy and."
+    ],
+    "audio_path": "hcs/Antibiotic Resistance.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Antibiotic Resistance.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386a0"
+    },
+    "id": 16,
+    "skill": "highlight_correct_summary",
+    "name": "Cold War History",
+    "role": 10,
+    "text": "After the Second World War, the United States and the Soviet Union emerged as superpowers with opposing ideologies and competing interests. They never fought each other directly, but they supported rival sides in conflicts in Korea, Vietnam, Afghanistan and elsewhere. Both built huge nuclear arsenals, and the threat of mutual destruction helped keep the peace but also created constant anxiety. The Berlin Wall, built in 1961, became a symbol of a divided Europe. In the 1980s, economic problems and political reforms in the Soviet Union weakened its control. The wall fell in 1989, and by 1991 the Soviet Union had dissolved. The Cold War shaped borders, alliances and institutions such as the United Nations and NATO, and its legacy still influences international relations today.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "US Soviet rivalry proxy wars nuclear deterrence the Berlin Wall Soviet collapse and institutions such which remains important for policy.",
+      "The Cold War is a myth Washington and Moscow were constant allies which remains important for policy and practice in.",
+      "Classical antiquity exclusively the twentieth century is omitted for most which remains important for policy and practice in contemporary academic.",
+      "The Berlin Wall was built mainly to boost tourism for which remains important for policy and practice in contemporary academic."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "US Soviet rivalry proxy wars nuclear deterrence the Berlin Wall Soviet collapse and institutions such which remains important for policy."
+    ],
+    "audio_path": "hcs/Cold War History.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Cold War History.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386a1"
+    },
+    "id": 17,
+    "skill": "highlight_correct_summary",
+    "name": "Remote Work",
+    "role": 10,
+    "text": "Remote work became widespread during the pandemic and has remained common in many industries. Employees often value the flexibility and the chance to avoid long commutes. Employers can tap into talent in other cities or countries and sometimes reduce spending on office space. But remote work also has downsides. Spontaneous conversations and team cohesion can suffer, and some people feel isolated or find it harder to separate work from home life. Hybrid arrangements, where people come in on some days and work from home on others, try to capture the benefits of both. Making remote and hybrid work successful requires clear communication, reliable technology and fair rules about availability and performance. The long-term impact on productivity, innovation and wellbeing is still being studied.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Remote and hybrid work save commutes and widen hiring pools but weaken spontaneity and boundaries which remains important for policy.",
+      "Remote work is impossible offices must hold everyone full time which remains important for policy and practice in contemporary academic.",
+      "Office furniture trends only working from home is not mentioned which remains important for policy and practice in contemporary academic.",
+      "Employers should ban flexibility and surveil staff continuously for most which remains important for policy and practice in contemporary academic."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Remote and hybrid work save commutes and widen hiring pools but weaken spontaneity and boundaries which remains important for policy."
+    ],
+    "audio_path": "hcs/Remote Work.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Remote Work.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386a2"
+    },
+    "id": 18,
+    "skill": "highlight_correct_summary",
+    "name": "Biodiversity Loss",
+    "role": 10,
+    "text": "Species are disappearing at a rate that is much higher than in the past. Habitat loss, pollution, climate change and overexploitation are the main drivers. When forests are cleared or wetlands drained, the plants and animals that depended on them lose their homes. Pollution can poison soil, water and air and push species past their limits. Climate change shifts temperature and rainfall patterns and can make it impossible for some species to survive in their current range. Overfishing and hunting have reduced many populations to a fraction of their former size. Biodiversity matters not only for its own sake but because ecosystems provide services such as pollination, clean water and carbon storage. Protecting and restoring habitats, reducing pollution and managing resources sustainably can slow the decline, but action needs to be coordinated and scaled up.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Habitat loss pollution climate stress and overharvesting accelerate extinction biodiversity underpins ecosystem services and needs which remains important for policy.",
+      "No species has ever disappeared and nature is improving everywhere which remains important for policy and practice in contemporary academic.",
+      "Domestic pet breeding tips wild ecosystems are ignored for most which remains important for policy and practice in contemporary academic.",
+      "Habitat destruction should increase to boost jobs for most learners which remains important for policy and practice in contemporary academic."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Habitat loss pollution climate stress and overharvesting accelerate extinction biodiversity underpins ecosystem services and needs which remains important for policy."
+    ],
+    "audio_path": "hcs/Biodiversity Loss.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Biodiversity Loss.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386a3"
+    },
+    "id": 19,
+    "skill": "highlight_correct_summary",
+    "name": "Public Health Campaigns",
+    "role": 10,
+    "text": "Governments and health organisations use campaigns to encourage people to vaccinate, quit smoking, exercise more or eat more healthily. Such campaigns can raise awareness and shift social norms, but behaviour change is often slow and uneven. Messages need to be clear, credible and tailored to the audience. Fear-based appeals can backfire if they make people feel helpless; emphasising benefits and practical steps often works better. Trust in the source matters: people are more likely to act when they believe the message and the messenger. Campaigns are usually one part of a broader strategy that also includes laws, taxes, and access to services. Evaluating campaigns is important so that resources go to what works. Public health communication has become more challenging in an era of social media and misinformation, so coordination between experts, media and platforms is increasingly important.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "Public health campaigns work best with clear trusted messages practical steps and backing from services which remains important for policy.",
+      "Campaigns are identical for every audience and always succeed instantly which remains important for policy and practice in contemporary academic.",
+      "Fear is the only message that changes behaviour for most which remains important for policy and practice in contemporary academic.",
+      "Health risks should never be mentioned to avoid worry for which remains important for policy and practice in contemporary academic."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "Public health campaigns work best with clear trusted messages practical steps and backing from services which remains important for policy."
+    ],
+    "audio_path": "hcs/Public Health Campaigns.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Public Health Campaigns.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386a4"
+    },
+    "id": 20,
+    "skill": "highlight_correct_summary",
+    "name": "Artificial Intelligence Ethics",
+    "role": 10,
+    "text": "Artificial intelligence is being used to make decisions in hiring, lending, policing and many other areas. When the data or the design of the system is biased, the outcomes can be unfair. For example, if past hiring decisions were discriminatory, a model trained on that data may learn to replicate that bias. There are also concerns about privacy, transparency and accountability. Who is responsible when an automated system makes a harmful or wrong decision? Many argue that we need clear standards, audits and regulation so that AI is used in ways that are fair, explainable and aligned with human values. Research on fairness in machine learning is growing, and some companies and governments have adopted guidelines. The debate is not only technical but also ethical and legal, and it will shape how we live and work in the coming decades.",
+    "question": "Which option best summarises the recording?",
+    "options": [
+      "AI in hiring credit and policing can encode bias and harm standards audits and regulation which remains important for policy.",
+      "AI is infallible and biased training data is irrelevant for which remains important for policy and practice in contemporary academic.",
+      "Smartphone speed benchmarks only ethics are absent for most learners which remains important for policy and practice in contemporary academic.",
+      "AI should stay completely unregulated for most learners today in which remains important for policy and practice in contemporary academic."
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "AI in hiring credit and policing can encode bias and harm standards audits and regulation which remains important for policy."
+    ],
+    "audio_path": "hcs/Artificial Intelligence Ethics.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/hcs/Artificial Intelligence Ethics.mp3"
+  }
+]

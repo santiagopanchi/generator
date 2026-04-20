@@ -1,0 +1,982 @@
+[
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938801"
+    },
+    "id": 1,
+    "skill": "repeat_sentence",
+    "name": "repeat0001",
+    "role": 1,
+    "text": "The minimum mark for distinction is 75.",
+    "answer": "The minimum mark for distinction is 75.",
+    "audio_path": "repeatsentence/repeat0001.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0001.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938802"
+    },
+    "id": 2,
+    "skill": "repeat_sentence",
+    "name": "repeat0002",
+    "role": 1,
+    "text": "Students must register online before the first week of classes.",
+    "answer": "Students must register online before the first week of classes.",
+    "audio_path": "repeatsentence/repeat0002.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0002.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938803"
+    },
+    "id": 3,
+    "skill": "repeat_sentence",
+    "name": "repeat0003",
+    "role": 1,
+    "text": "The lecture will be recorded and posted on the course website.",
+    "answer": "The lecture will be recorded and posted on the course website.",
+    "audio_path": "repeatsentence/repeat0003.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0003.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938804"
+    },
+    "id": 4,
+    "skill": "repeat_sentence",
+    "name": "repeat0004",
+    "role": 1,
+    "text": "Please turn off your mobile phone during the examination.",
+    "answer": "Please turn off your mobile phone during the examination.",
+    "audio_path": "repeatsentence/repeat0004.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0004.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938805"
+    },
+    "id": 5,
+    "skill": "repeat_sentence",
+    "name": "repeat0005",
+    "role": 1,
+    "text": "Attendance at tutorials is strongly recommended but not compulsory.",
+    "answer": "Attendance at tutorials is strongly recommended but not compulsory.",
+    "audio_path": "repeatsentence/repeat0005.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0005.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938806"
+    },
+    "id": 6,
+    "skill": "repeat_sentence",
+    "name": "repeat0006",
+    "role": 1,
+    "text": "The deadline for the essay has been extended by three days.",
+    "answer": "The deadline for the essay has been extended by three days.",
+    "audio_path": "repeatsentence/repeat0006.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0006.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938807"
+    },
+    "id": 7,
+    "skill": "repeat_sentence",
+    "name": "repeat0007",
+    "role": 1,
+    "text": "All borrowed books must be returned before the end of term.",
+    "answer": "All borrowed books must be returned before the end of term.",
+    "audio_path": "repeatsentence/repeat0007.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0007.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938808"
+    },
+    "id": 8,
+    "skill": "repeat_sentence",
+    "name": "repeat0008",
+    "role": 1,
+    "text": "The seminar room is on the second floor next to the lift.",
+    "answer": "The seminar room is on the second floor next to the lift.",
+    "audio_path": "repeatsentence/repeat0008.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0008.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938809"
+    },
+    "id": 9,
+    "skill": "repeat_sentence",
+    "name": "repeat0009",
+    "role": 1,
+    "text": "Group work will count for twenty percent of the final grade.",
+    "answer": "Group work will count for twenty percent of the final grade.",
+    "audio_path": "repeatsentence/repeat0009.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0009.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938810"
+    },
+    "id": 10,
+    "skill": "repeat_sentence",
+    "name": "repeat0010",
+    "role": 1,
+    "text": "You can download the reading list from the department homepage.",
+    "answer": "You can download the reading list from the department homepage.",
+    "audio_path": "repeatsentence/repeat0010.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0010.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938811"
+    },
+    "id": 11,
+    "skill": "repeat_sentence",
+    "name": "repeat0011",
+    "role": 1,
+    "text": "The mid-term test covers only the material from weeks one to six.",
+    "answer": "The mid-term test covers only the material from weeks one to six.",
+    "audio_path": "repeatsentence/repeat0011.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0011.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938812"
+    },
+    "id": 12,
+    "skill": "repeat_sentence",
+    "name": "repeat0012",
+    "role": 1,
+    "text": "Plagiarism may result in a fail grade for the whole module.",
+    "answer": "Plagiarism may result in a fail grade for the whole module.",
+    "audio_path": "repeatsentence/repeat0012.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0012.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938813"
+    },
+    "id": 13,
+    "skill": "repeat_sentence",
+    "name": "repeat0013",
+    "role": 1,
+    "text": "Office hours are held every Tuesday afternoon from two to four.",
+    "answer": "Office hours are held every Tuesday afternoon from two to four.",
+    "audio_path": "repeatsentence/repeat0013.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0013.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938814"
+    },
+    "id": 14,
+    "skill": "repeat_sentence",
+    "name": "repeat0014",
+    "role": 1,
+    "text": "The library catalogue can be searched from any computer on campus.",
+    "answer": "The library catalogue can be searched from any computer on campus.",
+    "audio_path": "repeatsentence/repeat0014.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0014.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938815"
+    },
+    "id": 15,
+    "skill": "repeat_sentence",
+    "name": "repeat0015",
+    "role": 1,
+    "text": "Feedback on your draft will be available within ten working days.",
+    "answer": "Feedback on your draft will be available within ten working days.",
+    "audio_path": "repeatsentence/repeat0015.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0015.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938816"
+    },
+    "id": 16,
+    "skill": "repeat_sentence",
+    "name": "repeat0016",
+    "role": 1,
+    "text": "The field trip is optional and costs thirty pounds per student.",
+    "answer": "The field trip is optional and costs thirty pounds per student.",
+    "audio_path": "repeatsentence/repeat0016.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0016.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938817"
+    },
+    "id": 17,
+    "skill": "repeat_sentence",
+    "name": "repeat0017",
+    "role": 1,
+    "text": "You should bring a valid student card to all written exams.",
+    "answer": "You should bring a valid student card to all written exams.",
+    "audio_path": "repeatsentence/repeat0017.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0017.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938818"
+    },
+    "id": 18,
+    "skill": "repeat_sentence",
+    "name": "repeat0018",
+    "role": 1,
+    "text": "The guest speaker will talk about climate change next Wednesday.",
+    "answer": "The guest speaker will talk about climate change next Wednesday.",
+    "audio_path": "repeatsentence/repeat0018.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0018.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938819"
+    },
+    "id": 19,
+    "skill": "repeat_sentence",
+    "name": "repeat0019",
+    "role": 1,
+    "text": "Laboratory coats and safety glasses are required in this room.",
+    "answer": "Laboratory coats and safety glasses are required in this room.",
+    "audio_path": "repeatsentence/repeat0019.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0019.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938820"
+    },
+    "id": 20,
+    "skill": "repeat_sentence",
+    "name": "repeat0020",
+    "role": 1,
+    "text": "Your student number must appear at the top of every page.",
+    "answer": "Your student number must appear at the top of every page.",
+    "audio_path": "repeatsentence/repeat0020.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0020.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938821"
+    },
+    "id": 21,
+    "skill": "repeat_sentence",
+    "name": "repeat0021",
+    "role": 1,
+    "text": "The tutor highlights regular attendance for better academic performance.",
+    "answer": "The tutor highlights regular attendance for better academic performance.",
+    "audio_path": "repeatsentence/repeat0021.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0021.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938822"
+    },
+    "id": 22,
+    "skill": "repeat_sentence",
+    "name": "repeat0022",
+    "role": 1,
+    "text": "The lecturer requires timely submissions to improve long-term retention.",
+    "answer": "The lecturer requires timely submissions to improve long-term retention.",
+    "audio_path": "repeatsentence/repeat0022.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0022.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938823"
+    },
+    "id": 23,
+    "skill": "repeat_sentence",
+    "name": "repeat0023",
+    "role": 1,
+    "text": "The university supports weekly revision during laboratory sessions.",
+    "answer": "The university supports weekly revision during laboratory sessions.",
+    "audio_path": "repeatsentence/repeat0023.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0023.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938824"
+    },
+    "id": 24,
+    "skill": "repeat_sentence",
+    "name": "repeat0024",
+    "role": 1,
+    "text": "Our department clarifies clear communication for better academic performance.",
+    "answer": "Our department clarifies clear communication for better academic performance.",
+    "audio_path": "repeatsentence/repeat0024.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0024.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938825"
+    },
+    "id": 25,
+    "skill": "repeat_sentence",
+    "name": "repeat0025",
+    "role": 1,
+    "text": "Students requires careful note-taking in all major assignments.",
+    "answer": "Students requires careful note-taking in all major assignments.",
+    "audio_path": "repeatsentence/repeat0025.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0025.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938826"
+    },
+    "id": 26,
+    "skill": "repeat_sentence",
+    "name": "repeat0026",
+    "role": 1,
+    "text": "The university improves group collaboration throughout the semester.",
+    "answer": "The university improves group collaboration throughout the semester.",
+    "audio_path": "repeatsentence/repeat0026.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0026.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938827"
+    },
+    "id": 27,
+    "skill": "repeat_sentence",
+    "name": "repeat0027",
+    "role": 1,
+    "text": "This policy improves regular attendance across every course module.",
+    "answer": "This policy improves regular attendance across every course module.",
+    "audio_path": "repeatsentence/repeat0027.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0027.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938828"
+    },
+    "id": 28,
+    "skill": "repeat_sentence",
+    "name": "repeat0028",
+    "role": 1,
+    "text": "Students recommends accurate referencing across every course module.",
+    "answer": "Students recommends accurate referencing across every course module.",
+    "audio_path": "repeatsentence/repeat0028.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0028.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938829"
+    },
+    "id": 29,
+    "skill": "repeat_sentence",
+    "name": "repeat0029",
+    "role": 1,
+    "text": "The workshop recommends accurate referencing to improve long-term retention.",
+    "answer": "The workshop recommends accurate referencing to improve long-term retention.",
+    "audio_path": "repeatsentence/repeat0029.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0029.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993882a"
+    },
+    "id": 30,
+    "skill": "repeat_sentence",
+    "name": "repeat0030",
+    "role": 1,
+    "text": "The committee highlights evidence-based writing in all major assignments.",
+    "answer": "The committee highlights evidence-based writing in all major assignments.",
+    "audio_path": "repeatsentence/repeat0030.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0030.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993882b"
+    },
+    "id": 31,
+    "skill": "repeat_sentence",
+    "name": "repeat0031",
+    "role": 1,
+    "text": "The committee confirms careful note-taking across every course module.",
+    "answer": "The committee confirms careful note-taking across every course module.",
+    "audio_path": "repeatsentence/repeat0031.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0031.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993882c"
+    },
+    "id": 32,
+    "skill": "repeat_sentence",
+    "name": "repeat0032",
+    "role": 1,
+    "text": "This policy clarifies evidence-based writing as part of university policy.",
+    "answer": "This policy clarifies evidence-based writing as part of university policy.",
+    "audio_path": "repeatsentence/repeat0032.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0032.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993882d"
+    },
+    "id": 33,
+    "skill": "repeat_sentence",
+    "name": "repeat0033",
+    "role": 1,
+    "text": "Our department confirms critical thinking in all major assignments.",
+    "answer": "Our department confirms critical thinking in all major assignments.",
+    "audio_path": "repeatsentence/repeat0033.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0033.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993882e"
+    },
+    "id": 34,
+    "skill": "repeat_sentence",
+    "name": "repeat0034",
+    "role": 1,
+    "text": "Our department explains careful note-taking to improve long-term retention.",
+    "answer": "Our department explains careful note-taking to improve long-term retention.",
+    "audio_path": "repeatsentence/repeat0034.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0034.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993882f"
+    },
+    "id": 35,
+    "skill": "repeat_sentence",
+    "name": "repeat0035",
+    "role": 1,
+    "text": "The committee recommends timely submissions before the final assessment.",
+    "answer": "The committee recommends timely submissions before the final assessment.",
+    "audio_path": "repeatsentence/repeat0035.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0035.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938830"
+    },
+    "id": 36,
+    "skill": "repeat_sentence",
+    "name": "repeat0036",
+    "role": 1,
+    "text": "The workshop supports timely submissions as part of university policy.",
+    "answer": "The workshop supports timely submissions as part of university policy.",
+    "audio_path": "repeatsentence/repeat0036.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0036.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938831"
+    },
+    "id": 37,
+    "skill": "repeat_sentence",
+    "name": "repeat0037",
+    "role": 1,
+    "text": "Students updates critical thinking during laboratory sessions.",
+    "answer": "Students updates critical thinking during laboratory sessions.",
+    "audio_path": "repeatsentence/repeat0037.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0037.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938832"
+    },
+    "id": 38,
+    "skill": "repeat_sentence",
+    "name": "repeat0038",
+    "role": 1,
+    "text": "Students recommends regular attendance for better academic performance.",
+    "answer": "Students recommends regular attendance for better academic performance.",
+    "audio_path": "repeatsentence/repeat0038.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0038.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938833"
+    },
+    "id": 39,
+    "skill": "repeat_sentence",
+    "name": "repeat0039",
+    "role": 1,
+    "text": "The report improves careful note-taking throughout the semester.",
+    "answer": "The report improves careful note-taking throughout the semester.",
+    "audio_path": "repeatsentence/repeat0039.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0039.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938834"
+    },
+    "id": 40,
+    "skill": "repeat_sentence",
+    "name": "repeat0040",
+    "role": 1,
+    "text": "The workshop updates weekly revision for better academic performance.",
+    "answer": "The workshop updates weekly revision for better academic performance.",
+    "audio_path": "repeatsentence/repeat0040.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0040.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938835"
+    },
+    "id": 41,
+    "skill": "repeat_sentence",
+    "name": "repeat0041",
+    "role": 1,
+    "text": "This policy confirms accurate referencing during laboratory sessions.",
+    "answer": "This policy confirms accurate referencing during laboratory sessions.",
+    "audio_path": "repeatsentence/repeat0041.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0041.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938836"
+    },
+    "id": 42,
+    "skill": "repeat_sentence",
+    "name": "repeat0042",
+    "role": 1,
+    "text": "The tutor emphasizes careful note-taking in all major assignments.",
+    "answer": "The tutor emphasizes careful note-taking in all major assignments.",
+    "audio_path": "repeatsentence/repeat0042.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0042.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938837"
+    },
+    "id": 43,
+    "skill": "repeat_sentence",
+    "name": "repeat0043",
+    "role": 1,
+    "text": "This policy confirms regular attendance before the final assessment.",
+    "answer": "This policy confirms regular attendance before the final assessment.",
+    "audio_path": "repeatsentence/repeat0043.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0043.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938838"
+    },
+    "id": 44,
+    "skill": "repeat_sentence",
+    "name": "repeat0044",
+    "role": 1,
+    "text": "The workshop improves evidence-based writing for better academic performance.",
+    "answer": "The workshop improves evidence-based writing for better academic performance.",
+    "audio_path": "repeatsentence/repeat0044.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0044.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938839"
+    },
+    "id": 45,
+    "skill": "repeat_sentence",
+    "name": "repeat0045",
+    "role": 1,
+    "text": "Our department improves early registration in all major assignments.",
+    "answer": "Our department improves early registration in all major assignments.",
+    "audio_path": "repeatsentence/repeat0045.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0045.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993883a"
+    },
+    "id": 46,
+    "skill": "repeat_sentence",
+    "name": "repeat0046",
+    "role": 1,
+    "text": "Researchers supports careful note-taking in all major assignments.",
+    "answer": "Researchers supports careful note-taking in all major assignments.",
+    "audio_path": "repeatsentence/repeat0046.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0046.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993883b"
+    },
+    "id": 47,
+    "skill": "repeat_sentence",
+    "name": "repeat0047",
+    "role": 1,
+    "text": "The university updates timely submissions before the final assessment.",
+    "answer": "The university updates timely submissions before the final assessment.",
+    "audio_path": "repeatsentence/repeat0047.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0047.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993883c"
+    },
+    "id": 48,
+    "skill": "repeat_sentence",
+    "name": "repeat0048",
+    "role": 1,
+    "text": "The tutor confirms critical thinking as part of university policy.",
+    "answer": "The tutor confirms critical thinking as part of university policy.",
+    "audio_path": "repeatsentence/repeat0048.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0048.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993883d"
+    },
+    "id": 49,
+    "skill": "repeat_sentence",
+    "name": "repeat0049",
+    "role": 1,
+    "text": "The university supports early registration throughout the semester.",
+    "answer": "The university supports early registration throughout the semester.",
+    "audio_path": "repeatsentence/repeat0049.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0049.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993883e"
+    },
+    "id": 50,
+    "skill": "repeat_sentence",
+    "name": "repeat0050",
+    "role": 1,
+    "text": "The lecturer updates clear communication throughout the semester.",
+    "answer": "The lecturer updates clear communication throughout the semester.",
+    "audio_path": "repeatsentence/repeat0050.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0050.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993883f"
+    },
+    "id": 51,
+    "skill": "repeat_sentence",
+    "name": "repeat0051",
+    "role": 1,
+    "text": "The university confirms weekly revision to improve long-term retention.",
+    "answer": "The university confirms weekly revision to improve long-term retention.",
+    "audio_path": "repeatsentence/repeat0051.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0051.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938840"
+    },
+    "id": 52,
+    "skill": "repeat_sentence",
+    "name": "repeat0052",
+    "role": 1,
+    "text": "Students confirms critical thinking as part of university policy.",
+    "answer": "Students confirms critical thinking as part of university policy.",
+    "audio_path": "repeatsentence/repeat0052.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0052.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938841"
+    },
+    "id": 53,
+    "skill": "repeat_sentence",
+    "name": "repeat0053",
+    "role": 1,
+    "text": "The university highlights timely submissions across every course module.",
+    "answer": "The university highlights timely submissions across every course module.",
+    "audio_path": "repeatsentence/repeat0053.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0053.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938842"
+    },
+    "id": 54,
+    "skill": "repeat_sentence",
+    "name": "repeat0054",
+    "role": 1,
+    "text": "The tutor supports group collaboration to improve long-term retention.",
+    "answer": "The tutor supports group collaboration to improve long-term retention.",
+    "audio_path": "repeatsentence/repeat0054.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0054.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938843"
+    },
+    "id": 55,
+    "skill": "repeat_sentence",
+    "name": "repeat0055",
+    "role": 1,
+    "text": "The committee explains regular attendance for better academic performance.",
+    "answer": "The committee explains regular attendance for better academic performance.",
+    "audio_path": "repeatsentence/repeat0055.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0055.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938844"
+    },
+    "id": 56,
+    "skill": "repeat_sentence",
+    "name": "repeat0056",
+    "role": 1,
+    "text": "Our department confirms evidence-based writing before the final assessment.",
+    "answer": "Our department confirms evidence-based writing before the final assessment.",
+    "audio_path": "repeatsentence/repeat0056.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0056.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938845"
+    },
+    "id": 57,
+    "skill": "repeat_sentence",
+    "name": "repeat0057",
+    "role": 1,
+    "text": "The university clarifies careful note-taking to improve long-term retention.",
+    "answer": "The university clarifies careful note-taking to improve long-term retention.",
+    "audio_path": "repeatsentence/repeat0057.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0057.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938846"
+    },
+    "id": 58,
+    "skill": "repeat_sentence",
+    "name": "repeat0058",
+    "role": 1,
+    "text": "The report highlights clear communication to meet course requirements.",
+    "answer": "The report highlights clear communication to meet course requirements.",
+    "audio_path": "repeatsentence/repeat0058.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0058.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938847"
+    },
+    "id": 59,
+    "skill": "repeat_sentence",
+    "name": "repeat0059",
+    "role": 1,
+    "text": "The lecturer clarifies timely submissions throughout the semester.",
+    "answer": "The lecturer clarifies timely submissions throughout the semester.",
+    "audio_path": "repeatsentence/repeat0059.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0059.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938848"
+    },
+    "id": 60,
+    "skill": "repeat_sentence",
+    "name": "repeat0060",
+    "role": 1,
+    "text": "This policy highlights weekly revision before the final assessment.",
+    "answer": "This policy highlights weekly revision before the final assessment.",
+    "audio_path": "repeatsentence/repeat0060.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0060.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938849"
+    },
+    "id": 61,
+    "skill": "repeat_sentence",
+    "name": "repeat0061",
+    "role": 1,
+    "text": "Students improves weekly revision for better academic performance.",
+    "answer": "Students improves weekly revision for better academic performance.",
+    "audio_path": "repeatsentence/repeat0061.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0061.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993884a"
+    },
+    "id": 62,
+    "skill": "repeat_sentence",
+    "name": "repeat0062",
+    "role": 1,
+    "text": "The tutor clarifies careful note-taking in all major assignments.",
+    "answer": "The tutor clarifies careful note-taking in all major assignments.",
+    "audio_path": "repeatsentence/repeat0062.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0062.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993884b"
+    },
+    "id": 63,
+    "skill": "repeat_sentence",
+    "name": "repeat0063",
+    "role": 1,
+    "text": "The report explains weekly revision for better academic performance.",
+    "answer": "The report explains weekly revision for better academic performance.",
+    "audio_path": "repeatsentence/repeat0063.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0063.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993884c"
+    },
+    "id": 64,
+    "skill": "repeat_sentence",
+    "name": "repeat0064",
+    "role": 1,
+    "text": "The workshop updates early registration throughout the semester.",
+    "answer": "The workshop updates early registration throughout the semester.",
+    "audio_path": "repeatsentence/repeat0064.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0064.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993884d"
+    },
+    "id": 65,
+    "skill": "repeat_sentence",
+    "name": "repeat0065",
+    "role": 1,
+    "text": "Researchers emphasizes clear communication as part of university policy.",
+    "answer": "Researchers emphasizes clear communication as part of university policy.",
+    "audio_path": "repeatsentence/repeat0065.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0065.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993884e"
+    },
+    "id": 66,
+    "skill": "repeat_sentence",
+    "name": "repeat0066",
+    "role": 1,
+    "text": "Researchers supports group collaboration across every course module.",
+    "answer": "Researchers supports group collaboration across every course module.",
+    "audio_path": "repeatsentence/repeat0066.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0066.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993884f"
+    },
+    "id": 67,
+    "skill": "repeat_sentence",
+    "name": "repeat0067",
+    "role": 1,
+    "text": "The report explains timely submissions to meet course requirements.",
+    "answer": "The report explains timely submissions to meet course requirements.",
+    "audio_path": "repeatsentence/repeat0067.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0067.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938850"
+    },
+    "id": 68,
+    "skill": "repeat_sentence",
+    "name": "repeat0068",
+    "role": 1,
+    "text": "The university recommends evidence-based writing for better academic performance.",
+    "answer": "The university recommends evidence-based writing for better academic performance.",
+    "audio_path": "repeatsentence/repeat0068.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0068.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938851"
+    },
+    "id": 69,
+    "skill": "repeat_sentence",
+    "name": "repeat0069",
+    "role": 1,
+    "text": "Students explains regular attendance in all major assignments.",
+    "answer": "Students explains regular attendance in all major assignments.",
+    "audio_path": "repeatsentence/repeat0069.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0069.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938852"
+    },
+    "id": 70,
+    "skill": "repeat_sentence",
+    "name": "repeat0070",
+    "role": 1,
+    "text": "The workshop updates group collaboration to improve long-term retention.",
+    "answer": "The workshop updates group collaboration to improve long-term retention.",
+    "audio_path": "repeatsentence/repeat0070.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/repeatsentence/repeat0070.mp3"
+  }
+]

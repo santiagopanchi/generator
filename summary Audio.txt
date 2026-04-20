@@ -1,0 +1,72 @@
+import json
+import os
+from google.cloud import texttospeech
+from pydub import AudioSegment
+
+# ---------------------------------------------------------
+# Load JSON file
+# ---------------------------------------------------------
+with open("pte_dialog.json", "r") as f:
+    data = json.load(f)
+
+speakers = data["speakers"]
+
+# ---------------------------------------------------------
+# Initialize Google Cloud TTS client
+# ---------------------------------------------------------
+client = texttospeech.TextToSpeechClient()
+
+# Output folder
+os.makedirs("output_audio", exist_ok=True)
+
+# ---------------------------------------------------------
+# Function to synthesize speech for one line
+# ---------------------------------------------------------
+def synthesize_line(text, voice_name, output_path):
+    synthesis_input = texttospeech.SynthesisInput(text=text)
+
+    voice_params = texttospeech.VoiceSelectionParams(
+        language_code="en-US",
+        name=voice_name
+    )
+
+    audio_config = texttospeech.AudioConfig(
+        audio_encoding=texttospeech.AudioEncoding.MP3
+    )
+
+    response = client.synthesize_speech(
+        input=synthesis_input,
+        voice=voice_params,
+        audio_config=audio_config
+    )
+
+    with open(output_path, "wb") as out:
+        out.write(response.audio_content)
+
+# ---------------------------------------------------------
+# Generate audio for each speaker line
+# ---------------------------------------------------------
+audio_segments = []
+
+for speaker in speakers:
+    speaker_id = speaker["id"]
+    voice = speaker["voice"]
+
+    for i, line in enumerate(speaker["lines"]):
+        filename = f"output_audio/{speaker_id}_{i}.mp3"
+        synthesize_line(line, voice, filename)
+
+        # Load into pydub for stitching
+        audio_segments.append(AudioSegment.from_mp3(filename))
+
+# ---------------------------------------------------------
+# Stitch all segments into one final audio
+# ---------------------------------------------------------
+final_audio = AudioSegment.silent(duration=500)
+
+for segment in audio_segments:
+    final_audio += segment + AudioSegment.silent(duration=300)
+
+final_audio.export("output_audio/final_dialog.mp3", format="mp3")
+
+print("Done! Audio saved to output_audio/final_dialog.mp3")

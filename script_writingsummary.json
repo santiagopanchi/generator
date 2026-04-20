@@ -1,0 +1,735 @@
+[
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c01"
+    },
+    "id": 1,
+    "role": 10,
+    "description": "Voter turnout decline",
+    "text": "Voter turnout in many democracies has declined over the past fifty years, despite efforts to make registration and voting easier. Political scientists point to several factors: growing distrust in institutions, the perception that elections change little, and the rise of partisan media that deepen polarisation. In some countries, turnout has fallen below fifty percent for national elections. Low participation tends to favour incumbents and narrow interests, since engaged voters often have stronger views. Compulsory voting, used in Australia and Belgium, raises turnout significantly but faces resistance where freedom includes the right not to vote. Postal and early voting have expanded access, yet gaps remain between younger and older voters. Reversing the trend may require addressing both supply and demand: restoring trust in politics and making participation feel consequential. Civic education and outreach to disengaged groups have shown promise in pilot programmes. The stakes for democratic legitimacy are high. Research continues to inform policy.",
+    "keywords": [
+      "voter turnout",
+      "democracy",
+      "registration",
+      "participation",
+      "compulsory voting",
+      "polarisation",
+      "trust"
+    ],
+    "response": "Voter turnout has fallen in many democracies due to distrust, perceived irrelevance of elections, and partisan media. Low participation favours incumbents; compulsory voting raises turnout but faces resistance. Postal and early voting help, yet age gaps persist. Civic education and outreach show promise. Reversing the trend needs both restoring trust and making participation feel consequential."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c02"
+    },
+    "id": 2,
+    "role": 10,
+    "description": "Carbon pricing debate",
+    "text": "Carbon pricing has emerged as a central tool for reducing greenhouse gas emissions, yet its implementation remains politically contentious. A carbon tax or cap-and-trade system puts a price on emissions, encouraging businesses and consumers to shift towards cleaner options. Economists generally favour it as an efficient, market-based approach. Critics argue that it raises costs for households and industry, particularly in regions dependent on fossil fuels. Rebates or revenue recycling can offset household burdens and build support. Jurisdictions that have introduced carbon pricing, such as British Columbia and the European Union, have seen emissions fall without severe economic harm. Opposition often focuses on competitiveness: industries may relocate to countries without similar policies. Border carbon adjustments aim to level the playing field by taxing imports from low-regulation regions. International coordination could reduce leakage and strengthen the effectiveness of carbon pricing globally. The issue remains complex and evolving. The balance between competing priorities remains difficult to achieve.",
+    "keywords": [
+      "carbon pricing",
+      "emissions",
+      "carbon tax",
+      "cap-and-trade",
+      "rebates",
+      "competitiveness",
+      "border adjustment"
+    ],
+    "response": "Carbon pricing taxes emissions to encourage cleaner choices; economists favour it as efficient. Critics worry about household and industry costs; rebates can offset burdens. British Columbia and the EU have cut emissions without major economic harm. Border carbon adjustments and international coordination address competitiveness and leakage The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c03"
+    },
+    "id": 3,
+    "role": 10,
+    "description": "Crispr gene editing",
+    "text": "Crispr-Cas9 has revolutionised genetic research by allowing precise edits to DNA at a fraction of the cost of earlier techniques. Scientists can now correct disease-causing mutations, engineer crops for resilience, and study gene function with unprecedented accuracy. Clinical trials are underway for inherited conditions such as sickle cell disease. Nevertheless, ethical and safety concerns persist. Germline editing, which alters heritable DNA, raises questions about consent and long-term effects on future generations. Regulatory frameworks vary widely; some countries permit research under strict limits, while others ban it entirely. The 2018 case of genetically edited babies in China sparked global condemnation and calls for moratoria. Experts agree that broad public dialogue and international coordination are needed before any clinical use of heritable editing. Off-target effects and unintended consequences remain technical challenges. The technology holds great promise but demands careful oversight. Ongoing debate shapes the landscape. International cooperation could strengthen efforts in this area.",
+    "keywords": [
+      "Crispr",
+      "gene editing",
+      "DNA",
+      "germline",
+      "ethics",
+      "clinical trials",
+      "regulation"
+    ],
+    "response": "Crispr-Cas9 enables precise, low-cost DNA edits for disease correction, crop engineering, and research. Germline editing raises ethical and safety concerns about consent and future generations. Regulation varies; the 2018 edited-babies case prompted global condemnation. Public dialogue and international coordination are needed before heritable editing, alongside technical oversight The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c04"
+    },
+    "id": 4,
+    "role": 10,
+    "description": "Cryptocurrency regulation",
+    "text": "Cryptocurrencies have grown from a niche experiment into a multi-trillion dollar asset class, yet regulators worldwide struggle to agree on how to treat them. Some see digital currencies as a threat to monetary sovereignty and financial stability; others view them as an innovation deserving room to develop. Approaches range from outright bans to comprehensive frameworks that treat certain tokens as securities. Stablecoins, which peg value to fiat currencies, have drawn particular attention because of their potential to scale payments and their links to traditional finance. Central banks are exploring central bank digital currencies as a public alternative. Consumer protection remains a priority, given frequent fraud and volatility. The lack of harmonised rules creates regulatory arbitrage, with firms relocating to more permissive jurisdictions. Market crashes and exchange collapses have reinforced calls for stronger oversight. The regulatory landscape will likely continue to evolve rapidly. Further study will clarify the picture. Policymakers face trade-offs that require careful consideration.",
+    "keywords": [
+      "cryptocurrency",
+      "regulation",
+      "stablecoins",
+      "CBDC",
+      "securities",
+      "arbitrage",
+      "consumer protection"
+    ],
+    "response": "Cryptocurrency regulation varies from bans to full frameworks; stablecoins and consumer protection attract attention. Central banks are developing digital currencies as public alternatives. Inconsistent rules encourage arbitrage; market crashes reinforce calls for oversight. Regulators balance innovation with stability and sovereignty The issue requires continued attention from policymakers and researchers Coordination across sectors will be essential."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c05"
+    },
+    "id": 5,
+    "role": 10,
+    "description": "Universal basic income trials",
+    "text": "Universal basic income, a periodic cash transfer to all residents without conditions, has been tested in pilot programmes from Finland to Kenya. Proponents argue it reduces poverty, simplifies welfare administration, and provides a floor as automation displaces workers. Critics worry about cost, work disincentives, and whether it should replace or supplement existing programmes. Early results are mixed: Finnish trials showed modest improvements in well-being but no clear employment effect; Kenyan pilots suggest gains in nutrition and entrepreneurship. Funding options include taxes on capital, carbon, or tech; some propose redirecting existing welfare spending. The Covid-19 pandemic renewed interest as governments rolled out emergency cash transfers. Full-scale implementation remains rare, and debate continues on design, generosity, and whether UBI is the right tool for different social goals. Political feasibility varies by context. Long-term fiscal sustainability is a key constraint. Stakeholders hold diverse views. Scholars and practitioners continue to debate the best path forward.",
+    "keywords": [
+      "universal basic income",
+      "UBI",
+      "pilot",
+      "automation",
+      "welfare",
+      "Finland",
+      "Kenya"
+    ],
+    "response": "UBI pilots in Finland and Kenya show mixed results: some well-being gains, unclear employment effects. Proponents stress poverty reduction and simplicity; critics cite cost and work disincentives. Covid-19 revived interest in cash transfers. Full-scale implementation is rare; design, funding, and fiscal sustainability remain debated The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c06"
+    },
+    "id": 6,
+    "role": 10,
+    "description": "Ocean plastic pollution",
+    "text": "Plastic waste in the ocean has become a global crisis, with an estimated eight million tonnes entering marine environments each year. Rivers in Asia and Africa are major pathways; once at sea, plastic breaks into microplastics that enter the food chain. Marine life ingests or becomes entangled in debris; ecosystems from coral reefs to deep trenches are affected. Clean-up efforts face scale and cost challenges; prevention through reduced production and better waste management is widely seen as more effective. International agreements are emerging: the UN is negotiating a treaty to curb plastic pollution. Bioplastics and circular design offer alternatives, but substitution alone will not suffice without systemic shifts in consumption and infrastructure. Public awareness and corporate commitments have grown, yet implementation lags behind pledges. Developing nations need support for waste infrastructure. Consumer choices and producer responsibility both matter. Implementation challenges persist. The balance between competing priorities remains difficult to achieve.",
+    "keywords": [
+      "plastic",
+      "ocean",
+      "microplastics",
+      "marine",
+      "pollution",
+      "UN treaty",
+      "circular economy"
+    ],
+    "response": "Ocean plastic pollution exceeds eight million tonnes yearly; rivers and microplastics threaten marine life and ecosystems. Prevention and waste management beat clean-up. A UN treaty is under negotiation; bioplastics and circular design help but require systemic shifts. Developing nations need infrastructure support. Awareness and corporate pledges outpace implementation The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c07"
+    },
+    "id": 7,
+    "role": 10,
+    "description": "Remote work productivity",
+    "text": "The shift to remote and hybrid work during the pandemic prompted debate over its effects on productivity. Early studies suggested mixed outcomes: some workers reported higher focus without commutes, while others struggled with isolation and blurred boundaries. Employer surveys often showed productivity holding steady or improving, though measurement challenges persist. Collaboration and innovation may suffer without spontaneous interaction; some firms have mandated return-to-office days to preserve culture. Access to remote work remains unequal: knowledge workers benefit most, while frontline and manual workers rarely can. Housing and labour markets have adjusted, with demand shifting toward suburbs and smaller cities. As hybrid becomes standard, questions about performance, wellbeing, and fairness will shape workplace policy for years. Flexible arrangements may improve retention. The long-term impact on innovation and mentorship remains to be seen. The topic attracts ongoing attention. International cooperation could strengthen efforts in this area The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "remote work",
+      "hybrid",
+      "productivity",
+      "collaboration",
+      "inequality",
+      "return to office"
+    ],
+    "response": "Remote and hybrid work show mixed productivity effects: some gain focus, others struggle with isolation. Employers often report stable or higher output; collaboration may suffer. Access is unequal, favouring knowledge workers. Flexible arrangements may improve retention. Housing and labour markets have shifted; policy will shape the future of work The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c08"
+    },
+    "id": 8,
+    "role": 10,
+    "description": "Antimicrobial resistance",
+    "text": "Antimicrobial resistance has been described as a silent pandemic: bacteria, viruses, and parasites evolving to evade drugs that once treated them. Overuse and misuse of antibiotics in human and animal health accelerate the process. Resistant infections cause hundreds of thousands of deaths annually and complicate surgery, chemotherapy, and routine care. New drug development has slowed because antibiotics offer limited profit compared to chronic-disease medications. Stewardship programmes aim to preserve existing drugs through appropriate prescribing and infection control. Agricultural use of antibiotics for growth promotion has been restricted in many regions. Surveillance and diagnostics need strengthening to guide treatment. Without coordinated action, common infections could again become deadly, reversing decades of medical progress. Incentives for new antibiotic research are under discussion. Rapid diagnostics could reduce unnecessary prescribing and preserve effectiveness. Global coordination could improve outcomes. Policymakers face trade-offs that require careful consideration The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "antimicrobial resistance",
+      "antibiotics",
+      "stewardship",
+      "surveillance",
+      "drug development",
+      "agriculture"
+    ],
+    "response": "Antimicrobial resistance threatens modern medicine as pathogens evolve to evade drugs. Overuse in human and animal health accelerates it; new drug development has slowed. Stewardship, surveillance, and restricted agricultural use are essential. Incentives for research and rapid diagnostics matter. Without coordinated action, common infections may again become fatal The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c09"
+    },
+    "id": 9,
+    "role": 10,
+    "description": "Trade wars and tariffs",
+    "text": "Trade tensions between major economies have escalated over the past decade, with tariffs and retaliatory measures affecting billions of dollars in commerce. Protectionist rhetoric has risen in response to job losses, perceived unfair competition, and strategic rivalry. Tariffs raise revenue and protect domestic industries but also increase costs for consumers and downstream producers. Supply chains, already stressed by pandemic and climate shocks, face further disruption. Multilateral bodies like the World Trade Organisation struggle to enforce rules as members bypass dispute mechanisms. Regional agreements and friend-shoring aim to reduce dependence on geopolitical rivals. Economists broadly agree that freer trade raises aggregate welfare, yet distributional effects and political economy complicate policy. The balance between openness and resilience will define trade policy for years. Targeted support for displaced workers could ease adjustment. Reform of dispute resolution is under discussion. Local context matters significantly. Scholars and practitioners continue to debate the best path forward.",
+    "keywords": [
+      "tariffs",
+      "trade war",
+      "protectionism",
+      "WTO",
+      "supply chains",
+      "friend-shoring"
+    ],
+    "response": "Trade tensions have grown with tariffs and retaliation; protectionism responds to job losses and strategic rivalry. Tariffs protect some industries but raise costs. The WTO struggles; regional deals and friend-shoring seek resilience. Worker support and dispute reform are debated. Distributional effects complicate policy despite aggregate gains The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c10"
+    },
+    "id": 10,
+    "role": 10,
+    "description": "Battery storage for renewables",
+    "text": "Battery storage is increasingly seen as essential for integrating wind and solar power into electricity grids. When the sun does not shine or the wind does not blow, batteries can discharge stored energy to balance supply and demand. Lithium-ion costs have fallen sharply, making grid-scale projects economically viable in many regions. Long-duration storage remains a challenge for multi-day lulls; alternatives such as flow batteries and compressed air are in development. Electric vehicles can act as distributed storage if vehicle-to-grid technology scales. Grid operators must manage charging patterns to avoid peak congestion. Policy support, including capacity markets and clean-energy mandates, is driving deployment. As renewables grow, storage will determine how far fossil fuels can be displaced. Raw material supply for lithium and cobalt may become a constraint. Recycling and second-life use of EV batteries could extend resources. Technology may offer new solutions. The balance between competing priorities remains difficult to achieve.",
+    "keywords": [
+      "battery",
+      "storage",
+      "renewables",
+      "grid",
+      "lithium-ion",
+      "vehicle-to-grid",
+      "capacity"
+    ],
+    "response": "Battery storage balances variable wind and solar; lithium-ion costs have fallen. Long-duration storage for multi-day lulls remains challenging. EVs may provide distributed storage via vehicle-to-grid. Raw materials and recycling matter. Policy and capacity markets drive deployment; storage will shape fossil-fuel displacement The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c11"
+    },
+    "id": 11,
+    "role": 10,
+    "description": "Social media and mental health",
+    "text": "The relationship between social media use and mental health has attracted intense research and public concern, particularly among young people. Studies report associations between heavy use and higher rates of anxiety, depression, and body-image issues. Algorithms that prioritise engagement may amplify harmful content and promote comparison. Yet causation is hard to establish: do distressed users spend more time online, or does usage cause distress? Longitudinal and experimental designs offer mixed results. Platform companies face pressure to improve safety features and transparency. Age verification and limits on targeted advertising to minors are among proposed reforms. Some researchers argue that effects depend on how platforms are used rather than time spent alone. Policy and product changes are evolving amid ongoing scientific debate. Parental controls and school programmes may help. The evidence base continues to develop. Research continues to inform policy. International cooperation could strengthen efforts in this area The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "social media",
+      "mental health",
+      "anxiety",
+      "algorithms",
+      "youth",
+      "regulation"
+    ],
+    "response": "Social media is linked to anxiety, depression, and body-image issues, especially among youth; causation remains debated. Algorithms may amplify harmful content. Platforms face pressure for safety and transparency; age checks and ad limits are proposed. Parental controls and school programmes may help. Effects may depend on usage patterns The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c12"
+    },
+    "id": 12,
+    "role": 10,
+    "description": "Inflation and central banks",
+    "text": "Inflation surged in many advanced economies after pandemic stimulus and supply shocks, forcing central banks to raise interest rates aggressively. Higher rates cool demand but also increase borrowing costs for governments, firms, and households. Critics argue that central banks acted too late; others worry that overtightening could trigger recession. Transmission lags mean effects take months to appear. Emerging markets face additional pressure from capital outflows and currency depreciation when rich-country rates rise. Fiscal policy can complement or conflict with monetary tightening. The return of inflation has reignited debate over central bank mandates, independence, and the role of asset purchases. Price stability remains the primary goal, yet distributional and financial-stability concerns complicate decisions. Communication and forward guidance matter for expectations. The neutral rate may have shifted. The issue remains complex and evolving. Policymakers face trade-offs that require careful consideration The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "inflation",
+      "central bank",
+      "interest rates",
+      "monetary policy",
+      "recession",
+      "transmission"
+    ],
+    "response": "Post-pandemic inflation prompted sharp rate rises; central banks balance cooling demand with recession risk. Transmission lags complicate timing; emerging markets face capital outflows. Communication and forward guidance matter. Debate continues on mandates and independence. Price stability is primary, yet distributional and financial concerns matter The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c13"
+    },
+    "id": 13,
+    "role": 10,
+    "description": "Deforestation and supply chains",
+    "text": "Deforestation continues at high rates in the Amazon, Southeast Asia, and central Africa, driven largely by agriculture and logging. Commodity supply chains for soy, palm oil, beef, and timber are major contributors. Companies face growing pressure to eliminate deforestation from their sourcing; regulations in the EU and elsewhere require due diligence. Traceability remains difficult when products pass through multiple intermediaries. Smallholders often lack resources to meet sustainability standards, raising equity concerns. Certification schemes exist but have been criticised for weak enforcement. Indigenous and local communities play a vital role in forest protection, yet land rights are frequently insecure. Halting deforestation requires coordinated action across producers, traders, consumers, and governments. Finance for forest conservation is insufficient. Consumer demand for deforestation-free products is growing. Ongoing debate shapes the landscape. Scholars and practitioners continue to debate the best path forward The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "deforestation",
+      "supply chain",
+      "commodities",
+      "traceability",
+      "certification",
+      "indigenous",
+      "land rights"
+    ],
+    "response": "Deforestation is driven by agriculture and timber; commodity supply chains face pressure to reform. Traceability and smallholder inclusion are challenges. Certification has enforcement gaps; indigenous land rights matter for protection. Finance and consumer demand matter. Halting deforestation needs coordination across producers, traders, and regulators The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c14"
+    },
+    "id": 14,
+    "role": 10,
+    "description": "AI and job displacement",
+    "text": "Artificial intelligence and automation are reshaping labour markets, raising concerns about job displacement and widening inequality. Routine cognitive and manual tasks are most susceptible; creative, social, and physical roles may be harder to automate. Historical precedent suggests technology creates new jobs even as it destroys others, but the pace and scope of change may differ this time. Reskilling and lifelong learning are widely advocated, yet access is uneven. Some propose shorter workweeks or job guarantees to share gains. Regulation of AI in employment, including bias and transparency, is emerging. The distribution of productivity gains between capital and labour will shape outcomes. Preparedness varies by country, sector, and skill level. Transition support for displaced workers is under discussion. Education systems must adapt to prepare students for changing work. Further study will clarify the picture. The balance between competing priorities remains difficult to achieve The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "AI",
+      "automation",
+      "job displacement",
+      "reskilling",
+      "inequality",
+      "productivity"
+    ],
+    "response": "AI and automation threaten routine jobs; creative and social roles are less vulnerable. New roles may emerge, but pace and scope differ from past waves. Reskilling, transition support, and regulation are advocated. Gains distribution between capital and labour will matter. Preparedness varies by sector and skill; education must adapt The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c15"
+    },
+    "id": 15,
+    "role": 10,
+    "description": "Water scarcity and agriculture",
+    "text": "Agriculture accounts for roughly seventy percent of global freshwater use, yet many regions face growing water scarcity. Irrigation has boosted yields but also depleted aquifers and altered river flows. Climate change intensifies droughts and shifts precipitation patterns. Policies that subsidise water or energy for pumping often encourage overuse. Precision irrigation, drought-tolerant crops, and soil management can reduce demand. Virtual water trade, where water-scarce regions import water-intensive goods, shifts pressure across borders. Conflicts over transboundary rivers and groundwater are rising. Sustainable management requires integrated approaches: pricing, allocation rules, and investment in efficiency. Smallholder farmers in dry regions are especially vulnerable; support for adaptation is essential. Groundwater recharge and rainwater harvesting can augment supply. Cooperation on shared basins is increasingly urgent. Stakeholders hold diverse views. International cooperation could strengthen efforts in this area The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "water scarcity",
+      "agriculture",
+      "irrigation",
+      "aquifers",
+      "drought",
+      "virtual water",
+      "transboundary"
+    ],
+    "response": "Agriculture uses most global freshwater; scarcity is growing. Irrigation depletes aquifers; subsidies encourage overuse. Precision farming, drought-tolerant crops, and recharge help. Virtual water trade and transboundary conflicts complicate the picture. Sustainable management needs pricing, allocation, and support for vulnerable farmers The issue requires continued attention from policymakers and researchers Coordination across sectors will be essential."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c16"
+    },
+    "id": 16,
+    "role": 10,
+    "description": "Election integrity and disinformation",
+    "text": "Election integrity faces challenges from disinformation, foreign interference, and erosion of trust in institutions. False or misleading content spreads rapidly on social media, often targeting specific demographics. Fact-checking and platform moderation have limits; some argue they can backfire by drawing attention to false claims. Election administration has become politicised in some countries, with disputes over voting methods and counts. Paper trails and audits are recommended to enable verification. Cybersecurity threats target voter registration and reporting systems. International observers and transparency initiatives aim to bolster confidence. Restoring trust requires action by governments, platforms, civil society, and the media. The stakes are high for democratic legitimacy. Media literacy and civic education can build resilience. Independent oversight bodies play a crucial role. Implementation challenges persist. Policymakers face trade-offs that require careful consideration The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "election",
+      "disinformation",
+      "integrity",
+      "fact-checking",
+      "cybersecurity",
+      "audit",
+      "trust"
+    ],
+    "response": "Election integrity is threatened by disinformation, foreign interference, and politicised administration. Fact-checking has limits; paper trails and audits support verification. Cybersecurity targets registration and reporting. Media literacy and independent oversight help. Governments, platforms, and civil society must work together to restore trust The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c17"
+    },
+    "id": 17,
+    "role": 10,
+    "description": "Quantum computing applications",
+    "text": "Quantum computers exploit the principles of quantum mechanics to perform certain calculations far faster than classical machines. Potential applications include drug discovery, materials design, optimisation, and cryptography. Current devices are noisy and limited in scale; error correction remains a key hurdle. Major technology firms and startups are racing to achieve practical advantage. Cryptography is a double-edged sword: quantum computers could break widely used encryption, while quantum key distribution offers secure alternatives. Governments are investing heavily and preparing post-quantum standards. Timeline estimates vary from years to decades for broad commercial impact. Interdisciplinary collaboration between physicists, computer scientists, and domain experts will determine how quickly benefits materialise. Early use cases may be narrow. The technology could transform fields from logistics to drug design. The topic attracts ongoing attention. Scholars and practitioners continue to debate the best path forward The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "quantum computing",
+      "cryptography",
+      "optimisation",
+      "error correction",
+      "encryption",
+      "post-quantum"
+    ],
+    "response": "Quantum computers promise breakthroughs in drugs, materials, and optimisation but face noise and error-correction challenges. They threaten current encryption; post-quantum standards are in development. Timeline for commercial impact is uncertain; early use may be narrow. Interdisciplinary collaboration will shape when benefits arrive The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c18"
+    },
+    "id": 18,
+    "role": 10,
+    "description": "Housing affordability crisis",
+    "text": "Housing affordability has deteriorated in many cities, with prices outpacing incomes and rental costs consuming large shares of household budgets. Supply constraints, including zoning, permitting, and construction costs, limit new building. Demand is fuelled by low interest rates, population growth, and investment buyers. Young people and low-income renters are disproportionately affected. Policy responses include subsidies, rent control, and efforts to increase supply. Each has trade-offs: subsidies can inflate prices; rent control may reduce investment; upzoning faces local opposition. Homelessness has risen in high-cost regions. The balance between homeowner interests and affordability goals shapes political debate. Structural reforms may be needed for lasting change. Social housing and inclusionary zoning can help. Construction labour shortages add to costs. Global coordination could improve outcomes. The balance between competing priorities remains difficult to achieve The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "housing",
+      "affordability",
+      "supply",
+      "zoning",
+      "rent control",
+      "homelessness"
+    ],
+    "response": "Housing costs outpace incomes; supply constraints and demand pressure worsen affordability. Young and low-income households suffer most. Subsidies, rent control, and supply reforms each have trade-offs. Social housing and inclusionary zoning can help. Homelessness has grown. Lasting change may require structural reform and balancing homeowner interests The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c19"
+    },
+    "id": 19,
+    "role": 10,
+    "description": "Pandemic preparedness",
+    "text": "The Covid-19 pandemic exposed gaps in global pandemic preparedness despite prior warnings. Surveillance, testing, and healthcare capacity were overwhelmed in many countries. Vaccine development succeeded faster than expected, but distribution was unequal; rich nations secured doses while poorer regions waited. International coordination through the WHO and other bodies faced political and logistical obstacles. Stockpiling, regional manufacturing, and technology transfer could improve future response. Antimicrobial resistance and zoonotic spillover from wildlife and livestock remain ongoing risks. Investment in public health infrastructure and research tends to lag until a crisis hits. Building resilience requires sustained commitment and cooperation across borders. Early warning systems and genomic surveillance need strengthening. Financing for pandemic preparedness remains inadequate. Local context matters significantly. International cooperation could strengthen efforts in this area The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "pandemic",
+      "preparedness",
+      "vaccine",
+      "WHO",
+      "surveillance",
+      "zoonotic",
+      "inequity"
+    ],
+    "response": "Covid-19 revealed weaknesses in surveillance, capacity, and vaccine equity. International coordination struggled. Stockpiling, regional manufacturing, and technology transfer could improve future response. Early warning and genomic surveillance need strengthening. Zoonotic and resistance risks persist. Sustained investment and cooperation are needed for resilience The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c20"
+    },
+    "id": 20,
+    "role": 10,
+    "description": "Debt sustainability in developing nations",
+    "text": "Many developing countries face mounting debt burdens as interest rates rise and growth slows. Borrowing surged during the pandemic; repayments now strain budgets and crowd out spending on health and education. Creditors include bilateral lenders, multilateral institutions, and private bondholders, making restructuring complex. The Common Framework for debt treatment has made limited progress. China has become a major creditor, adding geopolitical dimensions. Debt distress can trigger capital flight and currency crises. Advocates call for expanded relief, longer maturities, and contingency financing. Critics worry about moral hazard. Finding a balance between debtor sustainability and creditor recovery will shape development and stability for years. Debt-for-climate or debt-for-nature swaps are under discussion. Transparency in lending terms could improve outcomes. Technology may offer new solutions. Policymakers face trade-offs that require careful consideration The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "debt",
+      "developing countries",
+      "restructuring",
+      "Common Framework",
+      "China",
+      "sustainability"
+    ],
+    "response": "Developing nations struggle with debt as rates rise; pandemic borrowing has raised repayment burdens. Creditor diversity complicates restructuring; the Common Framework has progressed slowly. China's role adds geopolitics. Debt-for-climate swaps and transparency are debated. Relief and sustainability must balance with creditor recovery The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c21"
+    },
+    "id": 21,
+    "role": 10,
+    "description": "Renewable energy subsidies",
+    "text": "Government support for renewable energy has driven rapid growth in wind and solar capacity over the past two decades. Subsidies take the form of feed-in tariffs, tax credits, and renewable mandates. Costs have fallen dramatically, and in many regions renewables are now the cheapest new power source. Critics argue that subsidies distort markets and that fossil fuels also receive support. Phase-out of support raises questions about grid stability and storage. Industrial policy aims to build domestic supply chains for panels and turbines. Trade disputes over solar and wind components have emerged. As renewables mature, the role of subsidies may shift toward integration and flexibility rather than capacity deployment. Permitting and grid connection delays can slow deployment. Community and distributed generation are growing. Research continues to inform policy. Scholars and practitioners continue to debate the best path forward The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "renewables",
+      "subsidies",
+      "feed-in tariff",
+      "solar",
+      "wind",
+      "industrial policy"
+    ],
+    "response": "Renewable subsidies have spurred wind and solar growth; costs have fallen sharply. Critics note market distortion and fossil-fuel support. Phase-out raises grid and storage questions. Permitting and connection delays can slow deployment. Industrial policy and trade disputes shape supply chains. Subsidies may shift toward integration The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c22"
+    },
+    "id": 22,
+    "role": 10,
+    "description": "Migration and ageing societies",
+    "text": "Ageing populations in advanced economies create labour shortages and strain pension and healthcare systems. Migration is often proposed as a way to bolster working-age populations and sustain economic growth. Immigrants tend to be younger and fill gaps in care, technology, and manual work. Yet political resistance to immigration remains strong in many countries, fuelled by cultural and economic anxieties. Integration policies affect outcomes for migrants and host societies. Brain drain from sending countries raises equity concerns. Automation may reduce demand for some migrant labour. The balance between demographic needs and political constraints will shape migration policy. Long-term planning requires realistic projections and inclusive dialogue. Legal pathways and asylum systems need reform. Remittances benefit sending countries significantly. The issue remains complex and evolving. The balance between competing priorities remains difficult to achieve The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "migration",
+      "ageing",
+      "labour shortage",
+      "pensions",
+      "integration",
+      "brain drain"
+    ],
+    "response": "Ageing societies need younger workers; migration can help fill gaps. Political resistance persists; integration and legal pathways matter. Brain drain affects sending countries; remittances help. Automation may alter demand. Policy must balance demographic needs with political realities and inclusive planning The issue requires continued attention from policymakers and researchers Coordination across sectors will be essential."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c23"
+    },
+    "id": 23,
+    "role": 10,
+    "description": "Nuclear energy revival",
+    "text": "Nuclear power is experiencing renewed interest as countries seek low-carbon alternatives to fossil fuels. New builds face high upfront costs and long lead times, while existing plants provide steady baseload power. Small modular reactors promise smaller scale and faster deployment, though none are yet operational at commercial scale. Safety concerns persist after Fukushima; waste disposal remains unresolved in many nations. Advocates stress reliability and emissions reduction; critics point to cost overruns and risk. Government support and streamlined licensing could accelerate deployment. The role of nuclear in the energy transition varies by country: some are extending plant life or expanding, others phasing out. Fusion remains a long-term prospect. Public opinion has shifted in some regions. Uranium supply and geopolitical dependencies add complexity. Ongoing debate shapes the landscape. International cooperation could strengthen efforts in this area The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "nuclear",
+      "SMR",
+      "baseload",
+      "Fukushima",
+      "waste",
+      "fusion"
+    ],
+    "response": "Nuclear power is reconsidered for decarbonisation; new builds are costly and slow. Small modular reactors offer hope but are unproven. Safety and waste concerns remain. Government support and licensing reform could help. Public opinion and uranium supply add complexity. National strategies differ; fusion is still distant The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c24"
+    },
+    "id": 24,
+    "role": 10,
+    "description": "Gig economy regulation",
+    "text": "The gig economy has expanded rapidly, with platforms connecting workers to tasks in delivery, transport, and care. Workers often lack employment protections such as minimum wage, sick leave, and collective bargaining rights. Courts and legislators in several countries have reclassified some gig workers as employees. Platforms argue that flexibility is valued and that reclassification would raise costs. Hybrid models, such as sectoral bargaining or portable benefits, aim to preserve flexibility while improving conditions. Data on earnings and working conditions remains patchy. The balance between innovation, worker welfare, and consumer convenience will shape regulation. Similar debates apply to other forms of non-standard work. Algorithmic management and rating systems affect job security. International coordination on platform labour is limited. Further study will clarify the picture. Policymakers face trade-offs that require careful consideration The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "gig economy",
+      "platform",
+      "employment",
+      "reclassification",
+      "portable benefits",
+      "collective bargaining"
+    ],
+    "response": "Gig workers often lack employment protections; some jurisdictions have reclassified them as employees. Platforms stress flexibility; hybrid models seek portable benefits. Algorithmic management affects workers. Data is limited; international coordination is weak. Regulation must balance innovation, worker welfare, and consumer convenience The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c25"
+    },
+    "id": 25,
+    "role": 10,
+    "description": "Biodiversity loss and business",
+    "text": "Biodiversity loss threatens ecosystem services that underpin economies, from pollination to water purification. Business dependence on nature is increasingly recognised; frameworks such as the TNFD aim to integrate biodiversity into corporate reporting. Supply chains linked to deforestation, overfishing, and pollution face regulatory and reputational risk. Nature-positive investing is growing but standards are nascent. Protected areas and restoration projects can generate carbon credits and other co-benefits. Indigenous and local knowledge is vital for conservation. The Kunming-Montreal agreement sets targets for 2030, yet implementation requires financing and enforcement. Companies that act early may gain advantage; laggards face transition risk. Science-based targets for nature are emerging. The link between climate and biodiversity action is strengthening. Stakeholders hold diverse views. Scholars and practitioners continue to debate the best path forward The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "biodiversity",
+      "TNFD",
+      "ecosystem",
+      "nature-positive",
+      "Kunming-Montreal",
+      "restoration"
+    ],
+    "response": "Biodiversity loss threatens ecosystem services; frameworks like TNFD push corporate disclosure. Supply chains face regulatory risk. Nature-positive investing is growing; protected areas and restoration offer co-benefits. Science-based targets are emerging. The Kunming-Montreal deal sets targets; implementation needs financing. Early movers may gain The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c26"
+    },
+    "id": 26,
+    "role": 10,
+    "description": "Space debris and satellite regulation",
+    "text": "The number of satellites in orbit has surged, raising concerns about congestion, collision risk, and space debris. Defunct satellites and rocket stages persist for decades; fragments from collisions can trigger cascading breakups. Tracking and manoeuvring help but are not foolproof. International guidelines call for end-of-life disposal, yet compliance is uneven. Mega-constellations for broadband add thousands more objects. Liability and responsibility for debris remain unclear. Some advocate for orbital slots or fees to internalise costs. Active debris removal is technically feasible but expensive. As space becomes more crowded, governance will need to evolve to prevent the Kessler syndrome and ensure sustainable use. Light pollution from satellites affects astronomy. Commercial and military actors have divergent interests. Implementation challenges persist. The balance between competing priorities remains difficult to achieve The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "space debris",
+      "satellites",
+      "Kessler",
+      "mega-constellation",
+      "orbital",
+      "disposal"
+    ],
+    "response": "Orbital congestion and debris risk grow as satellite numbers rise. Disposal guidelines exist but compliance varies; mega-constellations add pressure. Liability is unclear; orbital fees and active removal are debated. Light pollution affects astronomy. Governance must evolve to prevent cascading collisions The issue requires continued attention from policymakers and researchers Coordination across sectors will be essential."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c27"
+    },
+    "id": 27,
+    "role": 10,
+    "description": "Healthcare cost containment",
+    "text": "Healthcare costs consume an increasing share of national income in most advanced economies, driven by ageing, technology, and rising prices. Payers seek to contain spending through value-based care, generic substitution, and negotiation with drug and device makers. Preventive care can reduce downstream costs but receives insufficient investment. Administrative overhead adds expense without improving outcomes. International comparisons show wide variation in spending and results; higher cost does not always mean better health. Reform faces resistance from insurers, providers, and pharmaceutical firms. Political will for structural change is often lacking. Balancing access, quality, and sustainability will remain a central policy challenge. Digital health and telemedicine could improve efficiency. Workforce shortages add pressure to costs and access. The topic attracts ongoing attention. International cooperation could strengthen efforts in this area The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "healthcare",
+      "cost",
+      "value-based",
+      "generic",
+      "prevention",
+      "administrative"
+    ],
+    "response": "Healthcare costs rise with ageing and technology; payers pursue value-based care and negotiation. Prevention is underfunded; administrative overhead and workforce shortages add pressure. Digital health may help. International variation shows spending and outcomes are weakly linked. Structural reform faces resistance; balancing access, quality, and sustainability is key The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c28"
+    },
+    "id": 28,
+    "role": 10,
+    "description": "Food security and climate",
+    "text": "Climate change threatens food security through extreme weather, shifting growing seasons, and pest and disease pressure. Agriculture both contributes to and is affected by emissions. Adaptation strategies include drought-resistant crops, irrigation, and altered planting dates. Smallholders in tropical regions are especially vulnerable. Trade can buffer local shocks but depends on open markets. Food waste reduction would ease pressure on supply. Conflict and economic disruption compound climate impacts. Research on climate-resilient varieties and sustainable intensification is essential. Policy must support farmers, protect ecosystems, and maintain affordable food. The interplay of climate, conflict, and economics will define global food security. Fertiliser and energy price spikes add volatility. Crop insurance and early warning systems can build resilience. Global coordination could improve outcomes. Policymakers face trade-offs that require careful consideration The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "food security",
+      "climate",
+      "agriculture",
+      "adaptation",
+      "smallholder",
+      "trade",
+      "resilience"
+    ],
+    "response": "Climate change threatens food security via weather, pests, and shifting seasons. Adaptation includes resilient crops and irrigation; smallholders are vulnerable. Trade, waste reduction, and insurance help. Fertiliser and energy prices add volatility. Climate, conflict, and economics interact; policy must support farmers and affordability The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c29"
+    },
+    "id": 29,
+    "role": 10,
+    "description": "Data privacy and cross-border flows",
+    "text": "Data flows across borders underpin global commerce and digital services, yet privacy regulations differ widely. The GDPR in Europe sets strict rules; other jurisdictions have adopted similar frameworks. Cross-border transfer restrictions can fragment markets and complicate compliance. Companies face conflicting requirements; adequacy decisions and standard contractual clauses aim to bridge gaps. Enforcement is uneven. Emerging issues include government access for law enforcement and national security. Data localisation requirements are rising in some countries. Balancing privacy, innovation, and security is difficult. International cooperation on standards and mutual recognition could reduce friction, but political and legal differences persist. AI and automated decision-making add new privacy concerns. Consent and transparency remain contested. Local context matters significantly. Scholars and practitioners continue to debate the best path forward The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "data privacy",
+      "GDPR",
+      "cross-border",
+      "adequacy",
+      "localisation",
+      "enforcement"
+    ],
+    "response": "Data flows face divergent privacy rules; the GDPR influences global practice. Cross-border transfer limits fragment markets; adequacy and contractual clauses help. Enforcement varies; government access and localisation add complexity. AI raises new privacy concerns. International cooperation could reduce friction but faces political barriers The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c30"
+    },
+    "id": 30,
+    "role": 10,
+    "description": "Fiscal rules and public debt",
+    "text": "Fiscal rules, such as deficit and debt ceilings, aim to constrain government borrowing and ensure sustainability. Their design and enforcement vary; some countries have independent councils, others rely on political commitment. Rules were suspended during the pandemic, and debt levels have risen. Critics argue that rigid rules can be procyclical, forcing cuts during downturns. Escape clauses and flexibility have been introduced. High debt increases vulnerability to interest-rate shocks. The optimal mix of rules, discretion, and institutions is debated. Ageing will add pressure to spending. Credibility and enforcement matter as much as the rules themselves. Investment in productive capacity may warrant flexibility. Political economy often undermines rule compliance. Technology may offer new solutions. The balance between competing priorities remains difficult to achieve The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "fiscal rules",
+      "debt",
+      "deficit",
+      "procyclical",
+      "escape clause",
+      "sustainability"
+    ],
+    "response": "Fiscal rules constrain borrowing; design and enforcement vary. Pandemic suspensions raised debt. Rigid rules can be procyclical; escape clauses add flexibility. High debt raises rate vulnerability. Investment needs and political economy complicate compliance. Optimal design and credible enforcement are debated; ageing will strain budgets The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c31"
+    },
+    "id": 31,
+    "role": 10,
+    "description": "Urban heat islands",
+    "text": "Urban areas are often several degrees warmer than surrounding countryside due to heat absorbed by buildings and pavement, reduced vegetation, and waste heat from vehicles and air conditioning. Heat islands worsen during heatwaves, increasing mortality and energy demand. Green spaces, reflective surfaces, and better building design can mitigate the effect. Trees and parks provide shade and cooling through evapotranspiration. Cool roofs and permeable paving reduce absorption. City planners are integrating heat considerations into urban design. Climate change will intensify heatwaves, making adaptation urgent. Vulnerable populations, including the elderly and outdoor workers, need targeted protection. Investment in cooling measures yields health and energy benefits. Cooling centres and alert systems save lives. Equity in access to green space and cooling is important. Research continues to inform policy. International cooperation could strengthen efforts in this area The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "urban heat island",
+      "heatwave",
+      "green space",
+      "cool roof",
+      "adaptation",
+      "mortality"
+    ],
+    "response": "Urban heat islands raise temperatures via buildings, pavement, and waste heat. Green space, reflective surfaces, and cool roofs can mitigate. Climate change will worsen heatwaves; vulnerable groups need protection. Cooling centres and alert systems help. Urban planning and cooling investments yield health and energy benefits The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c32"
+    },
+    "id": 32,
+    "role": 10,
+    "description": "Supply chain resilience",
+    "text": "Global supply chains, optimised for efficiency, proved vulnerable during the pandemic and subsequent shocks. Shortages of semiconductors, medical supplies, and consumer goods highlighted dependence on distant suppliers and single points of failure. Companies are reassessing just-in-time inventory and diversifying sourcing. Reshoring and friend-shoring aim to reduce geopolitical and logistical risk. Redundancy and buffers add cost but improve resilience. Digital tools can improve visibility and coordination. Climate and conflict add further uncertainty. The trade-off between efficiency and resilience will shape corporate and national strategy. No single approach fits all; context and product matter. Critical goods may warrant special treatment. Supplier relationships and contractual flexibility are being re-evaluated. The issue remains complex and evolving. Policymakers face trade-offs that require careful consideration The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "supply chain",
+      "resilience",
+      "reshoring",
+      "friend-shoring",
+      "semiconductor",
+      "just-in-time"
+    ],
+    "response": "Supply chains optimised for efficiency proved fragile during shocks. Companies are diversifying, reshoring, and adding buffers. Digital tools improve visibility; critical goods may need special treatment. Climate and conflict add risk. Balancing efficiency and resilience will shape strategy; context matters The issue requires continued attention from policymakers and researchers Coordination across sectors will be essential."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c33"
+    },
+    "id": 33,
+    "role": 10,
+    "description": "Education and skills mismatch",
+    "text": "Employers report difficulty finding workers with the right skills, while many graduates are underemployed or in jobs unrelated to their training. The mismatch reflects rapid technological change, lagging curricula, and weak links between education and employment. Vocational and technical pathways are undervalued in some societies. Lifelong learning is advocated but underfunded and fragmented. Credentialisation and micro-credentials aim to signal competency more flexibly. Apprenticeships and work-based learning can bridge theory and practice. Immigration can fill gaps but does not address domestic pipeline issues. Addressing the mismatch requires coordination among educators, employers, and governments. Demographic shifts will amplify the challenge. Career guidance and labour market information need improvement. Employer investment in training has declined in some sectors. Ongoing debate shapes the landscape. Scholars and practitioners continue to debate the best path forward The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "skills",
+      "mismatch",
+      "vocational",
+      "lifelong learning",
+      "micro-credential",
+      "apprenticeship"
+    ],
+    "response": "Skills mismatch leaves employers short and graduates underemployed. Curricula lag technology; vocational paths are undervalued. Lifelong learning and micro-credentials help but need funding. Apprenticeships and career guidance bridge education and work. Employer training investment has fallen. Coordination among educators, employers, and government is essential The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c34"
+    },
+    "id": 34,
+    "role": 10,
+    "description": "Geopolitical fragmentation of tech",
+    "text": "Technology supply chains and standards are increasingly fragmented along geopolitical lines. The US, China, and the EU pursue different approaches to semiconductors, 5G, and data governance. Export controls and investment screening restrict cross-border flows. Splintering may raise costs and slow innovation. Standards bodies face politicisation. Companies must navigate multiple regulatory regimes. Some argue that a bifurcated internet or technology stack is inevitable; others hope for limited decoupling. Resilience and sovereignty motivations drive policy. The outcome will affect global connectivity, competition, and development. Diplomacy and selective cooperation may preserve some common ground. Developing countries face difficult choices. Talent mobility and research collaboration are at risk. Further study will clarify the picture. The balance between competing priorities remains difficult to achieve The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "geopolitics",
+      "technology",
+      "semiconductors",
+      "5G",
+      "fragmentation",
+      "decoupling",
+      "standards"
+    ],
+    "response": "Tech supply chains and standards are fragmenting along US, Chinese, and EU lines. Export controls and divergent governance restrict flows. Costs, innovation, and talent mobility may suffer. Companies navigate multiple regimes. Developing countries face hard choices. Some foresee bifurcation; diplomacy may preserve limited cooperation The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c35"
+    },
+    "id": 35,
+    "role": 10,
+    "description": "Philanthropy and development",
+    "text": "Private philanthropy has grown in scale and ambition, with billionaires pledging large shares of wealth to charitable causes. Foundations fund health, education, and climate initiatives in developing countries. Supporters argue that private capital can move faster and take risks that governments avoid. Critics worry about accountability, agenda-setting by the wealthy, and distortion of national priorities. Coordination with governments and local organisations is often weak. Tax incentives shape giving patterns. Impact measurement remains contested. The role of philanthropy relative to official development assistance is debated. Transparency and inclusive governance could strengthen legitimacy. As wealth concentrates, the influence of large donors will grow. Pledges versus disbursed funds often differ. Long-term sustainability of donor-dependent programmes is a concern. Stakeholders hold diverse views. International cooperation could strengthen efforts in this area The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "philanthropy",
+      "foundation",
+      "development",
+      "accountability",
+      "impact",
+      "ODA"
+    ],
+    "response": "Philanthropy has grown; foundations fund health, education, and climate. Supporters value speed and risk-taking; critics worry about accountability and agenda-setting. Coordination with governments is often weak. Pledges versus disbursements and programme sustainability matter. Transparency and governance could improve legitimacy as donor influence grows The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c36"
+    },
+    "id": 36,
+    "role": 10,
+    "description": "Renewable hydrogen economy",
+    "text": "Hydrogen produced from renewable electricity is seen as a potential solution for decarbonising hard-to-electrify sectors such as heavy industry and long-haul transport. Green hydrogen requires cheap renewable power and efficient electrolysers; costs are falling but remain above fossil alternatives. Infrastructure for production, storage, and transport is limited. Some regions with abundant sun or wind could become exporters. Blue hydrogen from natural gas with carbon capture is promoted as a bridge, though emissions and leakage concerns persist. Policy support and industry commitments are accelerating investment. The scale of the transition is vast; timing and cost will determine how large a role hydrogen plays. Ammonia and other carriers could enable long-distance trade. Certification of low-carbon hydrogen is under development. Implementation challenges persist. Policymakers face trade-offs that require careful consideration The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "hydrogen",
+      "green",
+      "electrolysis",
+      "blue hydrogen",
+      "decarbonisation",
+      "industry"
+    ],
+    "response": "Green hydrogen could decarbonise industry and transport; costs are falling but remain high. Infrastructure is limited; sun- and wind-rich regions may export. Blue hydrogen is a debated bridge. Ammonia and certification matter for trade. Policy and investment are accelerating; scale and cost will define its role The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c37"
+    },
+    "id": 37,
+    "role": 10,
+    "description": "Ageing workforce and retirement",
+    "text": "Workforces in many countries are ageing as life expectancy rises and birth rates fall. Older workers bring experience but may face discrimination and outdated skills. Retirement ages have been raised to sustain pension systems, yet health and employability vary. Flexible arrangements, such as part-time and phased retirement, could retain talent. Automation may disproportionately affect older workers in some sectors. Care responsibilities for elderly parents also constrain participation. Policy must balance pension sustainability, labour supply, and fairness. Age-friendly workplaces and lifelong learning can extend working lives. The transition from work to retirement is becoming more gradual and varied. Incentives to hire and retain older workers are under discussion. Occupational health and workplace adaptation can support extended careers. The topic attracts ongoing attention. Scholars and practitioners continue to debate the best path forward The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "ageing",
+      "workforce",
+      "retirement",
+      "pension",
+      "discrimination",
+      "phased retirement"
+    ],
+    "response": "Ageing workforces bring experience but face skill and discrimination challenges. Retirement ages have risen; flexible and phased arrangements could retain workers. Care duties and automation affect participation. Incentives and workplace adaptation help. Policy must balance pensions, labour supply, and fairness; workplaces and learning matter The issue requires continued attention from policymakers and researchers."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c38"
+    },
+    "id": 38,
+    "role": 10,
+    "description": "Circular economy and waste",
+    "text": "The circular economy aims to minimise waste by designing products for reuse, repair, and recycling. Linear take-make-dispose models strain resources and create pollution. Extended producer responsibility pushes manufacturers to manage end-of-life products. Repair and refurbishment extend product life but face barriers from design and economics. Recycling rates vary by material; plastic and textiles remain challenging. Infrastructure for collection and sorting is costly. Consumer behaviour and business models must shift. Policy levers include standards, taxes, and procurement. Success depends on collaboration across value chains. The transition from linear to circular is gradual and uneven across sectors and regions. Right-to-repair movements are gaining traction. Secondary markets for used goods are expanding. Global coordination could improve outcomes. The balance between competing priorities remains difficult to achieve The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "circular economy",
+      "recycling",
+      "extended producer responsibility",
+      "repair",
+      "waste",
+      "design"
+    ],
+    "response": "The circular economy minimises waste through reuse, repair, and recycling. Producer responsibility and design matter; plastic and textiles are hard. Right-to-repair and secondary markets are growing. Infrastructure and behaviour must change. Policy and value-chain collaboration drive transition; progress is uneven The issue requires continued attention from policymakers and researchers Coordination across sectors will be essential."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c39"
+    },
+    "id": 39,
+    "role": 10,
+    "description": "Central bank digital currency",
+    "text": "Central banks are exploring or piloting digital currencies that would provide a public alternative to private payment systems. Motivations include financial inclusion, payment efficiency, and preserving monetary sovereignty as private stablecoins and tech platforms expand. Design choices involve retail versus wholesale access, privacy, and interoperability with existing systems. Commercial banks worry about disintermediation if deposits shift to central bank accounts. Technical and operational challenges remain. International coordination is needed to manage cross-border flows. Some countries have launched pilots; others are in research phases. The path from pilot to full rollout is uncertain; outcomes will shape the future of money. Programmability and offline use are under study. Cybersecurity and operational resilience are critical. Local context matters significantly. International cooperation could strengthen efforts in this area The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "CBDC",
+      "central bank",
+      "digital currency",
+      "stablecoin",
+      "financial inclusion",
+      "disintermediation"
+    ],
+    "response": "Central banks are developing digital currencies for inclusion, efficiency, and sovereignty. Design involves access, privacy, and interoperability. Banks fear disintermediation. Programmability and cybersecurity matter. Pilots are underway; full rollout is uncertain. Coordination will shape the future of money The issue requires continued attention from policymakers and researchers Coordination across sectors will be essential."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938c40"
+    },
+    "id": 40,
+    "role": 10,
+    "description": "Indigenous knowledge and science",
+    "text": "Indigenous knowledge systems, developed over centuries of observation and practice, offer insights into ecology, medicine, and sustainability. Western science has often marginalised or exploited this knowledge without proper attribution or benefit-sharing. Recognition is growing that integrating diverse knowledge systems can improve research and policy. Climate adaptation, biodiversity conservation, and disaster resilience benefit from local and indigenous perspectives. Free, prior, and informed consent is a principle for engagement. Challenges include differing epistemologies, power imbalances, and intellectual property. Collaborative research that respects sovereignty and shares benefits is advancing. The contribution of indigenous knowledge to global challenges is increasingly acknowledged. Institutional barriers and funding structures often favour Western approaches. Long-term relationships and trust-building are essential for genuine collaboration. Technology may offer new solutions. Policymakers face trade-offs that require careful consideration The implications for policy and practice continue to be widely discussed among experts and stakeholders The implications for policy and practice continue to be widely discussed among experts and stakeholders.",
+    "keywords": [
+      "indigenous knowledge",
+      "science",
+      "sustainability",
+      "FPIC",
+      "biodiversity",
+      "collaboration"
+    ],
+    "response": "Indigenous knowledge offers insights into ecology and sustainability; Western science has often marginalised it. Integration can improve research and policy. FPIC and benefit-sharing guide engagement. Institutional barriers and trust-building matter. Epistemological and power differences persist; collaborative, respectful research is advancing The issue requires continued attention from policymakers and researchers Coordination across sectors will be essential."
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938721"
+    },
+    "id": 1,
+    "skill": "dictation",
+    "name": "dictation0001",
+    "role": 10,
+    "text": "Please submit your assignment before the deadline on Friday.",
+    "answer": "Please submit your assignment before the deadline on Friday.",
+    "audio_path": "dictation/dictation0001.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0001.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938722"
+    },
+    "id": 2,
+    "skill": "dictation",
+    "name": "dictation0002",
+    "role": 10,
+    "text": "Most people learn better when they review information in small chunks.",
+    "answer": "Most people learn better when they review information in small chunks.",
+    "audio_path": "dictation/dictation0002.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0002.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938723"
+    },
+    "id": 3,
+    "skill": "dictation",
+    "name": "dictation0003",
+    "role": 10,
+    "text": "The library will be closed for renovations during the summer break.",
+    "answer": "The library will be closed for renovations during the summer break.",
+    "audio_path": "dictation/dictation0003.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0003.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938724"
+    },
+    "id": 4,
+    "skill": "dictation",
+    "name": "dictation0004",
+    "role": 10,
+    "text": "Researchers collected data from three different regions over two years.",
+    "answer": "Researchers collected data from three different regions over two years.",
+    "audio_path": "dictation/dictation0004.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0004.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938725"
+    },
+    "id": 5,
+    "skill": "dictation",
+    "name": "dictation0005",
+    "role": 10,
+    "text": "A reliable schedule helps teams coordinate their work more effectively.",
+    "answer": "A reliable schedule helps teams coordinate their work more effectively.",
+    "audio_path": "dictation/dictation0005.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0005.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938726"
+    },
+    "id": 6,
+    "skill": "dictation",
+    "name": "dictation0006",
+    "role": 10,
+    "text": "The new policy aims to reduce waste without increasing costs for families.",
+    "answer": "The new policy aims to reduce waste without increasing costs for families.",
+    "audio_path": "dictation/dictation0006.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0006.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938727"
+    },
+    "id": 7,
+    "skill": "dictation",
+    "name": "dictation0007",
+    "role": 10,
+    "text": "Good communication prevents small problems from becoming major issues.",
+    "answer": "Good communication prevents small problems from becoming major issues.",
+    "audio_path": "dictation/dictation0007.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0007.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938728"
+    },
+    "id": 8,
+    "skill": "dictation",
+    "name": "dictation0008",
+    "role": 10,
+    "text": "Climate patterns can shift quickly when ocean temperatures change.",
+    "answer": "Climate patterns can shift quickly when ocean temperatures change.",
+    "audio_path": "dictation/dictation0008.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0008.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938729"
+    },
+    "id": 9,
+    "skill": "dictation",
+    "name": "dictation0009",
+    "role": 10,
+    "text": "Please remember to attach the document before you send the email.",
+    "answer": "Please remember to attach the document before you send the email.",
+    "audio_path": "dictation/dictation0009.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0009.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938730"
+    },
+    "id": 10,
+    "skill": "dictation",
+    "name": "dictation0010",
+    "role": 10,
+    "text": "The committee will announce the final decision next week.",
+    "answer": "The committee will announce the final decision next week.",
+    "audio_path": "dictation/dictation0010.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0010.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938731"
+    },
+    "id": 11,
+    "skill": "dictation",
+    "name": "dictation0011",
+    "role": 10,
+    "text": "Technology can improve access to education in remote communities.",
+    "answer": "Technology can improve access to education in remote communities.",
+    "audio_path": "dictation/dictation0011.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0011.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938732"
+    },
+    "id": 12,
+    "skill": "dictation",
+    "name": "dictation0012",
+    "role": 10,
+    "text": "A balanced diet includes vegetables, whole grains, and enough protein.",
+    "answer": "A balanced diet includes vegetables, whole grains, and enough protein.",
+    "audio_path": "dictation/dictation0012.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0012.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938733"
+    },
+    "id": 13,
+    "skill": "dictation",
+    "name": "dictation0013",
+    "role": 10,
+    "text": "The conference starts at nine, so please arrive at least ten minutes early.",
+    "answer": "The conference starts at nine, so please arrive at least ten minutes early.",
+    "audio_path": "dictation/dictation0013.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0013.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938734"
+    },
+    "id": 14,
+    "skill": "dictation",
+    "name": "dictation0014",
+    "role": 10,
+    "text": "When demand increases, prices tend to rise unless supply expands.",
+    "answer": "When demand increases, prices tend to rise unless supply expands.",
+    "audio_path": "dictation/dictation0014.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0014.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938735"
+    },
+    "id": 15,
+    "skill": "dictation",
+    "name": "dictation0015",
+    "role": 10,
+    "text": "The survey results were surprising, but the sample size was small.",
+    "answer": "The survey results were surprising, but the sample size was small.",
+    "audio_path": "dictation/dictation0015.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0015.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938736"
+    },
+    "id": 16,
+    "skill": "dictation",
+    "name": "dictation0016",
+    "role": 10,
+    "text": "Students should take notes during lectures to improve long-term memory.",
+    "answer": "Students should take notes during lectures to improve long-term memory.",
+    "audio_path": "dictation/dictation0016.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0016.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938737"
+    },
+    "id": 17,
+    "skill": "dictation",
+    "name": "dictation0017",
+    "role": 10,
+    "text": "Public transport is more efficient when services run frequently.",
+    "answer": "Public transport is more efficient when services run frequently.",
+    "audio_path": "dictation/dictation0017.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0017.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938738"
+    },
+    "id": 18,
+    "skill": "dictation",
+    "name": "dictation0018",
+    "role": 10,
+    "text": "Please check the instructions carefully before you begin the experiment.",
+    "answer": "Please check the instructions carefully before you begin the experiment.",
+    "audio_path": "dictation/dictation0018.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0018.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938739"
+    },
+    "id": 19,
+    "skill": "dictation",
+    "name": "dictation0019",
+    "role": 10,
+    "text": "Effective leaders set clear priorities and remove unnecessary obstacles.",
+    "answer": "Effective leaders set clear priorities and remove unnecessary obstacles.",
+    "audio_path": "dictation/dictation0019.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0019.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938740"
+    },
+    "id": 20,
+    "skill": "dictation",
+    "name": "dictation0020",
+    "role": 10,
+    "text": "Regular practice builds confidence, even when progress feels slow at first.",
+    "answer": "Regular practice builds confidence, even when progress feels slow at first.",
+    "audio_path": "dictation/dictation0020.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0020.mp3"
+  }
+]

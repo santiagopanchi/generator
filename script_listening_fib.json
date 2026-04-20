@@ -1,0 +1,222 @@
+[
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938801" },
+    "id": 1,
+    "skill": "listening_fib",
+    "name": "fib0001",
+    "role": 10,
+    "text": "Salt marshes and mangroves absorb storm surge energy and filter river runoff before it reaches the ocean. When those wetlands are filled for housing, coastal towns pay more for seawalls and pumps. Restoring tidal flow and native plants brings back fish nurseries and locks carbon in mud. Protecting existing marsh often costs less than rebuilding after repeated flood damage.",
+    "answer": "Salt marshes and mangroves absorb storm surge energy and filter river runoff before it reaches the ocean. When those wetlands are filled for housing, coastal towns pay more for seawalls and pumps. Restoring tidal flow and native plants brings back fish nurseries and locks carbon in mud. Protecting existing marsh often costs less than rebuilding after repeated flood damage.",
+    "audio_path": "listening_fib/fib0001.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938802" },
+    "id": 2,
+    "skill": "listening_fib",
+    "name": "fib0002",
+    "role": 10,
+    "text": "Machine-learning systems copy whatever patterns sit inside their training data. Loan histories that favoured one postcode can teach a model to repeat that bias unless teams audit features and outcomes. Fairness checks compare error rates across groups. Fresh data, clear documentation and human review on high-stakes decisions limit harm while regulators slowly catch up.",
+    "answer": "Machine-learning systems copy whatever patterns sit inside their training data. Loan histories that favoured one postcode can teach a model to repeat that bias unless teams audit features and outcomes. Fairness checks compare error rates across groups. Fresh data, clear documentation and human review on high-stakes decisions limit harm while regulators slowly catch up.",
+    "audio_path": "listening_fib/fib0002.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938803" },
+    "id": 3,
+    "skill": "listening_fib",
+    "name": "fib0003",
+    "role": 10,
+    "text": "The body clock ties sleep, hormones and digestion to daylight. Rotating shift workers rarely adapt fully before the schedule flips again, which strains metabolism and mood. Employers can limit harsh rotations and add recovery days. Blackout curtains, steady mealtimes and late-shift caffeine cuts help individuals cope when night work cannot disappear.",
+    "answer": "The body clock ties sleep, hormones and digestion to daylight. Rotating shift workers rarely adapt fully before the schedule flips again, which strains metabolism and mood. Employers can limit harsh rotations and add recovery days. Blackout curtains, steady mealtimes and late-shift caffeine cuts help individuals cope when night work cannot disappear.",
+    "audio_path": "listening_fib/fib0003.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938804" },
+    "id": 4,
+    "skill": "listening_fib",
+    "name": "fib0004",
+    "role": 10,
+    "text": "Urban freight hubs bundle parcels so fewer heavy trucks crawl narrow streets. Cargo bikes and small electric vans finish the last leg with less noise and pollution. Shared loading bays with sensors cut illegal double-parking that blocks buses. Clear curb rules and tight scheduling matter; otherwise congestion simply shifts from highways to alleys outside schools.",
+    "answer": "Urban freight hubs bundle parcels so fewer heavy trucks crawl narrow streets. Cargo bikes and small electric vans finish the last leg with less noise and pollution. Shared loading bays with sensors cut illegal double-parking that blocks buses. Clear curb rules and tight scheduling matter; otherwise congestion simply shifts from highways to alleys outside schools.",
+    "audio_path": "listening_fib/fib0004.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938805" },
+    "id": 5,
+    "skill": "listening_fib",
+    "name": "fib0005",
+    "role": 10,
+    "text": "High-altitude volcanic ash reflects sunlight and can cool climate briefly, yet nearby towns face ash fall and dangerous mudflows. Seismometers, gas sensors and satellites flag unrest early. Rehearsed evacuation routes matter because visibility may vanish in minutes. Aviation advisories steer planes away from invisible engine damage. Preparation turns chaotic geology into a monitored risk.",
+    "answer": "High-altitude volcanic ash reflects sunlight and can cool climate briefly, yet nearby towns face ash fall and dangerous mudflows. Seismometers, gas sensors and satellites flag unrest early. Rehearsed evacuation routes matter because visibility may vanish in minutes. Aviation advisories steer planes away from invisible engine damage. Preparation turns chaotic geology into a monitored risk.",
+    "audio_path": "listening_fib/fib0005.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938806" },
+    "id": 6,
+    "skill": "listening_fib",
+    "name": "fib0006",
+    "role": 10,
+    "text": "Open educational resources cut textbook bills and let teachers tailor examples to local context. Faculty still must vet accuracy, licences and accessibility. Learners without steady internet need offline copies. Grants start many projects, but lasting quality needs institutional money or consortia. Community translation can refresh content faster than a single publisher’s annual reprint.",
+    "answer": "Open educational resources cut textbook bills and let teachers tailor examples to local context. Faculty still must vet accuracy, licences and accessibility. Learners without steady internet need offline copies. Grants start many projects, but lasting quality needs institutional money or consortia. Community translation can refresh content faster than a single publisher’s annual reprint.",
+    "audio_path": "listening_fib/fib0006.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938807" },
+    "id": 7,
+    "skill": "listening_fib",
+    "name": "fib0007",
+    "role": 10,
+    "text": "Precision fermentation grows specific proteins in tanks of fed microbes instead of raising whole animals. That shifts energy demand from feed fields to electricity, so clean grids matter for the climate benefit. Chefs still adjust recipes when fat profiles differ slightly. Regulators treat outputs like novel ingredients needing safety files and honest labels before shelves.",
+    "answer": "Precision fermentation grows specific proteins in tanks of fed microbes instead of raising whole animals. That shifts energy demand from feed fields to electricity, so clean grids matter for the climate benefit. Chefs still adjust recipes when fat profiles differ slightly. Regulators treat outputs like novel ingredients needing safety files and honest labels before shelves.",
+    "audio_path": "listening_fib/fib0007.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938808" },
+    "id": 8,
+    "skill": "listening_fib",
+    "name": "fib0008",
+    "role": 10,
+    "text": "Medieval guilds controlled apprenticeship length, craft quality and local prices long before modern licensing boards. Secrecy lived in workshops rather than printed manuals, so rural workshops sometimes innovated outside guild control. Historians still argue whether guilds slowed engines or shielded workers from ruthless competition. Today’s certified trades echo that balance between standards and restricted entry.",
+    "answer": "Medieval guilds controlled apprenticeship length, craft quality and local prices long before modern licensing boards. Secrecy lived in workshops rather than printed manuals, so rural workshops sometimes innovated outside guild control. Historians still argue whether guilds slowed engines or shielded workers from ruthless competition. Today’s certified trades echo that balance between standards and restricted entry.",
+    "audio_path": "listening_fib/fib0008.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938809" },
+    "id": 9,
+    "skill": "listening_fib",
+    "name": "fib0009",
+    "role": 10,
+    "text": "Quantum key distribution detects eavesdroppers because measuring photons disturbs their quantum state. It protects key exchange, not massive data streams, which still use ordinary encryption. Hardware drift and distance force relay stations on long links. Standards groups propose hybrid classical and post-quantum layers so migration avoids a single risky overnight swap everywhere.",
+    "answer": "Quantum key distribution detects eavesdroppers because measuring photons disturbs their quantum state. It protects key exchange, not massive data streams, which still use ordinary encryption. Hardware drift and distance force relay stations on long links. Standards groups propose hybrid classical and post-quantum layers so migration avoids a single risky overnight swap everywhere.",
+    "audio_path": "listening_fib/fib0009.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938810" },
+    "id": 10,
+    "skill": "listening_fib",
+    "name": "fib0010",
+    "role": 10,
+    "text": "Cover crops and less tillage leave organic matter in soil, raising carbon storage and slowing erosion. Grid soil tests every few years average out noisy single-season swings. Small farms pool samples to afford carbon-market verification. Heavy grazing or chemical overload can erase gains quickly. Healthier soil also holds rainwater through dry spells.",
+    "answer": "Cover crops and less tillage leave organic matter in soil, raising carbon storage and slowing erosion. Grid soil tests every few years average out noisy single-season swings. Small farms pool samples to afford carbon-market verification. Heavy grazing or chemical overload can erase gains quickly. Healthier soil also holds rainwater through dry spells.",
+    "audio_path": "listening_fib/fib0010.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938811" },
+    "id": 11,
+    "skill": "listening_fib",
+    "name": "fib0011",
+    "role": 10,
+    "text": "Glow-in-the-water bays rely on fragile plankton that flash when the surface moves at night. Oil, bright lights and sewage can collapse populations within one tourist season. Tour rules limit splashing and ban skin chemicals that kill dinoflagellates. Locals balance ticket income with protection because a dark bay cannot be marketed as magic.",
+    "answer": "Glow-in-the-water bays rely on fragile plankton that flash when the surface moves at night. Oil, bright lights and sewage can collapse populations within one tourist season. Tour rules limit splashing and ban skin chemicals that kill dinoflagellates. Locals balance ticket income with protection because a dark bay cannot be marketed as magic.",
+    "audio_path": "listening_fib/fib0011.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938812" },
+    "id": 12,
+    "skill": "listening_fib",
+    "name": "fib0012",
+    "role": 10,
+    "text": "Metal three-D printing builds complex parts layer by layer from digital files, saving weight in aerospace brackets. Powder purity and laser settings control hidden porosity. Heat treatment later relieves internal stress before flight. Spare parts can ship as wire feedstock instead of warehouse castings, but design files need strong cybersecurity. Powder recycling demands strict cleanliness.",
+    "answer": "Metal three-D printing builds complex parts layer by layer from digital files, saving weight in aerospace brackets. Powder purity and laser settings control hidden porosity. Heat treatment later relieves internal stress before flight. Spare parts can ship as wire feedstock instead of warehouse castings, but design files need strong cybersecurity. Powder recycling demands strict cleanliness.",
+    "audio_path": "listening_fib/fib0012.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938813" },
+    "id": 13,
+    "skill": "listening_fib",
+    "name": "fib0013",
+    "role": 10,
+    "text": "Participatory budgeting lets citizens vote part of a city capital budget toward neighbourhood fixes. Online ballots reach more people if seniors get training first. Staff merge duplicate ideas and check legal limits before voting opens. Winning projects still need engineering schedules. Yearly cycles with audited photos of finished work rebuild trust in the process.",
+    "answer": "Participatory budgeting lets citizens vote part of a city capital budget toward neighbourhood fixes. Online ballots reach more people if seniors get training first. Staff merge duplicate ideas and check legal limits before voting opens. Winning projects still need engineering schedules. Yearly cycles with audited photos of finished work rebuild trust in the process.",
+    "audio_path": "listening_fib/fib0013.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938814" },
+    "id": 14,
+    "skill": "listening_fib",
+    "name": "fib0014",
+    "role": 10,
+    "text": "Mining plans target metal-rich nodules on deep abyssal plains. Machines may crush slow-growing animals science barely knows. Sediment plumes could drift and smother filter feeders kilometres away. Some regulators want a pause until models improve; others note land mines harm visible communities today. Batteries that need less cobalt could shrink demand before seabed industry scales.",
+    "answer": "Mining plans target metal-rich nodules on deep abyssal plains. Machines may crush slow-growing animals science barely knows. Sediment plumes could drift and smother filter feeders kilometres away. Some regulators want a pause until models improve; others note land mines harm visible communities today. Batteries that need less cobalt could shrink demand before seabed industry scales.",
+    "audio_path": "listening_fib/fib0014.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938815" },
+    "id": 15,
+    "skill": "listening_fib",
+    "name": "fib0015",
+    "role": 10,
+    "text": "Working memory handles only a few new ideas at once, so lessons should add complexity gradually. Worked examples help beginners; narration plus identical on-screen text overloads the same channel and hurts novices. Studies find concise slides outperform dense bullet walls on tests one week later. The aim is useful effort, not flashy distraction.",
+    "answer": "Working memory handles only a few new ideas at once, so lessons should add complexity gradually. Worked examples help beginners; narration plus identical on-screen text overloads the same channel and hurts novices. Studies find concise slides outperform dense bullet walls on tests one week later. The aim is useful effort, not flashy distraction.",
+    "audio_path": "listening_fib/fib0015.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938816" },
+    "id": 16,
+    "skill": "listening_fib",
+    "name": "fib0016",
+    "role": 10,
+    "text": "Community land trusts buy homes and lease the land underneath to cap resale prices and preserve affordability across generations. Cities sometimes donate lots or grant density bonuses to launch new trusts. Resident boards and nonprofits co-manage reserves for roofs and pipes. Upfront purchase money is heavy, yet long-term stability draws social investors seeking anti-displacement results.",
+    "answer": "Community land trusts buy homes and lease the land underneath to cap resale prices and preserve affordability across generations. Cities sometimes donate lots or grant density bonuses to launch new trusts. Resident boards and nonprofits co-manage reserves for roofs and pipes. Upfront purchase money is heavy, yet long-term stability draws social investors seeking anti-displacement results.",
+    "audio_path": "listening_fib/fib0016.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938817" },
+    "id": 17,
+    "skill": "listening_fib",
+    "name": "fib0017",
+    "role": 10,
+    "text": "Ball lightning is rare, yet high-speed video now catches brief glowing spheres inside storms. Explanations include burning silicon droplets or trapped microwave energy in plasma. Lab sparks in dusty air sometimes mimic field spectra. Insurers treat most related fire claims as ordinary unless independent witnesses agree. Understanding the phenomenon could refine aircraft lightning safety advice.",
+    "answer": "Ball lightning is rare, yet high-speed video now catches brief glowing spheres inside storms. Explanations include burning silicon droplets or trapped microwave energy in plasma. Lab sparks in dusty air sometimes mimic field spectra. Insurers treat most related fire claims as ordinary unless independent witnesses agree. Understanding the phenomenon could refine aircraft lightning safety advice.",
+    "audio_path": "listening_fib/fib0017.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938818" },
+    "id": 18,
+    "skill": "listening_fib",
+    "name": "fib0018",
+    "role": 10,
+    "text": "Weekend heritage schools help immigrant children read and write a home language parents speak but rarely teach formally. Trained volunteers still need curricula and background checks like any class. Majority-language exams may undervalue biliterate teens unless portfolios show their essays. Dues, grants and school partnerships pay rent. Alumni often credit the programme for lifelong family ties abroad.",
+    "answer": "Weekend heritage schools help immigrant children read and write a home language parents speak but rarely teach formally. Trained volunteers still need curricula and background checks like any class. Majority-language exams may undervalue biliterate teens unless portfolios show their essays. Dues, grants and school partnerships pay rent. Alumni often credit the programme for lifelong family ties abroad.",
+    "audio_path": "listening_fib/fib0018.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938819" },
+    "id": 19,
+    "skill": "listening_fib",
+    "name": "fib0019",
+    "role": 10,
+    "text": "Grid-forming inverters let solar and battery plants mimic spinning-generator stability so fragile grids can restart after blackouts. Control software must adjust voltage and frequency faster than human operators. Remote island microgrids prove the idea before dense cities adopt it. Old protection relays may mis-trip on inverter signatures until utilities retune zones. Consumers become active partners, not passive plugs.",
+    "answer": "Grid-forming inverters let solar and battery plants mimic spinning-generator stability so fragile grids can restart after blackouts. Control software must adjust voltage and frequency faster than human operators. Remote island microgrids prove the idea before dense cities adopt it. Old protection relays may mis-trip on inverter signatures until utilities retune zones. Consumers become active partners, not passive plugs.",
+    "audio_path": "listening_fib/fib0019.mp3",
+    "isReal": false
+  },
+  {
+    "_id": { "$oid": "602229079e5ba4f0a9938820" },
+    "id": 20,
+    "skill": "listening_fib",
+    "name": "fib0020",
+    "role": 10,
+    "text": "Chemists extract ancient food fats trapped in pottery pores after bones vanish. Mass spectrometry separates milk, meat and plant signatures with precision. Later burials or sloppy washing contaminate sherds, so several pieces from one pit strengthen conclusions. Herders and farmers leave different molecular traces even when tools look alike. Results can rewrite migration ideas once based only on pottery shape.",
+    "answer": "Chemists extract ancient food fats trapped in pottery pores after bones vanish. Mass spectrometry separates milk, meat and plant signatures with precision. Later burials or sloppy washing contaminate sherds, so several pieces from one pit strengthen conclusions. Herders and farmers leave different molecular traces even when tools look alike. Results can rewrite migration ideas once based only on pottery shape.",
+    "audio_path": "listening_fib/fib0020.mp3",
+    "isReal": false
+  }
+]

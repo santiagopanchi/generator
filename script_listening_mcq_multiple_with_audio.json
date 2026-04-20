@@ -1,0 +1,522 @@
+[
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386d1"
+    },
+    "id": 1,
+    "skill": "listening_mcq_multiple",
+    "name": "Remote Meetings",
+    "role": 10,
+    "text": "Over the last few years, remote meetings have become routine in many workplaces. They can save time by removing commutes and allow teams to collaborate across cities. But they also create new challenges. When video calls fill the calendar, people experience fatigue because they must focus harder on faces and voices while missing natural body language. Technical delays can also interrupt the flow of conversation, and quieter participants may speak less. Good remote meetings therefore require structure. Clear agendas, short time blocks, and explicit turns help keep discussion balanced. Some organisations limit meeting length and encourage asynchronous updates for simple information. The overall goal is not to eliminate meetings but to use them more carefully so collaboration improves rather than becoming a drain on productivity.",
+    "description": "Which points about remote meetings are correct?",
+    "options": [
+      "They can reduce travel time and connect distributed teams.",
+      "Too many video calls can lead to fatigue and unequal participation.",
+      "They always improve creativity and never cause communication problems.",
+      "Clear agendas and structured turns can make meetings more effective."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Remote Meetings.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Remote Meetings.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386d2"
+    },
+    "id": 2,
+    "skill": "listening_mcq_multiple",
+    "name": "Plastic Bags Policy",
+    "role": 10,
+    "text": "Many cities have introduced fees or bans on single-use plastic bags. The idea is simple: if bags are not free, people bring reusable ones, and less plastic ends up in rivers and oceans. Studies in several countries show sharp drops in bag use after a small charge is introduced. However, there can be unintended effects. Some shoppers switch to thicker plastic bags or buy more garbage bags, which reduces environmental gains. Effective policies therefore combine pricing with public education and support for alternatives, such as durable reusable bags and better recycling systems. Bag charges help only when they sit inside a wider plan to cut plastic waste.",
+    "description": "Which statements are supported by the recording?",
+    "options": [
+      "Fees can quickly reduce the use of single-use bags.",
+      "Some people may substitute other plastic products, reducing benefits.",
+      "Bag bans alone solve all waste problems without any other measures.",
+      "Education and alternatives improve the effectiveness of bag policies."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Plastic Bags Policy.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Plastic Bags Policy.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386d3"
+    },
+    "id": 3,
+    "skill": "listening_mcq_multiple",
+    "name": "Memory And Smell",
+    "role": 10,
+    "text": "Smell is strongly linked to memory. Unlike vision and hearing, smell signals travel to brain regions involved in emotion and long-term recall with fewer processing steps. That is why a familiar scent can suddenly trigger vivid memories from childhood. Therapists pair meaningful scents with photos or music for older adults, including some with early-stage dementia, to spark conversation and lift mood. Smell-based cues are not a cure, and effects vary, but they can provide comfort and connection. Retailers also use subtle scents to shape how customers feel in a store. Smell is unusually powerful in both clinical care and commerce.",
+    "description": "Which uses of smell are mentioned?",
+    "options": [
+      "Smell can trigger emotional memories because of how it connects in the brain.",
+      "Therapists may use scents to support older adults’ recall and mood.",
+      "Smell has no connection to memory and is processed like any other sense.",
+      "Retailers sometimes use scent to influence customer experience."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Memory And Smell.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Memory And Smell.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386d4"
+    },
+    "id": 4,
+    "skill": "listening_mcq_multiple",
+    "name": "Study Breaks",
+    "role": 10,
+    "text": "Many students believe that long, uninterrupted study sessions are the best way to learn. However, research on attention suggests that short breaks can improve performance. After sustained focus, the brain’s ability to concentrate declines, and errors increase. Breaks allow attention to reset and can also support memory consolidation, especially if the break involves light movement or a change of environment. Importantly, not all breaks help. Scrolling social media can keep the mind in a high-stimulation mode and make it harder to return to deep work. A practical pattern is twenty-five minutes of study followed by a five-minute break, with a longer pause after several rounds. Breaks work when you choose them on purpose so they refresh attention instead of derailing it.",
+    "description": "Which ideas about study breaks are correct?",
+    "options": [
+      "Short breaks can reset attention and reduce errors.",
+      "Some breaks, like social media, may make it harder to refocus.",
+      "Long uninterrupted study is always superior for everyone.",
+      "Intentional study–break cycles can improve learning."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Study Breaks.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Study Breaks.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386d5"
+    },
+    "id": 5,
+    "skill": "listening_mcq_multiple",
+    "name": "Solar Power Variability",
+    "role": 10,
+    "text": "Solar panels produce electricity when sunlight hits them, so output changes across the day and seasons. This variability is a major planning challenge for power grids. The answer is not to abandon solar but to pair it with flexible grids. Batteries can store surplus power at midday and release it after sunset. Demand response programs can also shift consumption, for example by encouraging electric vehicle charging during sunny hours. Connecting regions through transmission lines smooths local fluctuations because weather differs across areas. Solar stays reliable when storage, demand tools and grid links grow together with new capacity.",
+    "description": "Which solutions to solar variability are mentioned?",
+    "options": [
+      "Batteries can store midday surplus and supply evening demand.",
+      "Demand response can shift consumption to match generation.",
+      "Solar variability means solar power must be abandoned entirely.",
+      "Interconnected grids can reduce the impact of local weather changes."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Solar Power Variability.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Solar Power Variability.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386d6"
+    },
+    "id": 6,
+    "skill": "listening_mcq_multiple",
+    "name": "Healthy Habits",
+    "role": 10,
+    "text": "People often try to improve their health by making dramatic changes, such as starting intense exercise programs or cutting entire food groups. Smaller habits are usually easier to keep. Walking after meals, cooking simple food at home, and steady sleep times add up. Environment design matters: if healthy options are convenient, people pick them more often—fruit on the counter, sweets out of sight, workouts booked with a friend. Tracking helps when it motivates instead of breeding guilt. Consistency beats perfection, and gradual change outlasts sudden overhauls.",
+    "description": "Which ideas about healthy habits are supported?",
+    "options": [
+      "Small consistent habits can be more sustainable than dramatic changes.",
+      "Making healthy choices easier through environment design can help.",
+      "Perfection is required; missing one day ruins progress completely.",
+      "Tracking can help if it motivates instead of causing guilt."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Healthy Habits.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Healthy Habits.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386d7"
+    },
+    "id": 7,
+    "skill": "listening_mcq_multiple",
+    "name": "Language Learning Apps",
+    "role": 10,
+    "text": "Language learning apps have made practice accessible, especially for beginners. They provide short lessons, immediate feedback, and reminders that encourage daily study. Many apps lean on recognition tasks such as tapping translations, which can feel like fast progress without training real speaking. Everyday communication needs live output under time pressure and recovery from misunderstandings. Apps work best as a supplement alongside podcasts, conversation partners, and short written messages. Clear goals and steady routines beat bursts of enthusiasm. Apps can open the door; fluency still needs richer practice.",
+    "description": "Which statements match the recording?",
+    "options": [
+      "Apps can support beginners with short lessons and feedback.",
+      "Apps may overemphasize recognition and not build speaking ability enough.",
+      "Apps alone guarantee fluency without any real-world practice.",
+      "Apps work best when combined with real listening and speaking practice."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Language Learning Apps.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Language Learning Apps.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386d8"
+    },
+    "id": 8,
+    "skill": "listening_mcq_multiple",
+    "name": "City Trees",
+    "role": 10,
+    "text": "Trees in cities do more than make streets look pleasant. Shade and released moisture cool surfaces and ease summer heat stress. Trees filter some air pollutants and soak up rainfall, which cuts runoff and flooding risk. Species choice is not cosmetic—maintenance, water use, and root damage to pipes and paving all matter. Tree cover often skews toward wealthier districts, widening heat and health gaps. Urban forestry belongs in capital budgets like any other infrastructure, with priority where need is greatest.",
+    "description": "Which benefits and issues are discussed?",
+    "options": [
+      "Trees can reduce urban heat and improve air quality.",
+      "Trees can help manage stormwater and reduce flooding.",
+      "Tree planting requires no maintenance and has no costs.",
+      "Tree cover can be unequally distributed, affecting health equity."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/City Trees.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/City Trees.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386d9"
+    },
+    "id": 9,
+    "skill": "listening_mcq_multiple",
+    "name": "Critical Thinking",
+    "role": 10,
+    "text": "Critical thinking is not about being negative; it is about evaluating claims carefully. Confirmation bias leads people to notice evidence that supports their beliefs and to downplay what contradicts them. Correlation is easily mistaken for causation when two trends rise side by side. Strong critique asks what evidence backs a claim, how trustworthy the source is, and what other explanations could fit. Sample size and clear definitions matter; sloppy data misleads. Intellectual humility—updating views when better evidence appears—matters in science, business, and daily life, especially online.",
+    "description": "Which recommendations or concepts are included?",
+    "options": [
+      "Confirmation bias can lead people to ignore disconfirming evidence.",
+      "Correlation does not automatically mean causation.",
+      "Critical thinking means refusing to ever change your opinion.",
+      "Evaluating sources and evidence helps reduce misinformation."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Critical Thinking.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Critical Thinking.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386da"
+    },
+    "id": 10,
+    "skill": "listening_mcq_multiple",
+    "name": "Supply Chain Disruptions",
+    "role": 10,
+    "text": "Global supply chains make products cheaper by allowing each stage of production to happen where it is most efficient. That efficiency is fragile: a storm, conflict, or plant closure in one node can stall goods everywhere. Firms are holding more stock, adding backup suppliers, and moving some plants nearer to buyers. Tracking software flags delays sooner. Resilience raises cost, so companies trade price against reliability. Tomorrow’s networks will probably weight risk alongside the cheapest bid.",
+    "description": "Which responses to disruptions are mentioned?",
+    "options": [
+      "Diversifying suppliers can reduce dependence on a single source.",
+      "Keeping some extra inventory can improve resilience.",
+      "Resilience has no cost and always makes products cheaper.",
+      "Tracking tools can improve visibility and early detection of delays."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Supply Chain Disruptions.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Supply Chain Disruptions.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386db"
+    },
+    "id": 11,
+    "skill": "listening_mcq_multiple",
+    "name": "Public Speaking",
+    "role": 10,
+    "text": "Public speaking frightens many people, yet confidence can be built. Anxiety has a physical side, so steady breathing and open posture help. A clear outline lowers uncertainty: state your aim up front, signpost each section, and close with a crisp recap. Drill awkward transitions and timing, not only the opening lines. Audiences usually want you to succeed and care more about ideas than tiny slips. Simple slides reinforce a point; dense text on screen works against you. Technique and repetition raise skill over months, not overnight.",
+    "description": "Which strategies are recommended?",
+    "options": [
+      "Breathing and posture can reduce physical symptoms of anxiety.",
+      "Clear structure and signposting can make talks easier to follow.",
+      "Crowded slides full of text are the best way to keep attention.",
+      "Targeted practice of difficult parts can improve fluency."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Public Speaking.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Public Speaking.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386dc"
+    },
+    "id": 12,
+    "skill": "listening_mcq_multiple",
+    "name": "Food Waste",
+    "role": 10,
+    "text": "Food waste is a major problem. Losses start on farms when cosmetically imperfect crops are discarded, continue when shops over-order, and finish when households buy more than they eat. Each stage needs its own fix: sell odd-shaped vegetables, tighten retail forecasts, donate surplus, and plan home meals with clearer date-label literacy. Composting helps, yet stopping waste upstream matters more. Growing wasted food still consumed land, water, and fuel, and decomposing scraps emit methane. Cutting waste is among the quickest levers to shrink the food system’s carbon footprint.",
+    "description": "Which points are included?",
+    "options": [
+      "Food waste occurs on farms, in stores, and in households.",
+      "Donation and improved forecasting can reduce retail waste.",
+      "Composting is always better than preventing waste.",
+      "Food waste has environmental costs, including methane emissions."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Food Waste.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Food Waste.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386dd"
+    },
+    "id": 13,
+    "skill": "listening_mcq_multiple",
+    "name": "Workplace Feedback",
+    "role": 10,
+    "text": "Feedback is essential for learning at work, but it is often delivered poorly. Vague advice like “be more proactive” fails because it hides the behaviour to change. Strong feedback is soon after the event, names observable actions, and ties to results. It runs both ways: staff should push back with questions and context. Mix critique with genuine praise for what already works. Short, frequent check-ins beat a single annual form, catching drift early. Psychological safety matters—humiliation shuts people down. Giving feedback well is a teachable skill that lifts both performance and trust.",
+    "description": "Which feedback practices are endorsed?",
+    "options": [
+      "Specific, timely feedback is more useful than vague comments.",
+      "Feedback should focus on observable actions rather than traits.",
+      "Annual reviews alone are always sufficient for improvement.",
+      "Psychological safety increases openness to feedback."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Workplace Feedback.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Workplace Feedback.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386de"
+    },
+    "id": 14,
+    "skill": "listening_mcq_multiple",
+    "name": "Museum Education",
+    "role": 10,
+    "text": "Museums are not just places to store objects; they are educational spaces. Interactive galleries, tours, and hands-on workshops pull visitors into history and science. Apps add translation, audio layers, and augmented reality context. Fun cannot erase facts—exhibitions still owe accuracy and nuance. Price, neighbourhood, and building design keep some people out unless museums run free hours, outreach, and school links. Lifelong learning depends on inclusive, well-planned programmes, not only bigger collections.",
+    "description": "Which ideas are mentioned?",
+    "options": [
+      "Museums use interactive and digital tools to support learning.",
+      "Museums must balance engagement with accuracy.",
+      "Museums have no role in education and exist only for storage.",
+      "Outreach and accessibility measures can broaden audiences."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Museum Education.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Museum Education.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386df"
+    },
+    "id": 15,
+    "skill": "listening_mcq_multiple",
+    "name": "Heatwaves",
+    "role": 10,
+    "text": "Heatwaves are becoming more frequent and intense in many regions. Extreme heat drives dehydration and heat stroke and strains hearts and lungs, above all in older people. Dense concrete and asphalt trap warmth overnight, so cities bake worse than the countryside. Heat-health plans need forecasts, cool shelters, reflective roofs, and more canopy cover. Outdoor jobs may need shifted hours. Heat kills quietly compared with storms, yet it tops many weather-related death tolls. Clear warnings and urban design save lives.",
+    "description": "Which measures or impacts are described?",
+    "options": [
+      "Heatwaves can severely affect health, especially for vulnerable people.",
+      "Urban heat islands can increase risk in cities.",
+      "Heatwaves are harmless and do not require preparation.",
+      "Warnings, cooling centers, and urban design changes can reduce harm."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Heatwaves.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Heatwaves.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386e0"
+    },
+    "id": 16,
+    "skill": "listening_mcq_multiple",
+    "name": "Job Interviews",
+    "role": 10,
+    "text": "Job interviews are often treated like tests, yet they are really two-way conversations that shrink uncertainty. Employers hunt for proof of skill and fit; candidates probe culture and expectations. Strong applicants research the organisation and rehearse tight stories of impact. The STAR frame—situation, task, action, result—keeps answers concrete. Hiring teams should standardise questions and scoring instead of relying on gut chats alone. Honest timelines and feedback after the decision respect every applicant. Fair structure helps both sides decide well.",
+    "description": "Which points are supported?",
+    "options": [
+      "Interviews reduce uncertainty for both employers and candidates.",
+      "Structured interviews can reduce bias compared to informal chats.",
+      "Preparation and clear examples can help candidates communicate skills.",
+      "Unstructured interviews are always fairer because they feel natural."
+    ],
+    "answers": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "audio_path": "listening_mcq_multiple/Job Interviews.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Job Interviews.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386e1"
+    },
+    "id": 17,
+    "skill": "listening_mcq_multiple",
+    "name": "Ecosystem Services",
+    "role": 10,
+    "text": "Nature is often praised for beauty or wildlife, yet ecosystems also deliver practical services. Wetlands clean water and buffer floods; forests stock carbon and steady local weather; pollinators underpin harvests. When those systems break, cities buy treatment plants, levees, and other costly substitutes. Putting a value on those services clarifies trade-offs for budgets. Money is not the whole story, but it can show where conservation prevents bigger bills later.",
+    "description": "Which services or arguments are mentioned?",
+    "options": [
+      "Wetlands can filter water and reduce flooding.",
+      "Pollinators support agriculture by enabling crop reproduction.",
+      "Ecosystem services have no economic relevance to policy decisions.",
+      "Valuing services can make conservation benefits more visible in decisions."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Ecosystem Services.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Ecosystem Services.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386e2"
+    },
+    "id": 18,
+    "skill": "listening_mcq_multiple",
+    "name": "Healthy Cities",
+    "role": 10,
+    "text": "A healthy city is not only about hospitals. Streets, housing, noise, and air shape how people move and breathe. Car-first layouts cut walking and raise exhaust exposure; safe sidewalks, bike lanes, and parks nudge daily activity and lower stress. Damp, crowded homes worsen asthma and mental strain. Those conditions cluster unevenly across neighbourhoods, so equity belongs in the plan. Urban design is preventive medicine: fewer patients arrive at clinics when the city itself supports wellbeing. Public-health and planning teams should share data and budgets, not work in silos.",
+    "description": "Which factors are discussed as affecting health in cities?",
+    "options": [
+      "Street design influences activity levels and pollution exposure.",
+      "Housing conditions can affect physical and mental health.",
+      "Hospitals are the only factor that determines city health.",
+      "Planning and health agencies should coordinate to prevent illness."
+    ],
+    "answers": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "audio_path": "listening_mcq_multiple/Healthy Cities.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Healthy Cities.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386e3"
+    },
+    "id": 19,
+    "skill": "listening_mcq_multiple",
+    "name": "Science Communication",
+    "role": 10,
+    "text": "Scientific findings often reach the public through headlines and short summaries, which can distort nuance. Clear outreach balances plain language with accuracy. A lone paper is seldom the last word; replication across labs builds confidence. Relative risk can sound huge while absolute risk stays tiny—both numbers deserve airtime. Communicators should state how strong the evidence is, what remains uncertain, and skip clickbait phrasing. Transparency builds trust. Better reporting helps audiences decide wisely and slows misinformation.",
+    "description": "Which problems or recommendations are mentioned?",
+    "options": [
+      "Headlines can oversimplify findings and lose nuance.",
+      "Replication and multiple studies matter for strong evidence.",
+      "Relative and absolute risk can be confused in public messages.",
+      "Sensational language is recommended to increase clicks."
+    ],
+    "answers": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "audio_path": "listening_mcq_multiple/Science Communication.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Science Communication.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386e4"
+    },
+    "id": 20,
+    "skill": "listening_mcq_multiple",
+    "name": "Cyber Hygiene",
+    "role": 10,
+    "text": "Many cyber attacks succeed not through advanced hacking, but through simple weaknesses. Reusing one password hands attackers every account tied to that login. Multi-factor authentication adds a second gate even if a password leaks. Prompt patches close holes criminals already know. Staff training and fast reporting of odd emails shrink phishing windows. Offline backups cap ransomware damage. Steady, boring habits—unique passwords, MFA, updates, backups—block most common breaches, though no defence is perfect.",
+    "description": "Which security practices are recommended?",
+    "options": [
+      "Using unique passwords and multi-factor authentication reduces risk.",
+      "Installing updates promptly helps patch vulnerabilities.",
+      "Phishing training and rapid reporting can limit damage.",
+      "Reusing the same password is safe if you trust the website."
+    ],
+    "answers": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "audio_path": "listening_mcq_multiple/Cyber Hygiene.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_multiple/Cyber Hygiene.mp3"
+  }
+]

@@ -1,0 +1,862 @@
+[
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939201"
+    },
+    "id": 1,
+    "skill": "listening_hiw",
+    "name": "A community program demonstrated that urban farming initiatives improve service",
+    "role": 10,
+    "text": "A community program demonstrated that urban farming initiatives improve service delivery in practical settings. Teams collected weekly measurements and compared outcomes across multiple neighborhoods. Early results indicate better reliability, lower operating costs, and higher user confidence. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "modified_text": "A community initiative demonstrated that urban farming initiatives increase service delivery in hands-on settings. Groups collected monthly measurements and contrasted outcomes across multiple neighborhoods. Early results indicate better reliability, lower operating costs, and higher user confidence. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "options": [
+      2,
+      8,
+      12,
+      14,
+      16,
+      19
+    ],
+    "audio_path": "listening_hiw/A community program demonstrated that urban farming initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939202"
+    },
+    "id": 2,
+    "skill": "listening_hiw",
+    "name": "A university pilot showed that public libraries initiatives improve service",
+    "role": 10,
+    "text": "A university pilot showed that public libraries initiatives improve service delivery in practical settings. Staff used simple dashboards to track progress and identify recurring bottlenecks. The strongest gains appeared when communication standards were clear and predictable. However, officials caution that long-term success depends on stable funding and accountability.",
+    "modified_text": "A university pilot showed that public libraries initiatives improve service delivery in hands-on settings. Workers used basic dashboards to monitor progress and detect recurring delays. The largest gains appeared when communication standards were clear and predictable. However, officials caution that long-term success depends on stable funding and accountability.",
+    "options": [
+      12,
+      14,
+      16,
+      19,
+      22,
+      24,
+      26
+    ],
+    "audio_path": "listening_hiw/A university pilot showed that public libraries initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939203"
+    },
+    "id": 3,
+    "skill": "listening_hiw",
+    "name": "A community program demonstrated that pedestrian safety initiatives improve service",
+    "role": 10,
+    "text": "A community program demonstrated that pedestrian safety initiatives improve service delivery in practical settings. Teams collected weekly measurements and compared outcomes across multiple neighborhoods. Quality improved when decisions were based on evidence rather than assumptions. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "modified_text": "A community program demonstrated that pedestrian safety initiatives improve service delivery in practical settings. Teams collected monthly measurements and contrasted outcomes across several neighborhoods. Standards improved when choices were based on proof rather than assumptions. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "options": [
+      16,
+      19,
+      22,
+      24,
+      27,
+      31
+    ],
+    "audio_path": "listening_hiw/A community program demonstrated that pedestrian safety initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939204"
+    },
+    "id": 4,
+    "skill": "listening_hiw",
+    "name": "An independent audit confirmed that seagrass restoration initiatives improve service",
+    "role": 10,
+    "text": "An independent audit confirmed that seagrass restoration initiatives improve service delivery in practical settings. Teams collected weekly measurements and compared outcomes across multiple neighborhoods. Outcomes were strongest where residents received practical guidance in plain language. Experts note that expansion should be gradual to preserve quality and equity.",
+    "modified_text": "An independent audit confirmed that seagrass restoration initiatives improve service delivery in practical settings. Teams collected weekly measurements and compared results across several neighborhoods. Results were largest where citizens received hands-on guidance in clear language. Experts note that expansion should be gradual to preserve quality and equity.",
+    "options": [
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      33
+    ],
+    "audio_path": "listening_hiw/An independent audit confirmed that seagrass restoration initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939205"
+    },
+    "id": 5,
+    "skill": "listening_hiw",
+    "name": "Researchers recently reported that hospital triage initiatives improve service delivery",
+    "role": 10,
+    "text": "Researchers recently reported that hospital triage initiatives improve service delivery in practical settings. Teams collected weekly measurements and compared outcomes across multiple neighborhoods. Early results indicate better reliability, lower operating costs, and higher user confidence. However, officials caution that long-term success depends on stable funding and accountability.",
+    "modified_text": "Researchers recently reported that hospital triage initiatives improve service delivery in practical settings. Teams collected weekly measurements and compared outcomes across multiple neighborhoods. Initial results suggest better dependability, lower running costs, and greater user trust. However, officials caution that long-term success depends on stable funding and accountability.",
+    "options": [
+      23,
+      25,
+      27,
+      29,
+      32,
+      34
+    ],
+    "audio_path": "listening_hiw/Researchers recently reported that hospital triage initiatives improve service delivery.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939206"
+    },
+    "id": 6,
+    "skill": "listening_hiw",
+    "name": "A municipal review found that home insulation initiatives improve service",
+    "role": 10,
+    "text": "A municipal review found that home insulation initiatives improve service delivery in practical settings. Field data was validated by supervisors to improve consistency and reliability. Outcomes were strongest where residents received practical guidance in plain language. Although challenges remain, the model provides a scalable blueprint for long-term planning.",
+    "modified_text": "A municipal survey found that home insulation initiatives improve service delivery in practical settings. Field data was validated by supervisors to improve consistency and reliability. Outcomes were strongest where residents received hands-on guidance in clear language. Although barriers remain, the approach provides a expandable blueprint for future planning.",
+    "options": [
+      2,
+      31,
+      34,
+      37,
+      40,
+      43,
+      46
+    ],
+    "audio_path": "listening_hiw/A municipal review found that home insulation initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939207"
+    },
+    "id": 7,
+    "skill": "listening_hiw",
+    "name": "An independent audit confirmed that media literacy initiatives improve service",
+    "role": 10,
+    "text": "An independent audit confirmed that media literacy initiatives improve service delivery in practical settings. Staff used simple dashboards to track progress and identify recurring bottlenecks. Quality improved when decisions were based on evidence rather than assumptions. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "modified_text": "An independent inspection confirmed that media literacy initiatives improve service delivery in practical settings. Staff used simple dashboards to track progress and identify recurring bottlenecks. Quality improved when decisions were based on evidence rather than assumptions. Managers agreed to release quarterly reports so advancement remains open.",
+    "options": [
+      2,
+      36,
+      39,
+      41,
+      43,
+      45
+    ],
+    "audio_path": "listening_hiw/An independent audit confirmed that media literacy initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939208"
+    },
+    "id": 8,
+    "skill": "listening_hiw",
+    "name": "A community program demonstrated that biometric boarding initiatives improve service",
+    "role": 10,
+    "text": "A community program demonstrated that biometric boarding initiatives improve service delivery in practical settings. Field data was validated by supervisors to improve consistency and reliability. Adoption increased after teams simplified instructions and reduced unnecessary steps. However, officials caution that long-term success depends on stable funding and accountability.",
+    "modified_text": "A community initiative demonstrated that biometric boarding initiatives increase service delivery in practical settings. Field data was validated by supervisors to improve consistency and reliability. Adoption increased after teams simplified instructions and reduced unnecessary steps. However, officials warn that future success relies on steady funding and oversight.",
+    "options": [
+      2,
+      8,
+      37,
+      39,
+      41,
+      43,
+      46
+    ],
+    "audio_path": "listening_hiw/A community program demonstrated that biometric boarding initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939209"
+    },
+    "id": 9,
+    "skill": "listening_hiw",
+    "name": "Policy analysts observed that electric buses initiatives improve service delivery",
+    "role": 10,
+    "text": "Policy analysts observed that electric buses initiatives improve service delivery in practical settings. Field data was validated by supervisors to improve consistency and reliability. Performance improved most in areas where maintenance plans were reviewed monthly. Although challenges remain, the model provides a scalable blueprint for long-term planning.",
+    "modified_text": "Policy reviewers observed that electric buses initiatives increase service delivery in hands-on settings. Site data was checked by supervisors to improve consistency and reliability. Performance improved most in areas where maintenance plans were reviewed monthly. Although challenges remain, the model provides a scalable blueprint for future planning.",
+    "options": [
+      1,
+      7,
+      11,
+      13,
+      16,
+      45
+    ],
+    "audio_path": "listening_hiw/Policy analysts observed that electric buses initiatives improve service delivery.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993920a"
+    },
+    "id": 10,
+    "skill": "listening_hiw",
+    "name": "A municipal review found that sleep science initiatives improve service",
+    "role": 10,
+    "text": "A municipal review found that sleep science initiatives improve service delivery in practical settings. Implementation costs stayed moderate because existing infrastructure was reused. Adoption increased after teams simplified instructions and reduced unnecessary steps. The report concludes that steady monitoring is essential for sustaining measurable benefits.",
+    "modified_text": "A municipal survey found that sleep science initiatives increase service delivery in hands-on settings. Deployment costs remained moderate because current infrastructure was recycled. Adoption increased after teams simplified instructions and reduced unnecessary steps. The report concludes that steady monitoring is essential for sustaining measurable benefits.",
+    "options": [
+      2,
+      8,
+      12,
+      14,
+      16,
+      19,
+      22
+    ],
+    "audio_path": "listening_hiw/A municipal review found that sleep science initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993920b"
+    },
+    "id": 11,
+    "skill": "listening_hiw",
+    "name": "A university pilot showed that flood planning initiatives improve service",
+    "role": 10,
+    "text": "A university pilot showed that flood planning initiatives improve service delivery in practical settings. Staff used simple dashboards to track progress and identify recurring bottlenecks. The strongest gains appeared when communication standards were clear and predictable. The report concludes that steady monitoring is essential for sustaining measurable benefits.",
+    "modified_text": "A university pilot proved that flood coordination initiatives increase service delivery in hands-on settings. Workers used basic dashboards to track progress and identify recurring bottlenecks. The strongest gains appeared when communication standards were clear and predictable. The report concludes that steady monitoring is essential for sustaining measurable benefits.",
+    "options": [
+      3,
+      6,
+      8,
+      12,
+      14,
+      16
+    ],
+    "audio_path": "listening_hiw/A university pilot showed that flood planning initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993920c"
+    },
+    "id": 12,
+    "skill": "listening_hiw",
+    "name": "Researchers recently reported that water recycling initiatives improve service delivery",
+    "role": 10,
+    "text": "Researchers recently reported that water recycling initiatives improve service delivery in practical settings. Teams collected weekly measurements and compared outcomes across multiple neighborhoods. Adoption increased after teams simplified instructions and reduced unnecessary steps. Although challenges remain, the model provides a scalable blueprint for long-term planning.",
+    "modified_text": "Researchers recently reported that water recycling initiatives improve service delivery in practical settings. Teams gathered weekly metrics and contrasted outcomes across several neighborhoods. Uptake increased after groups simplified guidelines and reduced unnecessary steps. Although challenges remain, the model provides a scalable blueprint for long-term planning.",
+    "options": [
+      14,
+      16,
+      18,
+      21,
+      23,
+      26,
+      28
+    ],
+    "audio_path": "listening_hiw/Researchers recently reported that water recycling initiatives improve service delivery.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993920d"
+    },
+    "id": 13,
+    "skill": "listening_hiw",
+    "name": "A university pilot showed that remote teamwork initiatives improve service",
+    "role": 10,
+    "text": "A university pilot showed that remote teamwork initiatives improve service delivery in practical settings. Participants received short training sessions before adopting the new process. Outcomes were strongest where residents received practical guidance in plain language. The report concludes that steady monitoring is essential for sustaining measurable benefits.",
+    "modified_text": "A university pilot showed that remote teamwork initiatives improve service delivery in practical settings. Participants received short training sessions before adopting the new process. Results were largest where citizens received hands-on guidance in clear language. The study concludes that steady monitoring is essential for sustaining measurable benefits.",
+    "options": [
+      24,
+      26,
+      28,
+      30,
+      33,
+      36
+    ],
+    "audio_path": "listening_hiw/A university pilot showed that remote teamwork initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993920e"
+    },
+    "id": 14,
+    "skill": "listening_hiw",
+    "name": "Researchers recently reported that waste sorting initiatives improve service delivery",
+    "role": 10,
+    "text": "Researchers recently reported that waste sorting initiatives improve service delivery in practical settings. Implementation costs stayed moderate because existing infrastructure was reused. Adoption increased after teams simplified instructions and reduced unnecessary steps. The project is now being adapted for districts with different population needs.",
+    "modified_text": "Researchers recently reported that waste sorting initiatives improve service delivery in practical settings. Implementation costs stayed moderate because existing infrastructure was reused. Adoption increased after teams simplified guidelines and cut unnecessary stages. The initiative is now being tailored for regions with varied population needs.",
+    "options": [
+      27,
+      29,
+      31,
+      33,
+      37,
+      39,
+      41
+    ],
+    "audio_path": "listening_hiw/Researchers recently reported that waste sorting initiatives improve service delivery.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993920f"
+    },
+    "id": 15,
+    "skill": "listening_hiw",
+    "name": "Researchers recently reported that solar forecasting initiatives improve service delivery",
+    "role": 10,
+    "text": "Researchers recently reported that solar forecasting initiatives improve service delivery in practical settings. Local agencies coordinated schedules so resources could be shared more efficiently. Early results indicate better reliability, lower operating costs, and higher user confidence. The project is now being adapted for districts with different population needs.",
+    "modified_text": "Researchers recently reported that solar forecasting initiatives improve service delivery in practical settings. Local agencies coordinated schedules so resources could be shared more efficiently. Early results indicate better reliability, lower running costs, and greater user trust. The initiative is now being tailored for regions with different population needs.",
+    "options": [
+      30,
+      33,
+      35,
+      37,
+      41,
+      43
+    ],
+    "audio_path": "listening_hiw/Researchers recently reported that solar forecasting initiatives improve service delivery.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939210"
+    },
+    "id": 16,
+    "skill": "listening_hiw",
+    "name": "A university pilot showed that wildlife corridors initiatives improve service",
+    "role": 10,
+    "text": "A university pilot showed that wildlife corridors initiatives improve service delivery in practical settings. Implementation costs stayed moderate because existing infrastructure was reused. Outcomes were strongest where residents received practical guidance in plain language. The report concludes that steady monitoring is essential for sustaining measurable benefits.",
+    "modified_text": "A university trial showed that wildlife corridors initiatives improve service delivery in practical settings. Implementation costs stayed moderate because existing infrastructure was reused. Outcomes were strongest where residents received practical guidance in plain wording. The study concludes that consistent monitoring is critical for maintaining measurable advantages.",
+    "options": [
+      2,
+      33,
+      35,
+      38,
+      41,
+      43,
+      45
+    ],
+    "audio_path": "listening_hiw/A university pilot showed that wildlife corridors initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939211"
+    },
+    "id": 17,
+    "skill": "listening_hiw",
+    "name": "An independent audit confirmed that student mental health initiatives improve",
+    "role": 10,
+    "text": "An independent audit confirmed that student mental health initiatives improve service delivery in practical settings. Staff used simple dashboards to track progress and identify recurring bottlenecks. Quality improved when decisions were based on evidence rather than assumptions. Although challenges remain, the model provides a scalable blueprint for long-term planning.",
+    "modified_text": "An independent inspection confirmed that student mental health initiatives increase service delivery in hands-on settings. Workers used simple dashboards to track progress and identify recurring bottlenecks. Quality improved when decisions were based on evidence rather than assumptions. Although challenges remain, the model provides a expandable blueprint for future planning.",
+    "options": [
+      2,
+      9,
+      13,
+      15,
+      44,
+      47
+    ],
+    "audio_path": "listening_hiw/An independent audit confirmed that student mental health initiatives improve.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939212"
+    },
+    "id": 18,
+    "skill": "listening_hiw",
+    "name": "Researchers recently reported that rail punctuality initiatives improve service delivery",
+    "role": 10,
+    "text": "Researchers recently reported that rail punctuality initiatives improve service delivery in practical settings. Implementation costs stayed moderate because existing infrastructure was reused. The strongest gains appeared when communication standards were clear and predictable. The report concludes that steady monitoring is essential for sustaining measurable benefits.",
+    "modified_text": "Researchers lately reported that rail punctuality initiatives increase service delivery in hands-on settings. Deployment costs remained moderate because current infrastructure was reused. The strongest gains appeared when communication standards were clear and predictable. The report concludes that steady monitoring is essential for sustaining measurable advantages.",
+    "options": [
+      1,
+      7,
+      11,
+      13,
+      15,
+      18,
+      44
+    ],
+    "audio_path": "listening_hiw/Researchers recently reported that rail punctuality initiatives improve service delivery.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939213"
+    },
+    "id": 19,
+    "skill": "listening_hiw",
+    "name": "Researchers recently reported that air quality sensors initiatives improve service",
+    "role": 10,
+    "text": "Researchers recently reported that air quality sensors initiatives improve service delivery in practical settings. Staff used simple dashboards to track progress and identify recurring bottlenecks. Early results indicate better reliability, lower operating costs, and higher user confidence. Experts note that expansion should be gradual to preserve quality and equity.",
+    "modified_text": "Researchers recently reported that air quality sensors initiatives improve service delivery in practical settings. Staff used simple dashboards to track progress and identify recurring bottlenecks. Early results indicate better reliability, lower operating costs, and higher user trust. Experts mention that growth should be phased to maintain quality and fairness.",
+    "options": [
+      36,
+      38,
+      40,
+      43,
+      45,
+      48
+    ],
+    "audio_path": "listening_hiw/Researchers recently reported that air quality sensors initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939214"
+    },
+    "id": 20,
+    "skill": "listening_hiw",
+    "name": "A university pilot showed that digital privacy initiatives improve service",
+    "role": 10,
+    "text": "A university pilot showed that digital privacy initiatives improve service delivery in practical settings. Local agencies coordinated schedules so resources could be shared more efficiently. Quality improved when decisions were based on evidence rather than assumptions. The report concludes that steady monitoring is essential for sustaining measurable benefits.",
+    "modified_text": "A university pilot showed that digital privacy initiatives improve service delivery in practical settings. Local agencies coordinated schedules so resources could be distributed more effectively. Quality increased when choices were based on proof rather than guesses. The study concludes that steady monitoring is essential for sustaining measurable benefits.",
+    "options": [
+      22,
+      24,
+      26,
+      28,
+      32,
+      35,
+      37
+    ],
+    "audio_path": "listening_hiw/A university pilot showed that digital privacy initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939215"
+    },
+    "id": 21,
+    "skill": "listening_hiw",
+    "name": "A municipal review found that supply chains initiatives improve service",
+    "role": 10,
+    "text": "A municipal review found that supply chains initiatives improve service delivery in practical settings. Participants received short training sessions before adopting the new process. Performance improved most in areas where maintenance plans were reviewed monthly. However, officials caution that long-term success depends on stable funding and accountability.",
+    "modified_text": "A municipal review found that supply chains initiatives improve service delivery in practical settings. Participants received short training workshops before using the new process. Efficiency improved most in zones where service plans were assessed monthly. However, officials caution that long-term success depends on stable funding and accountability.",
+    "options": [
+      18,
+      20,
+      24,
+      28,
+      30,
+      33
+    ],
+    "audio_path": "listening_hiw/A municipal review found that supply chains initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939216"
+    },
+    "id": 22,
+    "skill": "listening_hiw",
+    "name": "A community program demonstrated that food storage initiatives improve service",
+    "role": 10,
+    "text": "A community program demonstrated that food storage initiatives improve service delivery in practical settings. Participants received short training sessions before adopting the new process. Quality improved when decisions were based on evidence rather than assumptions. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "modified_text": "A community initiative demonstrated that food storage initiatives increase service delivery in hands-on settings. Attendees received short training sessions before adopting the new process. Quality improved when decisions were based on evidence rather than assumptions. Leaders agreed to publish quarterly reports so advancement remains open.",
+    "options": [
+      2,
+      8,
+      12,
+      14,
+      40,
+      42,
+      44
+    ],
+    "audio_path": "listening_hiw/A community program demonstrated that food storage initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939217"
+    },
+    "id": 23,
+    "skill": "listening_hiw",
+    "name": "A community program demonstrated that vaccination outreach initiatives improve service",
+    "role": 10,
+    "text": "A community program demonstrated that vaccination outreach initiatives improve service delivery in practical settings. Teams collected weekly measurements and compared outcomes across multiple neighborhoods. Outcomes were strongest where residents received practical guidance in plain language. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "modified_text": "A community program demonstrated that vaccination outreach initiatives improve service delivery in practical settings. Teams collected weekly measurements and compared outcomes across multiple neighborhoods. Results were largest where citizens received hands-on guidance in clear language. Managers agreed to publish quarterly updates so progress remains transparent.",
+    "options": [
+      24,
+      26,
+      28,
+      30,
+      33,
+      35
+    ],
+    "audio_path": "listening_hiw/A community program demonstrated that vaccination outreach initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939218"
+    },
+    "id": 24,
+    "skill": "listening_hiw",
+    "name": "A municipal review found that career guidance initiatives improve service",
+    "role": 10,
+    "text": "A municipal review found that career guidance initiatives improve service delivery in practical settings. Field data was validated by supervisors to improve consistency and reliability. Quality improved when decisions were based on evidence rather than assumptions. However, officials caution that long-term success depends on stable funding and accountability.",
+    "modified_text": "A municipal survey found that career guidance initiatives improve service delivery in practical settings. Field data was validated by supervisors to improve consistency and reliability. Quality improved when decisions were based on evidence rather than assumptions. Still, officials warn that future success relies on steady funding and oversight.",
+    "options": [
+      2,
+      36,
+      38,
+      40,
+      42,
+      44,
+      47
+    ],
+    "audio_path": "listening_hiw/A municipal review found that career guidance initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939219"
+    },
+    "id": 25,
+    "skill": "listening_hiw",
+    "name": "A municipal review found that teacher training initiatives improve service",
+    "role": 10,
+    "text": "A municipal review found that teacher training initiatives improve service delivery in practical settings. Local agencies coordinated schedules so resources could be shared more efficiently. Adoption increased after teams simplified instructions and reduced unnecessary steps. The report concludes that steady monitoring is essential for sustaining measurable benefits.",
+    "modified_text": "A municipal review found that teacher training initiatives improve service delivery in practical settings. Local agencies coordinated schedules so resources could be shared more efficiently. Adoption increased after teams simplified guidelines and cut unnecessary stages. The study concludes that consistent monitoring is critical for sustaining measurable benefits.",
+    "options": [
+      30,
+      32,
+      34,
+      36,
+      39,
+      42
+    ],
+    "audio_path": "listening_hiw/A municipal review found that teacher training initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993921a"
+    },
+    "id": 26,
+    "skill": "listening_hiw",
+    "name": "A community program demonstrated that coastal zoning initiatives improve service",
+    "role": 10,
+    "text": "A community program demonstrated that coastal zoning initiatives improve service delivery in practical settings. Implementation costs stayed moderate because existing infrastructure was reused. Outcomes were strongest where residents received practical guidance in plain language. However, officials caution that long-term success depends on stable funding and accountability.",
+    "modified_text": "A community initiative demonstrated that coastal zoning initiatives improve service delivery in practical settings. Implementation costs stayed moderate because existing infrastructure was reused. Outcomes were strongest where residents received practical guidance in plain language. Still, officials warn that future success relies on steady funding and oversight.",
+    "options": [
+      2,
+      34,
+      36,
+      38,
+      40,
+      42,
+      45
+    ],
+    "audio_path": "listening_hiw/A community program demonstrated that coastal zoning initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993921b"
+    },
+    "id": 27,
+    "skill": "listening_hiw",
+    "name": "A community program demonstrated that reforestation initiatives improve service delivery",
+    "role": 10,
+    "text": "A community program demonstrated that reforestation initiatives improve service delivery in practical settings. Participants received short training sessions before adopting the new process. Early results indicate better reliability, lower operating costs, and higher user confidence. However, officials caution that long-term success depends on stable funding and accountability.",
+    "modified_text": "A community program demonstrated that reforestation initiatives improve service delivery in practical settings. Participants received short training sessions before adopting the new process. Early results indicate better reliability, lower operating costs, and higher user confidence. Still, officials warn that future success relies on steady funding and oversight.",
+    "options": [
+      35,
+      37,
+      39,
+      41,
+      43,
+      46
+    ],
+    "audio_path": "listening_hiw/A community program demonstrated that reforestation initiatives improve service delivery.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993921c"
+    },
+    "id": 28,
+    "skill": "listening_hiw",
+    "name": "Researchers recently reported that cyber hygiene initiatives improve service delivery",
+    "role": 10,
+    "text": "Researchers recently reported that cyber hygiene initiatives improve service delivery in practical settings. Participants received short training sessions before adopting the new process. Adoption increased after teams simplified instructions and reduced unnecessary steps. The report concludes that steady monitoring is essential for sustaining measurable benefits.",
+    "modified_text": "Researchers recently reported that cyber hygiene initiatives improve service delivery in hands-on settings. Attendees received brief training workshops before using the new process. Uptake increased after groups simplified instructions and reduced unnecessary steps. The report concludes that steady monitoring is essential for sustaining measurable benefits.",
+    "options": [
+      11,
+      13,
+      15,
+      17,
+      19,
+      23,
+      26
+    ],
+    "audio_path": "listening_hiw/Researchers recently reported that cyber hygiene initiatives improve service delivery.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993921d"
+    },
+    "id": 29,
+    "skill": "listening_hiw",
+    "name": "Researchers recently reported that small business finance initiatives improve service",
+    "role": 10,
+    "text": "Researchers recently reported that small business finance initiatives improve service delivery in practical settings. Staff used simple dashboards to track progress and identify recurring bottlenecks. Outcomes were strongest where residents received practical guidance in plain language. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "modified_text": "Researchers lately reported that small business finance initiatives increase service delivery in hands-on settings. Workers used basic dashboards to monitor progress and identify recurring bottlenecks. Outcomes were strongest where residents received practical guidance in plain language. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "options": [
+      1,
+      8,
+      12,
+      14,
+      16,
+      19
+    ],
+    "audio_path": "listening_hiw/Researchers recently reported that small business finance initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993921e"
+    },
+    "id": 30,
+    "skill": "listening_hiw",
+    "name": "A university pilot showed that public transport access initiatives improve",
+    "role": 10,
+    "text": "A university pilot showed that public transport access initiatives improve service delivery in practical settings. Staff used simple dashboards to track progress and identify recurring bottlenecks. Quality improved when decisions were based on evidence rather than assumptions. Experts note that expansion should be gradual to preserve quality and equity.",
+    "modified_text": "A university pilot showed that public transport access initiatives improve service delivery in practical settings. Staff used simple dashboards to track progress and identify recurring delays. Quality increased when choices were based on proof rather than guesses. Experts mention that growth should be gradual to preserve quality and equity.",
+    "options": [
+      25,
+      27,
+      29,
+      33,
+      36,
+      38,
+      40
+    ],
+    "audio_path": "listening_hiw/A university pilot showed that public transport access initiatives improve.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993921f"
+    },
+    "id": 31,
+    "skill": "listening_hiw",
+    "name": "Policy analysts observed that noise mapping initiatives improve service delivery",
+    "role": 10,
+    "text": "Policy analysts observed that noise mapping initiatives improve service delivery in practical settings. Implementation costs stayed moderate because existing infrastructure was reused. Adoption increased after teams simplified instructions and reduced unnecessary steps. However, officials caution that long-term success depends on stable funding and accountability.",
+    "modified_text": "Policy analysts observed that noise mapping initiatives improve service delivery in practical settings. Implementation costs remained moderate because current infrastructure was recycled. Adoption rose after groups simplified guidelines and reduced unnecessary steps. However, officials caution that long-term success depends on stable funding and accountability.",
+    "options": [
+      15,
+      18,
+      21,
+      23,
+      25,
+      27
+    ],
+    "audio_path": "listening_hiw/Policy analysts observed that noise mapping initiatives improve service delivery.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939220"
+    },
+    "id": 32,
+    "skill": "listening_hiw",
+    "name": "A university pilot showed that heatwave response initiatives improve service",
+    "role": 10,
+    "text": "A university pilot showed that heatwave response initiatives improve service delivery in practical settings. Staff used simple dashboards to track progress and identify recurring bottlenecks. The strongest gains appeared when communication standards were clear and predictable. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "modified_text": "A university pilot showed that heatwave response initiatives improve service delivery in practical settings. Staff used simple dashboards to track progress and identify recurring delays. The largest gains emerged when messaging standards were explicit and stable. Leaders decided to publish quarterly updates so progress remains transparent.",
+    "options": [
+      24,
+      26,
+      28,
+      30,
+      33,
+      35,
+      37
+    ],
+    "audio_path": "listening_hiw/A university pilot showed that heatwave response initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939221"
+    },
+    "id": 33,
+    "skill": "listening_hiw",
+    "name": "An independent audit confirmed that language learning initiatives improve service",
+    "role": 10,
+    "text": "An independent audit confirmed that language learning initiatives improve service delivery in practical settings. Field data was validated by supervisors to improve consistency and reliability. Performance improved most in areas where maintenance plans were reviewed monthly. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "modified_text": "An independent audit confirmed that language learning initiatives improve service delivery in practical settings. Field data was validated by supervisors to improve consistency and reliability. Performance improved most in areas where maintenance plans were reviewed regularly. Leaders decided to release quarterly reports so advancement remains open.",
+    "options": [
+      35,
+      37,
+      39,
+      41,
+      43,
+      45
+    ],
+    "audio_path": "listening_hiw/An independent audit confirmed that language learning initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939222"
+    },
+    "id": 34,
+    "skill": "listening_hiw",
+    "name": "An independent audit confirmed that museum education initiatives improve service",
+    "role": 10,
+    "text": "An independent audit confirmed that museum education initiatives improve service delivery in practical settings. Local agencies coordinated schedules so resources could be shared more efficiently. Outcomes were strongest where residents received practical guidance in plain language. Experts note that expansion should be gradual to preserve quality and equity.",
+    "modified_text": "An independent inspection confirmed that museum education initiatives increase service delivery in hands-on settings. Local agencies coordinated schedules so resources could be shared more efficiently. Outcomes were strongest where residents received practical guidance in plain language. Experts note that growth should be phased to maintain quality and fairness.",
+    "options": [
+      2,
+      8,
+      12,
+      39,
+      42,
+      44,
+      47
+    ],
+    "audio_path": "listening_hiw/An independent audit confirmed that museum education initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939223"
+    },
+    "id": 35,
+    "skill": "listening_hiw",
+    "name": "A university pilot showed that energy auditing initiatives improve service",
+    "role": 10,
+    "text": "A university pilot showed that energy auditing initiatives improve service delivery in practical settings. Staff used simple dashboards to track progress and identify recurring bottlenecks. The strongest gains appeared when communication standards were clear and predictable. The project is now being adapted for districts with different population needs.",
+    "modified_text": "A university pilot showed that energy auditing initiatives increase service delivery in hands-on settings. Workers used basic dashboards to monitor progress and detect recurring bottlenecks. The strongest gains appeared when communication standards were clear and predictable. The project is now being adapted for districts with different population needs.",
+    "options": [
+      8,
+      12,
+      14,
+      16,
+      19,
+      22
+    ],
+    "audio_path": "listening_hiw/A university pilot showed that energy auditing initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939224"
+    },
+    "id": 36,
+    "skill": "listening_hiw",
+    "name": "Policy analysts observed that data governance initiatives improve service delivery",
+    "role": 10,
+    "text": "Policy analysts observed that data governance initiatives improve service delivery in practical settings. Teams collected weekly measurements and compared outcomes across multiple neighborhoods. Early results indicate better reliability, lower operating costs, and higher user confidence. Although challenges remain, the model provides a scalable blueprint for long-term planning.",
+    "modified_text": "Policy analysts observed that data governance initiatives improve service delivery in practical settings. Teams collected weekly measurements and compared outcomes across multiple districts. Early results suggest better dependability, lower running costs, and greater user trust. Although barriers remain, the model provides a scalable blueprint for long-term planning.",
+    "options": [
+      22,
+      25,
+      27,
+      29,
+      32,
+      34,
+      36
+    ],
+    "audio_path": "listening_hiw/Policy analysts observed that data governance initiatives improve service delivery.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939225"
+    },
+    "id": 37,
+    "skill": "listening_hiw",
+    "name": "A municipal review found that river cleanup initiatives improve service",
+    "role": 10,
+    "text": "A municipal review found that river cleanup initiatives improve service delivery in practical settings. Implementation costs stayed moderate because existing infrastructure was reused. The strongest gains appeared when communication standards were clear and predictable. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "modified_text": "A municipal review found that river cleanup initiatives improve service delivery in practical settings. Implementation costs stayed moderate because current infrastructure was recycled. The largest gains emerged when messaging standards were explicit and predictable. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "options": [
+      19,
+      22,
+      24,
+      26,
+      28,
+      31
+    ],
+    "audio_path": "listening_hiw/A municipal review found that river cleanup initiatives improve service.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939226"
+    },
+    "id": 38,
+    "skill": "listening_hiw",
+    "name": "Policy analysts observed that startup incubators initiatives improve service delivery",
+    "role": 10,
+    "text": "Policy analysts observed that startup incubators initiatives improve service delivery in practical settings. Field data was validated by supervisors to improve consistency and reliability. Early results indicate better reliability, lower operating costs, and higher user confidence. Experts note that expansion should be gradual to preserve quality and equity.",
+    "modified_text": "Policy reviewers observed that startup incubators initiatives increase service delivery in hands-on settings. Site data was checked by managers to improve consistency and reliability. Early results indicate better reliability, lower operating costs, and higher user confidence. Experts note that expansion should be gradual to preserve quality and fairness.",
+    "options": [
+      1,
+      7,
+      11,
+      13,
+      16,
+      18,
+      47
+    ],
+    "audio_path": "listening_hiw/Policy analysts observed that startup incubators initiatives improve service delivery.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939227"
+    },
+    "id": 39,
+    "skill": "listening_hiw",
+    "name": "Policy analysts observed that clinical communication initiatives improve service delivery",
+    "role": 10,
+    "text": "Policy analysts observed that clinical communication initiatives improve service delivery in practical settings. Field data was validated by supervisors to improve consistency and reliability. Adoption increased after teams simplified instructions and reduced unnecessary steps. The project is now being adapted for districts with different population needs.",
+    "modified_text": "Policy analysts observed that clinical communication initiatives improve service delivery in practical settings. Field data was validated by supervisors to improve consistency and reliability. Adoption increased after groups simplified guidelines and cut unnecessary stages. The initiative is now being tailored for districts with different population needs.",
+    "options": [
+      27,
+      29,
+      31,
+      33,
+      35,
+      39
+    ],
+    "audio_path": "listening_hiw/Policy analysts observed that clinical communication initiatives improve service delivery.mp3",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939228"
+    },
+    "id": 40,
+    "skill": "listening_hiw",
+    "name": "A university pilot showed that inclusive design initiatives improve service",
+    "role": 10,
+    "text": "A university pilot showed that inclusive design initiatives improve service delivery in practical settings. Field data was validated by supervisors to improve consistency and reliability. Early results indicate better reliability, lower operating costs, and higher user confidence. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "modified_text": "A university pilot showed that inclusive design initiatives improve service delivery in practical settings. Field information was checked by managers to increase consistency and dependability. Early results suggest better dependability, lower operating costs, and higher user confidence. Leaders agreed to publish quarterly updates so progress remains transparent.",
+    "options": [
+      15,
+      17,
+      19,
+      21,
+      24,
+      27,
+      29
+    ],
+    "audio_path": "listening_hiw/A university pilot showed that inclusive design initiatives improve service.mp3",
+    "isReal": false
+  }
+]

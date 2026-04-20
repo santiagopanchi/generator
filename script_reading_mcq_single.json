@@ -1,0 +1,642 @@
+[
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f01"
+    },
+    "id": 1,
+    "role": 1,
+    "text": "Coastal wetlands have environmental and economic importance. They provide natural wealth and have important filtering capabilities. As runoff water passes through, they retain excess nutrients and some pollutants. They maintain water flow during dry periods. Thousands of people depend on groundwater for drinking. Wetlands act as natural sponges of flood waters and reduce soil erosion. They control floods and protect buildings during heavy rains. The hardwood riparian wetlands along the Mississippi River can store sixty days of floodwater. These ecosystems support diverse wildlife and recreational activities.",
+    "description": "What is the main point of this passage?",
+    "options": [
+      "Wetlands provide vital environmental services including water filtration, flood control, and groundwater replenishment.",
+      "Wetlands are only important for wildlife and have no economic value.",
+      "The Mississippi River is the only place where wetlands exist.",
+      "Wetlands should be drained to make room for agriculture."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f02"
+    },
+    "id": 2,
+    "role": 1,
+    "text": "Carbon pricing has emerged as a central tool for reducing greenhouse gas emissions. A carbon tax or cap and trade system puts a price on emissions, encouraging businesses and consumers to shift towards cleaner options. Economists generally favour it as an efficient market based approach. Critics argue that it raises costs for households and industry. Rebates or revenue recycling can offset household burdens. Jurisdictions such as British Columbia and the European Union have seen emissions fall without severe economic harm. Opposition often focuses on competitiveness and potential job losses.",
+    "description": "What does the passage suggest about carbon pricing?",
+    "options": [
+      "Carbon pricing can reduce emissions and has been implemented successfully in some regions, though it faces criticism.",
+      "Carbon pricing has been rejected by every country in the world.",
+      "Economists unanimously oppose carbon pricing as ineffective.",
+      "Carbon pricing has no effect on consumer behaviour."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f03"
+    },
+    "id": 3,
+    "role": 1,
+    "text": "Voter turnout in many democracies has declined over the past fifty years. Political scientists point to growing distrust in institutions and the rise of partisan media that deepen polarisation. Low participation tends to favour incumbents and narrow interests. Compulsory voting raises turnout but faces resistance. Postal and early voting have expanded access. Reversing the trend may require restoring trust in politics and making participation feel consequential. Civic education and outreach to disengaged groups have shown promise. The stakes for democratic legitimacy are high. Understanding these dynamics is essential for informed decision making.",
+    "description": "According to the passage, what contributes to low voter turnout?",
+    "options": [
+      "Distrust in institutions, polarisation from partisan media, and the perception that participation has little impact.",
+      "Voters are too busy to register and vote.",
+      "Compulsory voting has eliminated the need for civic engagement.",
+      "Democracies have recently experienced record high turnout."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f04"
+    },
+    "id": 4,
+    "role": 1,
+    "text": "Crispr has revolutionised genetic research by allowing precise edits to DNA at a fraction of previous cost. Scientists can correct disease causing mutations and engineer crops for resilience. Clinical trials are underway for inherited conditions. Nevertheless, ethical and safety concerns persist. Germline editing raises questions about consent and long term effects on future generations. Regulatory frameworks vary widely across countries. Experts agree that broad public dialogue and international coordination are needed before any clinical use of heritable editing. Stakeholders hold diverse views on the best path forward.",
+    "description": "What is the passage primarily concerned with?",
+    "options": [
+      "Crispr offers promise for medicine and agriculture but raises ethical and regulatory questions that require careful consideration.",
+      "Crispr has been approved for use in all countries without restrictions.",
+      "Genetic editing is no longer used in scientific research.",
+      "Germline editing has no ethical implications whatsoever."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f05"
+    },
+    "id": 5,
+    "role": 1,
+    "text": "Battery storage is essential for integrating wind and solar power into electricity grids. When the sun does not shine or the wind does not blow, batteries can balance supply and demand. Lithium ion costs have fallen sharply, making grid scale projects economically viable. Long duration storage remains a challenge for multi day lulls. Electric vehicles can act as distributed storage. Policy support and capacity markets are driving deployment. As renewables grow, storage will determine how far fossil fuels can be displaced. These developments have significant implications for policy and practice.",
+    "description": "What role does the passage suggest batteries will play?",
+    "options": [
+      "Batteries are crucial for balancing variable renewable energy and enabling the transition away from fossil fuels.",
+      "Batteries are too expensive to ever be used for energy storage.",
+      "Solar and wind power do not require any form of storage.",
+      "Fossil fuels will always remain the primary energy source."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f06"
+    },
+    "id": 6,
+    "role": 1,
+    "text": "Plastic waste in the ocean has become a global crisis. Rivers in Asia and Africa are major pathways. Once at sea, plastic breaks into microplastics that enter the food chain. Marine life ingests or becomes entangled in debris. Prevention through reduced production and better waste management is widely seen as more effective than clean up. International agreements are emerging. Bioplastics and circular design offer alternatives. Public awareness and corporate commitments have grown, yet implementation lags behind pledges. The issue continues to attract attention from researchers and policymakers.",
+    "description": "What is the passage mainly about?",
+    "options": [
+      "Ocean plastic pollution is a serious problem; prevention and waste management are preferred over clean up.",
+      "Plastic pollution has been completely solved by international agreements.",
+      "Marine life benefits from plastic waste in the ocean.",
+      "Microplastics improve the health of the food chain."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f07"
+    },
+    "id": 7,
+    "role": 1,
+    "text": "Remote work has prompted debate over its effects on productivity. Some workers reported higher focus without commutes. Others struggled with isolation and blurred boundaries. Collaboration and innovation may suffer without spontaneous interaction. Access to remote work remains unequal, with knowledge workers benefiting most. Housing and labour markets have adjusted. As hybrid becomes standard, questions about performance, wellbeing, and fairness will shape workplace policy for years to come. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making.",
+    "description": "What does the passage suggest about remote work?",
+    "options": [
+      "Remote work has mixed effects on productivity and wellbeing, with access and impact varying across workers.",
+      "Remote work has been proven to increase productivity for every type of worker.",
+      "All workers now have equal access to remote work opportunities.",
+      "Remote work will disappear completely within the next year."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f08"
+    },
+    "id": 8,
+    "role": 1,
+    "text": "Antimicrobial resistance has been described as a silent pandemic. Bacteria and parasites are evolving to evade drugs that once treated them. Overuse of antibiotics in human and animal health accelerates the process. Resistant infections cause hundreds of thousands of deaths annually. New drug development has slowed. Stewardship programmes aim to preserve existing drugs through appropriate prescribing. Without coordinated action, common infections could again become deadly, reversing decades of medical progress. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward.",
+    "description": "What is the main concern of this passage?",
+    "options": [
+      "Antimicrobial resistance threatens modern medicine and requires coordinated action to preserve effective treatments.",
+      "Antibiotics are no longer needed because all infections have been eradicated.",
+      "Stewardship programmes have completely solved the resistance problem.",
+      "New antibiotics are being developed faster than ever before."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f09"
+    },
+    "id": 9,
+    "role": 1,
+    "text": "Trade tensions between major economies have escalated over the past decade. Tariffs and retaliatory measures affect billions of dollars in commerce. Protectionist rhetoric has risen in response to job losses and strategic rivalry. Tariffs raise revenue but also increase costs for consumers. Supply chains face further disruption. The World Trade Organisation struggles to enforce rules. Regional agreements aim to reduce dependence on rivals. The balance between openness and resilience will define trade policy for years. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice.",
+    "description": "According to the passage, what characterises current trade relations?",
+    "options": [
+      "Rising tensions, tariffs, and a struggle to balance openness with resilience in trade policy.",
+      "Global trade has reached unprecedented levels of cooperation.",
+      "The World Trade Organisation has successfully resolved all trade disputes.",
+      "Protectionism has been eliminated from international commerce."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f10"
+    },
+    "id": 10,
+    "role": 1,
+    "text": "Cryptocurrencies have grown from a niche experiment into a multi trillion dollar asset class. Regulators worldwide struggle to agree on how to treat them. Approaches range from outright bans to comprehensive frameworks. Stablecoins have drawn particular attention. Central banks are exploring digital currencies as a public alternative. Consumer protection remains a priority given fraud and volatility. The lack of harmonised rules creates regulatory arbitrage. The regulatory landscape will likely continue to evolve rapidly. The issue continues to attract attention from researchers and policymakers. The issue continues to attract attention from researchers and policymakers.",
+    "description": "What does the passage indicate about cryptocurrency regulation?",
+    "options": [
+      "Regulation varies widely and is evolving, with no global agreement on how to treat digital currencies.",
+      "All countries have adopted identical cryptocurrency regulations.",
+      "Cryptocurrencies are no longer used anywhere in the world.",
+      "Central banks have rejected the idea of digital currencies entirely."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f11"
+    },
+    "id": 11,
+    "role": 1,
+    "text": "Social media use and mental health have attracted intense research. Studies report associations between heavy use and anxiety or depression. Algorithms that prioritise engagement may amplify harmful content. Yet causation is hard to establish. Platform companies face pressure to improve safety and transparency. Age verification and limits on advertising to minors are among proposed reforms. Effects may depend on how platforms are used. Policy and product changes are evolving amid ongoing debate. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making.",
+    "description": "What is the passage suggesting about social media and mental health?",
+    "options": [
+      "Heavy social media use is linked to mental health concerns, but causation is unclear and reforms are being debated.",
+      "Social media has no effect on mental health whatsoever.",
+      "All social media platforms have been shut down due to health concerns.",
+      "Research has definitively proven that social media improves mental health."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f12"
+    },
+    "id": 12,
+    "role": 1,
+    "text": "Inflation surged in many economies after pandemic stimulus and supply shocks. Central banks raised interest rates aggressively. Higher rates cool demand but increase borrowing costs. Emerging markets face pressure from capital outflows. The return of inflation reignited debate over central bank mandates. Price stability remains the primary goal. Distributional and financial stability concerns complicate decisions. Transmission lags mean effects take months to appear. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward.",
+    "description": "What does the passage convey about recent inflation?",
+    "options": [
+      "Inflation rose after the pandemic, prompting central banks to raise rates amid complex trade offs and debate.",
+      "Inflation has been eliminated in every economy worldwide.",
+      "Central banks have decided to stop targeting price stability.",
+      "Interest rate changes produce immediate effects on the economy."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f13"
+    },
+    "id": 13,
+    "role": 1,
+    "text": "Deforestation continues at high rates in the Amazon, Southeast Asia, and central Africa. Commodity supply chains for soy, palm oil, and timber are major contributors. Companies face pressure to eliminate deforestation from sourcing. Traceability remains difficult when products pass through multiple intermediaries. Indigenous and local communities play a vital role in forest protection. Halting deforestation requires coordinated action across producers, traders, and governments. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice.",
+    "description": "What is the main message of this passage?",
+    "options": [
+      "Deforestation is driven by commodity supply chains and requires coordinated action across multiple actors to address.",
+      "Deforestation has been completely stopped in all regions.",
+      "Indigenous communities have no role in forest conservation.",
+      "Commodity companies have sole responsibility for solving deforestation."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f14"
+    },
+    "id": 14,
+    "role": 1,
+    "text": "Artificial intelligence and automation are reshaping labour markets. Routine tasks are most susceptible to displacement. Historical precedent suggests technology creates new jobs even as it destroys others. Reskilling and lifelong learning are widely advocated. Some propose shorter workweeks or job guarantees. Regulation of AI in employment is emerging. The distribution of productivity gains between capital and labour will shape outcomes. Preparedness varies by sector and skill level. The issue continues to attract attention from researchers and policymakers. The issue continues to attract attention from researchers and policymakers.",
+    "description": "What does the passage suggest about AI and employment?",
+    "options": [
+      "AI and automation are transforming work; the impact depends on reskilling, policy, and how gains are distributed.",
+      "Automation will create no new jobs and will eliminate all employment.",
+      "No regulation of AI in the workplace is needed.",
+      "Every worker will benefit equally from automation."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f15"
+    },
+    "id": 15,
+    "role": 1,
+    "text": "Agriculture accounts for roughly seventy percent of global freshwater use. Many regions face growing water scarcity. Irrigation has depleted aquifers and altered river flows. Climate change intensifies droughts. Precision irrigation and drought tolerant crops can reduce demand. Virtual water trade shifts pressure across borders. Conflicts over transboundary rivers are rising. Sustainable management requires integrated approaches including pricing and allocation rules. Smallholder farmers in dry regions are especially vulnerable. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making.",
+    "description": "What is the passage mainly concerned with?",
+    "options": [
+      "Water scarcity in agriculture requires integrated management and poses particular risks for vulnerable farmers.",
+      "Agriculture uses no water and has no impact on water resources.",
+      "Climate change has no effect on water availability.",
+      "Transboundary water conflicts have been resolved globally."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f16"
+    },
+    "id": 16,
+    "role": 1,
+    "text": "Election integrity faces challenges from disinformation and foreign interference. False content spreads rapidly on social media. Fact checking and platform moderation have limits. Paper trails and audits are recommended for verification. Cybersecurity threats target voter registration systems. International observers aim to bolster confidence. Restoring trust requires action by governments, platforms, and civil society. The stakes are high for democratic legitimacy. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward.",
+    "description": "According to the passage, what threatens election integrity?",
+    "options": [
+      "Disinformation, foreign interference, and cybersecurity threats require multi stakeholder action to address.",
+      "Elections are now fully secure and face no threats.",
+      "Social media has eliminated all false information.",
+      "Governments alone can solve election integrity without platform or civil society involvement."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f17"
+    },
+    "id": 17,
+    "role": 1,
+    "text": "Quantum computers exploit quantum mechanics to perform certain calculations far faster than classical machines. Potential applications include drug discovery and cryptography. Current devices are noisy and limited in scale. Cryptography is a double edged sword: quantum computers could break widely used encryption. Governments are preparing post quantum standards. Timeline estimates vary for broad commercial impact. Interdisciplinary collaboration will determine how quickly benefits materialise. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice.",
+    "description": "What does the passage suggest about quantum computing?",
+    "options": [
+      "Quantum computing holds promise but faces technical limits and poses both opportunities and risks for cryptography.",
+      "Quantum computers are already in widespread commercial use.",
+      "Quantum computers have no potential applications.",
+      "Encryption will become unnecessary in the future."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f18"
+    },
+    "id": 18,
+    "role": 1,
+    "text": "Housing affordability has deteriorated in many cities. Prices outpace incomes and rental costs consume large shares of budgets. Supply constraints limit new building. Demand is fuelled by low interest rates and population growth. Young people and low income renters are disproportionately affected. Policy responses include subsidies, rent control, and efforts to increase supply. Homelessness has risen in high cost regions. Structural reforms may be needed for lasting change. The issue continues to attract attention from researchers and policymakers. The issue continues to attract attention from researchers and policymakers.",
+    "description": "What is the passage primarily about?",
+    "options": [
+      "Housing affordability has declined due to supply and demand factors, disproportionately affecting younger and poorer residents.",
+      "Housing has become more affordable in every major city.",
+      "Rent control has solved all housing problems.",
+      "Supply constraints have no effect on housing prices."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f19"
+    },
+    "id": 19,
+    "role": 1,
+    "text": "The pandemic exposed gaps in global pandemic preparedness. Surveillance and healthcare capacity were overwhelmed. Vaccine development succeeded faster than expected. Distribution was unequal, with rich nations securing doses first. International coordination faced political obstacles. Stockpiling and regional manufacturing could improve future response. Zoonotic spillover remains an ongoing risk. Building resilience requires sustained commitment and cooperation across borders. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making.",
+    "description": "What does the passage suggest about pandemic preparedness?",
+    "options": [
+      "The pandemic revealed weaknesses in preparedness; future resilience requires better coordination and sustained investment.",
+      "All countries were equally prepared for the pandemic.",
+      "Vaccine distribution was fair and equitable worldwide.",
+      "Pandemic preparedness is no longer necessary."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f20"
+    },
+    "id": 20,
+    "role": 1,
+    "text": "Many developing countries face mounting debt burdens. Borrowing surged during the pandemic. Repayments now strain budgets and crowd out spending on health and education. Creditors include bilateral lenders, multilateral institutions, and private bondholders. The Common Framework for debt treatment has made limited progress. China has become a major creditor. Debt distress can trigger capital flight and currency crises. Finding balance between sustainability and creditor recovery will shape development for years. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward.",
+    "description": "What is the main concern of this passage?",
+    "options": [
+      "Developing country debt has risen sharply and requires balanced solutions to ensure sustainability and recovery.",
+      "Developing countries have no debt problems.",
+      "The Common Framework has completely resolved all debt issues.",
+      "Creditors have agreed to cancel all developing country debt."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f21"
+    },
+    "id": 21,
+    "role": 1,
+    "text": "Government support for renewable energy has driven rapid growth in wind and solar capacity. Subsidies take the form of feed in tariffs, tax credits, and mandates. Costs have fallen dramatically. In many regions renewables are now the cheapest new power source. Phase out of support raises questions about grid stability. Industrial policy aims to build domestic supply chains. Trade disputes over components have emerged. As renewables mature, the role of subsidies may shift towards integration. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice.",
+    "description": "What does the passage indicate about renewable energy?",
+    "options": [
+      "Renewables have grown rapidly with policy support and falling costs, but face challenges in integration and phase out.",
+      "Renewable energy is more expensive than fossil fuels everywhere.",
+      "Governments have stopped supporting renewable energy entirely.",
+      "Trade in renewable components has been banned globally."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f22"
+    },
+    "id": 22,
+    "role": 1,
+    "text": "Ageing populations in advanced economies create labour shortages. Migration is often proposed to bolster working age populations. Immigrants tend to be younger and fill gaps in care and technology. Yet political resistance to immigration remains strong. Integration policies affect outcomes for migrants and host societies. Brain drain from sending countries raises equity concerns. The balance between demographic needs and political constraints will shape migration policy. The issue continues to attract attention from researchers and policymakers. The issue continues to attract attention from researchers and policymakers.",
+    "description": "What is the passage mainly about?",
+    "options": [
+      "Ageing societies may use migration to address labour shortages, but political resistance and integration matter.",
+      "Migration has no effect on labour markets.",
+      "All countries have open borders for immigration.",
+      "Brain drain benefits sending countries more than receiving countries."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f23"
+    },
+    "id": 23,
+    "role": 1,
+    "text": "Nuclear power is experiencing renewed interest as countries seek low carbon alternatives. New builds face high upfront costs and long lead times. Small modular reactors promise smaller scale and faster deployment. Safety concerns persist after past accidents. Waste disposal remains unresolved in many nations. Government support and streamlined licensing could accelerate deployment. The role of nuclear varies by country. Fusion remains a long term prospect. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making.",
+    "description": "What does the passage suggest about nuclear power?",
+    "options": [
+      "Nuclear power is being reconsidered for decarbonisation but faces cost, safety, and waste challenges.",
+      "Nuclear power has been abandoned by every country.",
+      "Nuclear waste has been fully resolved as an issue.",
+      "Fusion power is already commercially available."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f24"
+    },
+    "id": 24,
+    "role": 1,
+    "text": "The gig economy has expanded rapidly. Workers often lack employment protections such as minimum wage and sick leave. Courts and legislators have reclassified some gig workers as employees. Platforms argue that flexibility is valued. Hybrid models aim to preserve flexibility while improving conditions. Data on earnings remains patchy. The balance between innovation and worker welfare will shape regulation. Similar debates apply to other forms of non standard work. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward.",
+    "description": "What is the passage primarily concerned with?",
+    "options": [
+      "Gig economy workers lack protections; regulation is evolving to balance flexibility with worker welfare.",
+      "All gig workers now receive full employment benefits.",
+      "Platform companies have no influence on labour regulation.",
+      "The gig economy is shrinking in every country."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f25"
+    },
+    "id": 25,
+    "role": 1,
+    "text": "Biodiversity loss threatens ecosystem services that underpin economies. Business dependence on nature is increasingly recognised. Supply chains linked to deforestation and pollution face regulatory risk. Nature positive investing is growing but standards are nascent. Protected areas and restoration projects can generate carbon credits. The Kunming Montreal agreement sets targets for 2030. Companies that act early may gain advantage. Laggards face transition risk. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice.",
+    "description": "According to the passage, what is true about biodiversity?",
+    "options": [
+      "Biodiversity loss poses economic risks and is driving new frameworks for business and investment.",
+      "Biodiversity has no connection to business or the economy.",
+      "The Kunming Montreal agreement has been rejected by all nations.",
+      "Companies that ignore biodiversity face no consequences."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f26"
+    },
+    "id": 26,
+    "role": 1,
+    "text": "The number of satellites in orbit has surged. Defunct satellites and rocket stages persist for decades. Fragments from collisions can trigger cascading breakups. International guidelines call for end of life disposal. Mega constellations for broadband add thousands more objects. Liability for debris remains unclear. Active debris removal is technically feasible but expensive. As space becomes more crowded, governance will need to evolve. Sustainable use requires new rules. The issue continues to attract attention from researchers and policymakers. The issue continues to attract attention from researchers and policymakers.",
+    "description": "What is the main point of this passage?",
+    "options": [
+      "Orbital congestion and debris pose growing risks that require evolved governance and sustainable practices.",
+      "Space is empty and has no congestion problems.",
+      "All satellites are safely removed at end of life.",
+      "Liability for space debris is clearly defined internationally."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f27"
+    },
+    "id": 27,
+    "role": 1,
+    "text": "Healthcare costs consume an increasing share of national income. Ageing, technology, and rising prices drive growth. Payers seek to contain spending through value based care. Preventive care can reduce downstream costs but receives insufficient investment. Administrative overhead adds expense. International comparisons show wide variation in spending and results. Reform faces resistance from insurers and providers. Balancing access, quality, and sustainability remains a central challenge. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making.",
+    "description": "What does the passage suggest about healthcare costs?",
+    "options": [
+      "Healthcare costs are rising and containment efforts face trade offs between access, quality, and sustainability.",
+      "Healthcare costs have fallen in every country.",
+      "Preventive care receives more funding than any other type of care.",
+      "Reform has been unanimously supported by all stakeholders."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f28"
+    },
+    "id": 28,
+    "role": 1,
+    "text": "Climate change threatens food security through extreme weather and shifting seasons. Agriculture both contributes to and is affected by emissions. Adaptation strategies include drought resistant crops and altered planting dates. Smallholders in tropical regions are especially vulnerable. Trade can buffer local shocks but depends on open markets. Conflict and economic disruption compound climate impacts. Policy must support farmers and maintain affordable food. The interplay of climate and economics will define global food security. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward.",
+    "description": "What is the passage mainly about?",
+    "options": [
+      "Climate change affects food security; adaptation, trade, and policy are needed to support vulnerable farmers.",
+      "Climate change has no effect on agriculture or food production.",
+      "Smallholders are the least affected by climate change.",
+      "Trade barriers will solve all food security problems."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f29"
+    },
+    "id": 29,
+    "role": 1,
+    "text": "Data flows across borders underpin global commerce. Privacy regulations differ widely. The GDPR in Europe sets strict rules. Cross border transfer restrictions can fragment markets. Companies face conflicting requirements. Government access for law enforcement adds complexity. Data localisation requirements are rising. Balancing privacy, innovation, and security is difficult. International cooperation could reduce friction. Political and legal differences persist. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice.",
+    "description": "What does the passage convey about data and privacy?",
+    "options": [
+      "Data privacy rules vary globally and create tension between commerce, privacy, and security.",
+      "All countries have identical data privacy regulations.",
+      "The GDPR has been rejected by every nation.",
+      "Data localisation has been banned worldwide."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f30"
+    },
+    "id": 30,
+    "role": 1,
+    "text": "Fiscal rules aim to constrain government borrowing. Their design and enforcement vary. Rules were suspended during the pandemic. Debt levels have risen. Critics argue that rigid rules can be procyclical, forcing cuts during downturns. Escape clauses and flexibility have been introduced. High debt increases vulnerability to interest rate shocks. Ageing will add pressure to spending. Credibility and enforcement matter as much as the rules themselves. The issue continues to attract attention from researchers and policymakers. The issue continues to attract attention from researchers and policymakers.",
+    "description": "What is the passage primarily concerned with?",
+    "options": [
+      "Fiscal rules face challenges in design, enforcement, and adaptation to crises and demographic change.",
+      "Fiscal rules have been abolished in every country.",
+      "Debt levels have fallen in all economies.",
+      "Escape clauses have been removed from all fiscal frameworks."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f31"
+    },
+    "id": 31,
+    "role": 1,
+    "text": "Urban areas are often several degrees warmer than surrounding countryside. Heat islands worsen during heatwaves. Green spaces and reflective surfaces can mitigate the effect. Cool roofs and permeable paving reduce absorption. Climate change will intensify heatwaves. Vulnerable populations need targeted protection. Investment in cooling measures yields health and energy benefits. City planners are integrating heat considerations into urban design. Equity in access to green space is important. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making.",
+    "description": "According to the passage, what can reduce urban heat?",
+    "options": [
+      "Green spaces, reflective surfaces, cool roofs, and permeable paving can mitigate urban heat island effects.",
+      "Urban areas are always cooler than rural areas.",
+      "Climate change will reduce heatwaves in cities.",
+      "No measures can reduce urban temperatures."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f32"
+    },
+    "id": 32,
+    "role": 1,
+    "text": "Global supply chains proved vulnerable during the pandemic. Shortages highlighted dependence on distant suppliers. Companies are reassessing inventory and diversifying sourcing. Reshoring and friend shoring aim to reduce risk. Redundancy and buffers add cost but improve resilience. Digital tools can improve visibility. Climate and conflict add further uncertainty. The trade off between efficiency and resilience will shape strategy. No single approach fits all contexts. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward.",
+    "description": "What does the passage suggest about supply chains?",
+    "options": [
+      "Supply chains face trade offs between efficiency and resilience; companies are reassessing strategies.",
+      "Supply chains were unaffected by the pandemic.",
+      "Reshoring has eliminated all supply chain risks.",
+      "Efficiency is no longer a concern for companies."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f33"
+    },
+    "id": 33,
+    "role": 1,
+    "text": "Employers report difficulty finding workers with the right skills. Many graduates are underemployed. The mismatch reflects rapid technological change and lagging curricula. Vocational and technical pathways are undervalued. Lifelong learning is advocated but underfunded. Micro credentials aim to signal competency flexibly. Apprenticeships can bridge theory and practice. Immigration can fill gaps. Addressing the mismatch requires coordination among educators, employers, and governments. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice.",
+    "description": "What is the main message of this passage?",
+    "options": [
+      "Skills mismatch between workers and jobs requires coordinated action from education, employers, and policy.",
+      "All graduates find jobs that match their qualifications.",
+      "Vocational education is valued more highly than university degrees.",
+      "Technological change has slowed down and no longer affects employment."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f34"
+    },
+    "id": 34,
+    "role": 1,
+    "text": "Technology supply chains are increasingly fragmented along geopolitical lines. The US, China, and the EU pursue different approaches. Export controls and investment screening restrict cross border flows. Splintering may raise costs and slow innovation. Companies must navigate multiple regulatory regimes. Resilience and sovereignty motivations drive policy. Diplomacy and selective cooperation may preserve some common ground. Developing countries face difficult choices. The issue continues to attract attention from researchers and policymakers. The issue continues to attract attention from researchers and policymakers. The issue continues to attract attention from researchers and policymakers.",
+    "description": "What does the passage indicate about technology supply chains?",
+    "options": [
+      "Technology supply chains are fragmenting geopolitically, raising costs and requiring firms to navigate multiple regimes.",
+      "Technology supply chains have become more integrated globally.",
+      "Export controls have been removed by all major economies.",
+      "Developing countries have no role in technology supply chains."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f35"
+    },
+    "id": 35,
+    "role": 1,
+    "text": "Private philanthropy has grown in scale and ambition. Foundations fund health, education, and climate initiatives. Supporters argue that private capital can move faster than governments. Critics worry about accountability and agenda setting by the wealthy. Coordination with governments is often weak. Impact measurement remains contested. Transparency and inclusive governance could strengthen legitimacy. As wealth concentrates, the influence of large donors will grow. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making.",
+    "description": "What is the passage mainly about?",
+    "options": [
+      "Philanthropy has grown but faces questions about accountability, coordination, and legitimacy.",
+      "Philanthropy has declined in importance globally.",
+      "All philanthropists coordinate fully with governments.",
+      "Wealth concentration has no effect on philanthropic influence."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f36"
+    },
+    "id": 36,
+    "role": 1,
+    "text": "Hydrogen produced from renewable electricity could decarbonise hard to electrify sectors. Green hydrogen requires cheap renewable power and efficient electrolysers. Infrastructure for production and transport is limited. Blue hydrogen from natural gas with carbon capture is promoted as a bridge. Policy support and industry commitments are accelerating investment. The scale of the transition is vast. Certification of low carbon hydrogen is under development. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward.",
+    "description": "According to the passage, what is true about hydrogen?",
+    "options": [
+      "Green and blue hydrogen could help decarbonise industry, but infrastructure and certification remain in development.",
+      "Hydrogen has no potential for reducing emissions.",
+      "All hydrogen production is already fully green.",
+      "Carbon capture technology has been abandoned for hydrogen production."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f37"
+    },
+    "id": 37,
+    "role": 1,
+    "text": "Workforces in many countries are ageing. Older workers bring experience but may face discrimination. Retirement ages have been raised to sustain pension systems. Flexible arrangements could retain talent. Automation may disproportionately affect older workers. Care responsibilities constrain participation. Policy must balance pension sustainability and fairness. Age friendly workplaces and lifelong learning can extend working lives. The transition from work to retirement is becoming more varied. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice.",
+    "description": "What does the passage suggest about ageing workforces?",
+    "options": [
+      "Ageing workforces require policies that balance pensions, flexibility, and support for extended careers.",
+      "All countries have lowered retirement ages.",
+      "Older workers face no discrimination in the labour market.",
+      "Automation benefits older workers more than younger workers."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f38"
+    },
+    "id": 38,
+    "role": 1,
+    "text": "The circular economy aims to minimise waste by designing for reuse and recycling. Linear take make dispose models strain resources. Extended producer responsibility pushes manufacturers to manage end of life products. Recycling rates vary by material. Plastic and textiles remain challenging. Infrastructure for collection and sorting is costly. Consumer behaviour and business models must shift. Success depends on collaboration across value chains. The transition is gradual and uneven. The issue continues to attract attention from researchers and policymakers. The issue continues to attract attention from researchers and policymakers.",
+    "description": "What is the passage primarily about?",
+    "options": [
+      "The circular economy requires design changes, producer responsibility, and collaboration to reduce waste.",
+      "The circular economy has been fully implemented in every industry.",
+      "Recycling is free and requires no infrastructure.",
+      "Linear models are more sustainable than circular approaches."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f39"
+    },
+    "id": 39,
+    "role": 1,
+    "text": "Central banks are exploring digital currencies. Motivations include financial inclusion and preserving monetary sovereignty. Design choices involve retail versus wholesale access and privacy. Commercial banks worry about disintermediation. Technical and operational challenges remain. International coordination is needed for cross border flows. Some countries have launched pilots. The path from pilot to full rollout is uncertain. Outcomes will shape the future of money. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making.",
+    "description": "What does the passage suggest about central bank digital currencies?",
+    "options": [
+      "Central banks are developing digital currencies amid design challenges and uncertainty about full rollout.",
+      "All central banks have already issued digital currencies.",
+      "Commercial banks fully support central bank digital currencies.",
+      "Cross border use of digital currencies requires no coordination."
+    ],
+    "answer": 0
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938f40"
+    },
+    "id": 40,
+    "role": 1,
+    "text": "Indigenous knowledge systems offer insights into ecology and sustainability. Western science has often marginalised this knowledge. Recognition is growing that integrating diverse knowledge can improve research. Climate adaptation and biodiversity conservation benefit from local perspectives. Free prior and informed consent is a principle for engagement. Challenges include differing epistemologies and power imbalances. Collaborative research that respects sovereignty is advancing. The contribution of indigenous knowledge to global challenges is increasingly acknowledged. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward.",
+    "description": "What is the main point of this passage?",
+    "options": [
+      "Indigenous knowledge can enhance research and policy when integrated respectfully with attention to consent and sovereignty.",
+      "Indigenous knowledge has been fully adopted by Western science.",
+      "Indigenous knowledge has no relevance to climate or biodiversity.",
+      "Power imbalances between knowledge systems have been eliminated."
+    ],
+    "answer": 0
+  }
+]

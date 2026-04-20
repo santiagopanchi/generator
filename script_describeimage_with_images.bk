@@ -1,0 +1,1641 @@
+[
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394a1"
+    },
+    "id": 1,
+    "skill": "describe_image",
+    "name": "image1.png",
+    "role": 1,
+    "keywords": [
+      "sales",
+      "region",
+      "quarter",
+      "growth",
+      "North",
+      "East",
+      "trend"
+    ],
+    "test": "A bar chart showing quarterly sales figures in millions across four regions.",
+    "summary": "Bar chart comparing quarterly sales across four regions, with North leading and upward growth.",
+    "chart": {
+      "type": "bar",
+      "title": "Quarterly Sales by Region (millions)",
+      "xlabel": "Quarter",
+      "ylabel": "Sales (millions)",
+      "categories": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "series": [
+        {
+          "name": "North",
+          "data": [
+            35,
+            38,
+            42,
+            45
+          ]
+        },
+        {
+          "name": "South",
+          "data": [
+            22,
+            24,
+            26,
+            28
+          ]
+        },
+        {
+          "name": "East",
+          "data": [
+            28,
+            32,
+            35,
+            38
+          ]
+        },
+        {
+          "name": "West",
+          "data": [
+            25,
+            26,
+            28,
+            30
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image1.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image1.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394a2"
+    },
+    "id": 2,
+    "skill": "describe_image",
+    "name": "image2.png",
+    "role": 1,
+    "keywords": [
+      "energy",
+      "renewable",
+      "fossil",
+      "percentage",
+      "coal",
+      "solar"
+    ],
+    "test": "A pie chart displaying the distribution of energy sources.",
+    "summary": "Pie chart showing energy mix with renewables, natural gas, coal, nuclear, oil, and other.",
+    "chart": {
+      "type": "pie",
+      "title": "Energy Sources Distribution (%)",
+      "labels": [
+        "Renewables",
+        "Natural Gas",
+        "Coal",
+        "Nuclear",
+        "Oil",
+        "Other"
+      ],
+      "values": [
+        35,
+        28,
+        22,
+        10,
+        3,
+        2
+      ]
+    },
+    "image_path": "describeimage/image2.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image2.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394a3"
+    },
+    "id": 3,
+    "skill": "describe_image",
+    "name": "image3.png",
+    "role": 1,
+    "keywords": [
+      "population",
+      "city",
+      "urban",
+      "million",
+      "comparison"
+    ],
+    "test": "A bar chart comparing population figures for major cities.",
+    "summary": "Bar chart showing population in millions for five major cities.",
+    "chart": {
+      "type": "bar",
+      "title": "Population by City (millions)",
+      "xlabel": "City",
+      "ylabel": "Population (millions)",
+      "categories": [
+        "Tokyo",
+        "Delhi",
+        "Shanghai",
+        "São Paulo",
+        "Mumbai"
+      ],
+      "series": [
+        {
+          "name": "Population",
+          "data": [
+            37,
+            32,
+            28,
+            22,
+            20
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image3.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image3.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394a4"
+    },
+    "id": 4,
+    "skill": "describe_image",
+    "name": "image4.png",
+    "role": 1,
+    "keywords": [
+      "rainfall",
+      "month",
+      "precipitation",
+      "climate",
+      "season"
+    ],
+    "test": "A bar chart showing average monthly rainfall in millimetres.",
+    "summary": "Bar chart of average monthly rainfall throughout the year.",
+    "chart": {
+      "type": "bar",
+      "title": "Average Monthly Rainfall (mm)",
+      "xlabel": "Month",
+      "ylabel": "Rainfall (mm)",
+      "categories": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "series": [
+        {
+          "name": "Rainfall",
+          "data": [
+            45,
+            38,
+            52,
+            68,
+            85,
+            92,
+            88,
+            75,
+            62,
+            55,
+            48,
+            42
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image4.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image4.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394a5"
+    },
+    "id": 5,
+    "skill": "describe_image",
+    "name": "image5.png",
+    "role": 1,
+    "keywords": [
+      "export",
+      "revenue",
+      "sector",
+      "industry",
+      "economy"
+    ],
+    "test": "A bar chart comparing export revenue across economic sectors.",
+    "summary": "Bar chart showing export revenue by sector in billions.",
+    "chart": {
+      "type": "bar",
+      "title": "Export Revenue by Sector (billions)",
+      "xlabel": "Sector",
+      "ylabel": "Revenue (billions)",
+      "categories": [
+        "Tech",
+        "Manufacturing",
+        "Agriculture",
+        "Mining",
+        "Services"
+      ],
+      "series": [
+        {
+          "name": "Revenue",
+          "data": [
+            120,
+            95,
+            45,
+            38,
+            72
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image5.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image5.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394a6"
+    },
+    "id": 6,
+    "skill": "describe_image",
+    "name": "image6.png",
+    "role": 1,
+    "keywords": [
+      "market",
+      "share",
+      "company",
+      "percentage",
+      "competition"
+    ],
+    "test": "A pie chart showing market share distribution among competitors.",
+    "summary": "Pie chart of market share across five major companies.",
+    "chart": {
+      "type": "pie",
+      "title": "Market Share by Company (%)",
+      "labels": [
+        "Company A",
+        "Company B",
+        "Company C",
+        "Company D",
+        "Others"
+      ],
+      "values": [
+        35,
+        28,
+        18,
+        12,
+        7
+      ]
+    },
+    "image_path": "describeimage/image6.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image6.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394a7"
+    },
+    "id": 7,
+    "skill": "describe_image",
+    "name": "image7.png",
+    "role": 1,
+    "keywords": [
+      "traffic",
+      "website",
+      "source",
+      "digital",
+      "marketing"
+    ],
+    "test": "A bar chart displaying website traffic by referral source.",
+    "summary": "Bar chart of monthly website visits by traffic source.",
+    "chart": {
+      "type": "bar",
+      "title": "Website Traffic by Source (thousands)",
+      "xlabel": "Source",
+      "ylabel": "Visits (thousands)",
+      "categories": [
+        "Organic",
+        "Direct",
+        "Social",
+        "Email",
+        "Referral"
+      ],
+      "series": [
+        {
+          "name": "Visits",
+          "data": [
+            45,
+            32,
+            28,
+            15,
+            12
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image7.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image7.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394a8"
+    },
+    "id": 8,
+    "skill": "describe_image",
+    "name": "image8.png",
+    "role": 1,
+    "keywords": [
+      "temperature",
+      "trend",
+      "climate",
+      "year",
+      "increase"
+    ],
+    "test": "A line chart showing average annual temperature change over a decade.",
+    "summary": "Line chart of average annual temperature from 2014 to 2024.",
+    "chart": {
+      "type": "line",
+      "title": "Average Annual Temperature (°C)",
+      "xlabel": "Year",
+      "ylabel": "Temperature (°C)",
+      "categories": [
+        "2014",
+        "2016",
+        "2018",
+        "2020",
+        "2022",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "Temperature",
+          "data": [
+            14.2,
+            14.5,
+            14.8,
+            15.1,
+            15.4,
+            15.7
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image8.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image8.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394a9"
+    },
+    "id": 9,
+    "skill": "describe_image",
+    "name": "image9.png",
+    "role": 1,
+    "keywords": [
+      "budget",
+      "allocation",
+      "department",
+      "spending",
+      "percentage"
+    ],
+    "test": "A pie chart showing budget allocation across departments.",
+    "summary": "Pie chart of budget allocation by department.",
+    "chart": {
+      "type": "pie",
+      "title": "Budget Allocation by Department (%)",
+      "labels": [
+        "Salaries",
+        "Operations",
+        "Marketing",
+        "R&D",
+        "Other"
+      ],
+      "values": [
+        45,
+        25,
+        12,
+        10,
+        8
+      ]
+    },
+    "image_path": "describeimage/image9.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image9.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394aa"
+    },
+    "id": 10,
+    "skill": "describe_image",
+    "name": "image10.png",
+    "role": 1,
+    "keywords": [
+      "enrollment",
+      "students",
+      "university",
+      "year",
+      "growth"
+    ],
+    "test": "A bar chart showing student enrollment over five years.",
+    "summary": "Bar chart of university enrollment from 2019 to 2024.",
+    "chart": {
+      "type": "bar",
+      "title": "Student Enrollment by Year",
+      "xlabel": "Year",
+      "ylabel": "Students (thousands)",
+      "categories": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "Enrollment",
+          "data": [
+            18,
+            19,
+            20,
+            22,
+            24,
+            26
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image10.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image10.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394ab"
+    },
+    "id": 11,
+    "skill": "describe_image",
+    "name": "image11.png",
+    "role": 1,
+    "keywords": [
+      "carbon",
+      "emissions",
+      "country",
+      "climate",
+      "pollution"
+    ],
+    "test": "A bar chart comparing carbon emissions across six countries.",
+    "summary": "Bar chart of carbon emissions in tonnes per capita by country.",
+    "chart": {
+      "type": "bar",
+      "title": "Carbon Emissions by Country (tonnes/capita)",
+      "xlabel": "Country",
+      "ylabel": "Emissions",
+      "categories": [
+        "USA",
+        "China",
+        "India",
+        "Germany",
+        "UK",
+        "Japan"
+      ],
+      "series": [
+        {
+          "name": "Emissions",
+          "data": [
+            14.9,
+            7.4,
+            1.9,
+            8.0,
+            5.5,
+            8.7
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image11.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image11.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394ac"
+    },
+    "id": 12,
+    "skill": "describe_image",
+    "name": "image12.png",
+    "role": 1,
+    "keywords": [
+      "internet",
+      "usage",
+      "age",
+      "hours",
+      "demographic"
+    ],
+    "test": "A pie chart showing average daily internet usage by age group.",
+    "summary": "Pie chart of internet usage share by age group.",
+    "chart": {
+      "type": "pie",
+      "title": "Internet Usage by Age Group (%)",
+      "labels": [
+        "18-24",
+        "25-34",
+        "35-44",
+        "45-54",
+        "55+"
+      ],
+      "values": [
+        28,
+        32,
+        22,
+        12,
+        6
+      ]
+    },
+    "image_path": "describeimage/image12.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image12.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394ad"
+    },
+    "id": 13,
+    "skill": "describe_image",
+    "name": "image13.png",
+    "role": 1,
+    "keywords": [
+      "retail",
+      "sales",
+      "quarter",
+      "revenue",
+      "trend"
+    ],
+    "test": "A line chart showing retail sales growth across quarters.",
+    "summary": "Line chart of retail sales in millions from Q1 to Q4.",
+    "chart": {
+      "type": "line",
+      "title": "Retail Sales by Quarter (millions)",
+      "xlabel": "Quarter",
+      "ylabel": "Sales (millions)",
+      "categories": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "series": [
+        {
+          "name": "2023",
+          "data": [
+            85,
+            92,
+            88,
+            105
+          ]
+        },
+        {
+          "name": "2024",
+          "data": [
+            90,
+            98,
+            95,
+            112
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image13.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image13.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394ae"
+    },
+    "id": 14,
+    "skill": "describe_image",
+    "name": "image14.png",
+    "role": 1,
+    "keywords": [
+      "tourist",
+      "arrivals",
+      "destination",
+      "tourism",
+      "visitors"
+    ],
+    "test": "A bar chart of annual tourist arrivals at five destinations.",
+    "summary": "Bar chart comparing tourist arrivals in millions by destination.",
+    "chart": {
+      "type": "bar",
+      "title": "Tourist Arrivals (millions)",
+      "xlabel": "Destination",
+      "ylabel": "Arrivals (millions)",
+      "categories": [
+        "France",
+        "Spain",
+        "USA",
+        "Italy",
+        "UK"
+      ],
+      "series": [
+        {
+          "name": "Arrivals",
+          "data": [
+            89,
+            82,
+            76,
+            65,
+            40
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image14.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image14.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394af"
+    },
+    "id": 15,
+    "skill": "describe_image",
+    "name": "image15.png",
+    "role": 1,
+    "keywords": [
+      "employment",
+      "sector",
+      "jobs",
+      "economy",
+      "workforce"
+    ],
+    "test": "A pie chart showing employment distribution across sectors.",
+    "summary": "Pie chart of employment share by economic sector.",
+    "chart": {
+      "type": "pie",
+      "title": "Employment by Sector (%)",
+      "labels": [
+        "Services",
+        "Manufacturing",
+        "Agriculture",
+        "Construction",
+        "Other"
+      ],
+      "values": [
+        55,
+        18,
+        5,
+        8,
+        14
+      ]
+    },
+    "image_path": "describeimage/image15.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image15.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394b0"
+    },
+    "id": 16,
+    "skill": "describe_image",
+    "name": "image16.png",
+    "role": 1,
+    "keywords": [
+      "electricity",
+      "consumption",
+      "month",
+      "usage",
+      "demand"
+    ],
+    "test": "A line chart of monthly electricity consumption in megawatts.",
+    "summary": "Line chart of electricity consumption throughout the year.",
+    "chart": {
+      "type": "line",
+      "title": "Monthly Electricity Consumption (MW)",
+      "xlabel": "Month",
+      "ylabel": "Consumption (MW)",
+      "categories": [
+        "Jan",
+        "Mar",
+        "May",
+        "Jul",
+        "Sep",
+        "Nov"
+      ],
+      "series": [
+        {
+          "name": "Consumption",
+          "data": [
+            420,
+            380,
+            350,
+            480,
+            410,
+            450
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image16.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image16.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394b1"
+    },
+    "id": 17,
+    "skill": "describe_image",
+    "name": "image17.png",
+    "role": 1,
+    "keywords": [
+      "product",
+      "sales",
+      "category",
+      "revenue",
+      "comparison"
+    ],
+    "test": "A bar chart comparing product sales across categories.",
+    "summary": "Bar chart of sales revenue by product category.",
+    "chart": {
+      "type": "bar",
+      "title": "Product Sales by Category (millions)",
+      "xlabel": "Category",
+      "ylabel": "Sales (millions)",
+      "categories": [
+        "Electronics",
+        "Clothing",
+        "Food",
+        "Home",
+        "Sports"
+      ],
+      "series": [
+        {
+          "name": "Sales",
+          "data": [
+            85,
+            62,
+            95,
+            48,
+            32
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image17.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image17.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394b2"
+    },
+    "id": 18,
+    "skill": "describe_image",
+    "name": "image18.png",
+    "role": 1,
+    "keywords": [
+      "water",
+      "usage",
+      "sector",
+      "consumption",
+      "resource"
+    ],
+    "test": "A pie chart showing water usage by sector.",
+    "summary": "Pie chart of water consumption by agricultural, industrial, and domestic use.",
+    "chart": {
+      "type": "pie",
+      "title": "Water Usage by Sector (%)",
+      "labels": [
+        "Agriculture",
+        "Industry",
+        "Domestic",
+        "Other"
+      ],
+      "values": [
+        70,
+        20,
+        8,
+        2
+      ]
+    },
+    "image_path": "describeimage/image18.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image18.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394b3"
+    },
+    "id": 19,
+    "skill": "describe_image",
+    "name": "image19.png",
+    "role": 1,
+    "keywords": [
+      "house",
+      "price",
+      "index",
+      "property",
+      "trend"
+    ],
+    "test": "A line chart showing the house price index over six years.",
+    "summary": "Line chart of house price index from 2018 to 2024.",
+    "chart": {
+      "type": "line",
+      "title": "House Price Index",
+      "xlabel": "Year",
+      "ylabel": "Index",
+      "categories": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "Index",
+          "data": [
+            100,
+            103,
+            105,
+            112,
+            125,
+            118,
+            122
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image19.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image19.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394b4"
+    },
+    "id": 20,
+    "skill": "describe_image",
+    "name": "image20.png",
+    "role": 1,
+    "keywords": [
+      "vehicle",
+      "sales",
+      "type",
+      "automotive",
+      "market"
+    ],
+    "test": "A bar chart comparing vehicle sales by type.",
+    "summary": "Bar chart of vehicle sales for cars, SUVs, and electric vehicles.",
+    "chart": {
+      "type": "bar",
+      "title": "Vehicle Sales by Type (thousands)",
+      "xlabel": "Type",
+      "ylabel": "Sales (thousands)",
+      "categories": [
+        "Sedan",
+        "SUV",
+        "Electric",
+        "Truck",
+        "Hybrid"
+      ],
+      "series": [
+        {
+          "name": "Sales",
+          "data": [
+            45,
+            62,
+            28,
+            38,
+            22
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image20.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image20.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394b5"
+    },
+    "id": 21,
+    "skill": "describe_image",
+    "name": "image21.png",
+    "role": 1,
+    "keywords": [
+      "research",
+      "funding",
+      "field",
+      "science",
+      "investment"
+    ],
+    "test": "A pie chart showing research funding allocation by field.",
+    "summary": "Pie chart of research funding distribution across disciplines.",
+    "chart": {
+      "type": "pie",
+      "title": "Research Funding by Field (%)",
+      "labels": [
+        "Health",
+        "Engineering",
+        "Physical",
+        "Social",
+        "Other"
+      ],
+      "values": [
+        35,
+        25,
+        20,
+        12,
+        8
+      ]
+    },
+    "image_path": "describeimage/image21.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image21.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394b6"
+    },
+    "id": 22,
+    "skill": "describe_image",
+    "name": "image22.png",
+    "role": 1,
+    "keywords": [
+      "unemployment",
+      "rate",
+      "year",
+      "economy",
+      "labour"
+    ],
+    "test": "A line chart of unemployment rate over eight years.",
+    "summary": "Line chart of annual unemployment rate from 2016 to 2024.",
+    "chart": {
+      "type": "line",
+      "title": "Unemployment Rate (%)",
+      "xlabel": "Year",
+      "ylabel": "Rate (%)",
+      "categories": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "series": [
+        {
+          "name": "Rate",
+          "data": [
+            4.9,
+            4.4,
+            3.9,
+            3.5,
+            8.1,
+            5.4,
+            3.6,
+            3.7
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image22.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image22.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394b7"
+    },
+    "id": 23,
+    "skill": "describe_image",
+    "name": "image23.png",
+    "role": 1,
+    "keywords": [
+      "coffee",
+      "consumption",
+      "country",
+      "beverage",
+      "per capita"
+    ],
+    "test": "A bar chart of per capita coffee consumption by country.",
+    "summary": "Bar chart comparing coffee consumption in kg per person.",
+    "chart": {
+      "type": "bar",
+      "title": "Coffee Consumption (kg per capita)",
+      "xlabel": "Country",
+      "ylabel": "kg per capita",
+      "categories": [
+        "Finland",
+        "Norway",
+        "Iceland",
+        "Denmark",
+        "Sweden"
+      ],
+      "series": [
+        {
+          "name": "Consumption",
+          "data": [
+            12.0,
+            9.9,
+            9.0,
+            8.7,
+            8.2
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image23.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image23.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394b8"
+    },
+    "id": 24,
+    "skill": "describe_image",
+    "name": "image24.png",
+    "role": 1,
+    "keywords": [
+      "mobile",
+      "app",
+      "downloads",
+      "category",
+      "digital"
+    ],
+    "test": "A pie chart of app downloads by category.",
+    "summary": "Pie chart showing app download share by category.",
+    "chart": {
+      "type": "pie",
+      "title": "App Downloads by Category (%)",
+      "labels": [
+        "Games",
+        "Social",
+        "Entertainment",
+        "Productivity",
+        "Other"
+      ],
+      "values": [
+        25,
+        22,
+        18,
+        15,
+        20
+      ]
+    },
+    "image_path": "describeimage/image24.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image24.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394b9"
+    },
+    "id": 25,
+    "skill": "describe_image",
+    "name": "image25.png",
+    "role": 1,
+    "keywords": [
+      "solar",
+      "panel",
+      "installation",
+      "renewable",
+      "growth"
+    ],
+    "test": "A line chart of annual solar panel installations.",
+    "summary": "Line chart of solar installations from 2018 to 2024.",
+    "chart": {
+      "type": "line",
+      "title": "Solar Panel Installations (GW)",
+      "xlabel": "Year",
+      "ylabel": "Capacity (GW)",
+      "categories": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "series": [
+        {
+          "name": "Installations",
+          "data": [
+            100,
+            115,
+            135,
+            168,
+            240,
+            310
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image25.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image25.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394ba"
+    },
+    "id": 26,
+    "skill": "describe_image",
+    "name": "image26.png",
+    "role": 1,
+    "keywords": [
+      "book",
+      "sales",
+      "genre",
+      "publishing",
+      "literature"
+    ],
+    "test": "A bar chart of book sales by genre.",
+    "summary": "Bar chart comparing book sales across fiction, non-fiction, and other genres.",
+    "chart": {
+      "type": "bar",
+      "title": "Book Sales by Genre (millions)",
+      "xlabel": "Genre",
+      "ylabel": "Sales (millions)",
+      "categories": [
+        "Fiction",
+        "Non-fiction",
+        "Children",
+        "Educational",
+        "Reference"
+      ],
+      "series": [
+        {
+          "name": "Sales",
+          "data": [
+            120,
+            85,
+            65,
+            45,
+            28
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image26.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image26.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394bb"
+    },
+    "id": 27,
+    "skill": "describe_image",
+    "name": "image27.png",
+    "role": 1,
+    "keywords": [
+      "transport",
+      "mode",
+      "share",
+      "commute",
+      "urban"
+    ],
+    "test": "A pie chart of daily commute transport mode share.",
+    "summary": "Pie chart showing how people get to work.",
+    "chart": {
+      "type": "pie",
+      "title": "Commute Transport Mode Share (%)",
+      "labels": [
+        "Car",
+        "Public",
+        "Walk",
+        "Cycle",
+        "Other"
+      ],
+      "values": [
+        45,
+        28,
+        12,
+        8,
+        7
+      ]
+    },
+    "image_path": "describeimage/image27.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image27.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394bc"
+    },
+    "id": 28,
+    "skill": "describe_image",
+    "name": "image28.png",
+    "role": 1,
+    "keywords": [
+      "revenue",
+      "growth",
+      "company",
+      "quarter",
+      "performance"
+    ],
+    "test": "A line chart comparing company revenue across two years.",
+    "summary": "Line chart of quarterly revenue for two consecutive years.",
+    "chart": {
+      "type": "line",
+      "title": "Quarterly Revenue (millions)",
+      "xlabel": "Quarter",
+      "ylabel": "Revenue (millions)",
+      "categories": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "series": [
+        {
+          "name": "2023",
+          "data": [
+            120,
+            135,
+            128,
+            155
+          ]
+        },
+        {
+          "name": "2024",
+          "data": [
+            130,
+            145,
+            140,
+            165
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image28.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image28.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394bd"
+    },
+    "id": 29,
+    "skill": "describe_image",
+    "name": "image29.png",
+    "role": 1,
+    "keywords": [
+      "air",
+      "quality",
+      "index",
+      "pollution",
+      "city"
+    ],
+    "test": "A bar chart of average air quality index by city.",
+    "summary": "Bar chart comparing air quality index across cities.",
+    "chart": {
+      "type": "bar",
+      "title": "Air Quality Index by City",
+      "xlabel": "City",
+      "ylabel": "AQI",
+      "categories": [
+        "Sydney",
+        "Tokyo",
+        "London",
+        "Delhi",
+        "Beijing"
+      ],
+      "series": [
+        {
+          "name": "AQI",
+          "data": [
+            42,
+            58,
+            55,
+            175,
+            142
+          ]
+        }
+      ]
+    },
+    "image_path": "describeimage/image29.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image29.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394be"
+    },
+    "id": 30,
+    "skill": "describe_image",
+    "name": "image30.png",
+    "role": 1,
+    "keywords": [
+      "healthcare",
+      "expenditure",
+      "country",
+      "spending",
+      "GDP"
+    ],
+    "test": "A pie chart of healthcare spending as share of GDP.",
+    "summary": "Pie chart showing healthcare expenditure by country.",
+    "chart": {
+      "type": "pie",
+      "title": "Healthcare Expenditure (% of GDP)",
+      "labels": [
+        "USA",
+        "Germany",
+        "France",
+        "UK",
+        "Japan",
+        "Other"
+      ],
+      "values": [
+        17,
+        12,
+        11,
+        10,
+        11,
+        39
+      ]
+    },
+    "image_path": "describeimage/image30.png",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image30.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394bf"
+    },
+    "id": 31,
+    "skill": "describe_image",
+    "name": "image31.png",
+    "role": 1,
+    "keywords": [
+      "Paris",
+      "Eiffel Tower",
+      "France",
+      "landmark",
+      "city",
+      "tourism"
+    ],
+    "test": "A photo of the Eiffel Tower in Paris, France.",
+    "summary": "Photograph of the iconic Eiffel Tower in Paris, a famous landmark.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Paris Eiffel Tower"
+    },
+    "image_path": "describeimage/image31.png",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c0"
+    },
+    "id": 32,
+    "skill": "describe_image",
+    "name": "image32.png",
+    "role": 1,
+    "keywords": [
+      "London",
+      "bridge",
+      "river",
+      "UK",
+      "cityscape",
+      "Thames"
+    ],
+    "test": "A photo of Tower Bridge or a bridge over the River Thames in London.",
+    "summary": "Photograph of an iconic bridge in London spanning the River Thames.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "London Bridge Thames"
+    },
+    "image_path": "describeimage/image32.png",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c1"
+    },
+    "id": 33,
+    "skill": "describe_image",
+    "name": "image33.png",
+    "role": 1,
+    "keywords": [
+      "New York",
+      "skyline",
+      "city",
+      "skyscrapers",
+      "Manhattan",
+      "urban"
+    ],
+    "test": "A photo of the New York City skyline with skyscrapers.",
+    "summary": "Photograph of the New York City skyline featuring tall buildings.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "New York City skyline"
+    },
+    "image_path": "describeimage/image33.png",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c2"
+    },
+    "id": 34,
+    "skill": "describe_image",
+    "name": "image34.png",
+    "role": 1,
+    "keywords": [
+      "Tokyo",
+      "Japan",
+      "city",
+      "street",
+      "urban",
+      "neon",
+      "Asia"
+    ],
+    "test": "A photo of a busy street in Tokyo, Japan.",
+    "summary": "Photograph of a vibrant Tokyo street with urban architecture.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Tokyo street Japan"
+    },
+    "image_path": "describeimage/image34.png",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c3"
+    },
+    "id": 35,
+    "skill": "describe_image",
+    "name": "image35.png",
+    "role": 1,
+    "keywords": [
+      "Sydney",
+      "Opera House",
+      "Australia",
+      "landmark",
+      "harbour",
+      "architecture"
+    ],
+    "test": "A photo of the Sydney Opera House by the harbour.",
+    "summary": "Photograph of the Sydney Opera House, an iconic Australian landmark.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Sydney Opera House"
+    },
+    "image_path": "describeimage/image35.png",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c4"
+    },
+    "id": 36,
+    "skill": "describe_image",
+    "name": "image36.png",
+    "role": 1,
+    "keywords": [
+      "Venice",
+      "canal",
+      "Italy",
+      "gondola",
+      "water",
+      "Europe"
+    ],
+    "test": "A photo of a canal in Venice with boats.",
+    "summary": "Photograph of a Venice canal with traditional architecture.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Venice canal Italy"
+    },
+    "image_path": "describeimage/image36.png",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c5"
+    },
+    "id": 37,
+    "skill": "describe_image",
+    "name": "image37.png",
+    "role": 1,
+    "keywords": [
+      "Dubai",
+      "UAE",
+      "skyscrapers",
+      "city",
+      "modern",
+      "Middle East"
+    ],
+    "test": "A photo of the Dubai skyline with modern skyscrapers.",
+    "summary": "Photograph of Dubai's modern skyline with tall buildings.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Dubai skyline"
+    },
+    "image_path": "describeimage/image37.png",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c6"
+    },
+    "id": 38,
+    "skill": "describe_image",
+    "name": "image38.png",
+    "role": 1,
+    "keywords": [
+      "Barcelona",
+      "Spain",
+      "architecture",
+      "city",
+      "Gaudi",
+      "Europe"
+    ],
+    "test": "A photo of architecture in Barcelona, Spain.",
+    "summary": "Photograph of distinctive architecture in Barcelona.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Barcelona architecture Spain"
+    },
+    "image_path": "describeimage/image38.png",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c7"
+    },
+    "id": 39,
+    "skill": "describe_image",
+    "name": "image39.png",
+    "role": 1,
+    "keywords": [
+      "San Francisco",
+      "Golden Gate",
+      "bridge",
+      "USA",
+      "landmark",
+      "California"
+    ],
+    "test": "A photo of the Golden Gate Bridge in San Francisco.",
+    "summary": "Photograph of the Golden Gate Bridge in San Francisco.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Golden Gate Bridge San Francisco"
+    },
+    "image_path": "describeimage/image39.png",
+    "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c8"
+    },
+    "id": 40,
+    "skill": "describe_image",
+    "name": "image40.png",
+    "role": 1,
+    "keywords": [
+      "Rome",
+      "Colosseum",
+      "Italy",
+      "ancient",
+      "landmark",
+      "Europe"
+    ],
+    "test": "A photo of the Colosseum in Rome, Italy.",
+    "summary": "Photograph of the ancient Colosseum in Rome.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Rome Colosseum"
+    },
+    "image_path": "describeimage/image40.png",
+    "isReal": false
+  }
+]

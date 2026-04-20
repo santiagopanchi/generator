@@ -1,0 +1,762 @@
+[
+  {
+    "_id": "5c8795e7e645e0201838415f",
+    "id": 1,
+    "role": 10,
+    "text": [
+      "Climate adaptation planning combines flood ",
+      ", building codes, and emergency ",
+      " so cities can reduce damage during extreme ",
+      " and ",
+      " services quickly after disruption."
+    ],
+    "options": [
+      "maps",
+      "drills",
+      "rainfall",
+      "recover"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384160",
+    "id": 2,
+    "role": 10,
+    "text": [
+      "Universities expand blended learning by ",
+      " classroom teaching with digital platforms, ",
+      " students to ",
+      " lectures, ",
+      " assignments, and collaborate across time zones."
+    ],
+    "options": [
+      "combining",
+      "allowing",
+      "review",
+      "submit"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384161",
+    "id": 3,
+    "role": 10,
+    "text": [
+      "Public transport agencies ",
+      " reliability when they use ",
+      " time ",
+      ", preventive maintenance schedules, and dedicated bus lanes to ",
+      " delays in dense corridors."
+    ],
+    "options": [
+      "improve",
+      "real",
+      "tracking",
+      "reduce"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384162",
+    "id": 4,
+    "role": 10,
+    "text": [
+      "Hospitals reduce ",
+      " errors ",
+      " barcode verification, clear handover ",
+      ", and regular simulation training that ",
+      " teams for complex clinical scenarios."
+    ],
+    "options": [
+      "medication",
+      "through",
+      "protocols",
+      "prepares"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384163",
+    "id": 5,
+    "role": 10,
+    "text": [
+      "Marine conservation ",
+      " protect coastal ",
+      " by limiting destructive fishing methods, ",
+      " mangroves, and ",
+      " water quality near vulnerable reefs."
+    ],
+    "options": [
+      "programs",
+      "ecosystems",
+      "restoring",
+      "monitoring"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384164",
+    "id": 6,
+    "role": 10,
+    "text": [
+      "Cybersecurity teams ",
+      " risk by ",
+      " multifactor authentication, patching ",
+      " promptly, and training employees to identify phishing ",
+      " before credentials are exposed."
+    ],
+    "options": [
+      "lower",
+      "enforcing",
+      "software",
+      "attempts"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384165",
+    "id": 7,
+    "role": 10,
+    "text": [
+      "Sustainable agriculture improves soil ",
+      " through crop rotation, reduced ",
+      ", and precise irrigation techniques that ",
+      " water ",
+      " supporting stable yields."
+    ],
+    "options": [
+      "health",
+      "tillage",
+      "conserve",
+      "while"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384166",
+    "id": 8,
+    "role": 10,
+    "text": [
+      "Economic resilience increases when small businesses diversify suppliers, ",
+      " cash buffers, and adopt digital payment ",
+      " that ",
+      " operations ",
+      " during shocks."
+    ],
+    "options": [
+      "maintain",
+      "tools",
+      "keep",
+      "running"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384167",
+    "id": 9,
+    "role": 10,
+    "text": [
+      "Data privacy regulation requires organizations to collect only necessary information, protect ",
+      " consent, and report ",
+      " quickly ",
+      " sensitive ",
+      " are compromised."
+    ],
+    "options": [
+      "user",
+      "breaches",
+      "when",
+      "records"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384168",
+    "id": 10,
+    "role": 10,
+    "text": [
+      "Urban heat ",
+      " includes planting ",
+      " trees, using reflective ",
+      ", and redesigning ",
+      " spaces to lower temperatures during prolonged summer heatwaves."
+    ],
+    "options": [
+      "mitigation",
+      "shade",
+      "materials",
+      "public"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384169",
+    "id": 11,
+    "role": 10,
+    "text": [
+      "Climate adaptation planning ",
+      " flood maps, building codes, and ",
+      " drills so cities can reduce damage throughout extreme ",
+      " and recover services ",
+      " after disruption."
+    ],
+    "options": [
+      "combines",
+      "emergency",
+      "rainfall",
+      "quickly"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838416a",
+    "id": 12,
+    "role": 10,
+    "text": [
+      "Universities expand ",
+      " learning by ",
+      " classroom teaching with ",
+      " platforms, allowing students to review lectures, submit assignments, and collaborate across ",
+      " zones. Policy coordination remains important."
+    ],
+    "options": [
+      "blended",
+      "combining",
+      "digital",
+      "time"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838416b",
+    "id": 13,
+    "role": 10,
+    "text": [
+      "Public transport agencies improve reliability ",
+      " they use real time ",
+      ", preventive maintenance schedules, and dedicated bus lanes to ",
+      " delays in dense corridors. ",
+      " coordination remains important."
+    ],
+    "options": [
+      "when",
+      "tracking",
+      "reduce",
+      "Policy"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838416c",
+    "id": 14,
+    "role": 10,
+    "text": [
+      "Hospitals reduce medication errors through ",
+      " verification, ",
+      " handover protocols, and regular simulation training that ",
+      " teams for complex clinical scenarios. ",
+      " coordination remains important."
+    ],
+    "options": [
+      "barcode",
+      "clear",
+      "prepares",
+      "Policy"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838416d",
+    "id": 15,
+    "role": 10,
+    "text": [
+      "Marine conservation programs ",
+      " coastal ecosystems by limiting destructive ",
+      " methods, restoring mangroves, and monitoring ",
+      " quality near ",
+      " reefs. Policy coordination remains important."
+    ],
+    "options": [
+      "protect",
+      "fishing",
+      "water",
+      "vulnerable"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838416e",
+    "id": 16,
+    "role": 10,
+    "text": [
+      "Cybersecurity teams lower ",
+      " by ",
+      " multifactor authentication, ",
+      " software promptly, and training employees to identify phishing ",
+      " before credentials are exposed. Policy coordination remains important."
+    ],
+    "options": [
+      "risk",
+      "enforcing",
+      "patching",
+      "attempts"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838416f",
+    "id": 17,
+    "role": 10,
+    "text": [
+      "Sustainable agriculture ",
+      " soil health through ",
+      " rotation, reduced tillage, and precise irrigation techniques that conserve ",
+      " while supporting stable ",
+      ". Policy coordination remains important."
+    ],
+    "options": [
+      "improves",
+      "crop",
+      "water",
+      "yields"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384170",
+    "id": 18,
+    "role": 10,
+    "text": [
+      "Economic resilience ",
+      " when ",
+      " businesses diversify ",
+      ", maintain cash buffers, and ",
+      " digital payment tools that keep operations running throughout shocks."
+    ],
+    "options": [
+      "increases",
+      "small",
+      "suppliers",
+      "adopt"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384171",
+    "id": 19,
+    "role": 10,
+    "text": [
+      "Data privacy regulation ",
+      " organizations to ",
+      " only necessary ",
+      ", protect user consent, and report breaches quickly when sensitive records are compromised. ",
+      " coordination remains important."
+    ],
+    "options": [
+      "requires",
+      "collect",
+      "information",
+      "Policy"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384172",
+    "id": 20,
+    "role": 10,
+    "text": [
+      "Urban heat ",
+      " includes planting shade trees, ",
+      " reflective ",
+      ", and redesigning ",
+      " spaces to lower temperatures throughout prolonged summer heatwaves."
+    ],
+    "options": [
+      "mitigation",
+      "using",
+      "materials",
+      "public"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384173",
+    "id": 21,
+    "role": 10,
+    "text": [
+      "Climate adaptation planning combines flood ",
+      ", building codes, as well as emergency drills so ",
+      " can reduce ",
+      " throughout extreme rainfall and ",
+      " services quickly after disruption."
+    ],
+    "options": [
+      "maps",
+      "cities",
+      "damage",
+      "recover"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384174",
+    "id": 22,
+    "role": 10,
+    "text": [
+      "Universities expand blended learning by combining ",
+      " teaching with digital platforms, allowing students to review ",
+      ", submit ",
+      ", as well as collaborate across time zones. Policy ",
+      " remains important."
+    ],
+    "options": [
+      "classroom",
+      "lectures",
+      "assignments",
+      "coordination"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384175",
+    "id": 23,
+    "role": 10,
+    "text": [
+      "Public transport agencies improve reliability when ",
+      " use real time tracking, preventive maintenance ",
+      ", as ",
+      " as dedicated bus lanes to reduce delays in dense corridors. ",
+      " coordination remains important."
+    ],
+    "options": [
+      "they",
+      "schedules",
+      "well",
+      "Policy"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384176",
+    "id": 24,
+    "role": 10,
+    "text": [
+      "Hospitals reduce medication errors through barcode ",
+      ", clear handover protocols, as well as ",
+      " simulation ",
+      " that prepares teams for ",
+      " clinical scenarios. Policy coordination remains important."
+    ],
+    "options": [
+      "verification",
+      "regular",
+      "training",
+      "complex"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384177",
+    "id": 25,
+    "role": 10,
+    "text": [
+      "Marine conservation ",
+      " protect coastal ecosystems by limiting destructive fishing methods, restoring ",
+      ", as ",
+      " as monitoring water quality near vulnerable ",
+      ". Policy coordination remains important."
+    ],
+    "options": [
+      "programs",
+      "mangroves",
+      "well",
+      "reefs"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384178",
+    "id": 26,
+    "role": 10,
+    "text": [
+      "Cybersecurity teams lower ",
+      " by enforcing multifactor authentication, patching software promptly, as well as training employees to identify phishing attempts ",
+      " credentials are ",
+      ". Policy ",
+      " remains important."
+    ],
+    "options": [
+      "risk",
+      "before",
+      "exposed",
+      "coordination"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384179",
+    "id": 27,
+    "role": 10,
+    "text": [
+      "Sustainable agriculture improves soil health through crop ",
+      ", reduced tillage, as well as precise ",
+      " techniques that conserve ",
+      " while supporting stable yields. ",
+      " coordination remains important."
+    ],
+    "options": [
+      "rotation",
+      "irrigation",
+      "water",
+      "Policy"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838417a",
+    "id": 28,
+    "role": 10,
+    "text": [
+      "Economic resilience increases when small ",
+      " diversify ",
+      ", maintain ",
+      " buffers, as ",
+      " as adopt digital payment tools that keep operations running throughout shocks."
+    ],
+    "options": [
+      "businesses",
+      "suppliers",
+      "cash",
+      "well"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838417b",
+    "id": 29,
+    "role": 10,
+    "text": [
+      "Data privacy regulation requires organizations to collect only ",
+      " information, ",
+      " user consent, as well as report ",
+      " quickly when ",
+      " records are compromised. Policy coordination remains important."
+    ],
+    "options": [
+      "necessary",
+      "protect",
+      "breaches",
+      "sensitive"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838417c",
+    "id": 30,
+    "role": 10,
+    "text": [
+      "Urban heat mitigation ",
+      " planting shade trees, ",
+      " reflective materials, as well as redesigning ",
+      " spaces to lower ",
+      " throughout prolonged summer heatwaves."
+    ],
+    "options": [
+      "includes",
+      "using",
+      "public",
+      "temperatures"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838417d",
+    "id": 31,
+    "role": 10,
+    "text": [
+      "Climate adaptation ",
+      " combines flood maps, building ",
+      ", as well as emergency ",
+      " so cities can reduce damage throughout extreme ",
+      " and recover services quickly after disruption."
+    ],
+    "options": [
+      "planning",
+      "codes",
+      "drills",
+      "rainfall"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838417e",
+    "id": 32,
+    "role": 10,
+    "text": [
+      "Universities expand blended learning by combining classroom teaching with digital platforms, allowing ",
+      " to ",
+      " lectures, submit assignments, as ",
+      " as collaborate across time zones. ",
+      " coordination remains important."
+    ],
+    "options": [
+      "students",
+      "review",
+      "well",
+      "Policy"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838417f",
+    "id": 33,
+    "role": 10,
+    "text": [
+      "Public transport agencies improve reliability ",
+      " they use real ",
+      " tracking, preventive maintenance schedules, as ",
+      " as dedicated bus ",
+      " to reduce delays in dense corridors. Policy coordination remains important."
+    ],
+    "options": [
+      "when",
+      "time",
+      "well",
+      "lanes"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384180",
+    "id": 34,
+    "role": 10,
+    "text": [
+      "Hospitals reduce medication errors through barcode verification, ",
+      " handover ",
+      ", as well as regular simulation training that prepares ",
+      " for complex clinical ",
+      ". Policy coordination remains important."
+    ],
+    "options": [
+      "clear",
+      "protocols",
+      "teams",
+      "scenarios"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384181",
+    "id": 35,
+    "role": 10,
+    "text": [
+      "Marine conservation programs protect coastal ecosystems by ",
+      " destructive fishing methods, restoring mangroves, as well as ",
+      " water quality ",
+      " vulnerable reefs. ",
+      " coordination remains important."
+    ],
+    "options": [
+      "limiting",
+      "monitoring",
+      "near",
+      "Policy"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384182",
+    "id": 36,
+    "role": 10,
+    "text": [
+      "Cybersecurity teams lower risk by ",
+      " multifactor authentication, ",
+      " software promptly, as well as training employees to ",
+      " phishing attempts before ",
+      " are exposed. Policy coordination remains important."
+    ],
+    "options": [
+      "enforcing",
+      "patching",
+      "identify",
+      "credentials"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384183",
+    "id": 37,
+    "role": 10,
+    "text": [
+      "Sustainable agriculture improves soil ",
+      " through crop rotation, ",
+      " tillage, as well as precise irrigation techniques ",
+      " conserve water while supporting stable yields. Policy ",
+      " remains important."
+    ],
+    "options": [
+      "health",
+      "reduced",
+      "that",
+      "coordination"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384184",
+    "id": 38,
+    "role": 10,
+    "text": [
+      "Economic resilience increases when small ",
+      " diversify ",
+      ", maintain cash ",
+      ", as ",
+      " as adopt digital payment tools that keep operations running throughout shocks."
+    ],
+    "options": [
+      "businesses",
+      "suppliers",
+      "buffers",
+      "well"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384185",
+    "id": 39,
+    "role": 10,
+    "text": [
+      "Data privacy regulation requires organizations to collect only necessary ",
+      ", protect user consent, as well as ",
+      " breaches ",
+      " when sensitive records are compromised. ",
+      " coordination remains important."
+    ],
+    "options": [
+      "information",
+      "report",
+      "quickly",
+      "Policy"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384186",
+    "id": 40,
+    "role": 10,
+    "text": [
+      "Urban heat mitigation includes ",
+      " shade trees, using ",
+      " materials, as well as redesigning ",
+      " spaces to lower temperatures throughout ",
+      " summer heatwaves."
+    ],
+    "options": [
+      "planting",
+      "reflective",
+      "public",
+      "prolonged"
+    ],
+    "exists": false
+  }
+]

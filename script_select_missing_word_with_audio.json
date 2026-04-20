@@ -1,0 +1,482 @@
+[
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386b1"
+    },
+    "id": 1,
+    "skill": "select_missing_word",
+    "name": "Digital Reading",
+    "role": 10,
+    "text": "Over the past decade, digital reading has become a normal part of everyday life. Many students now complete most of their coursework on tablets, phones, and laptops, while printed books are used less often. Digital devices are light to carry, can store thousands of texts, and allow readers to search for a word or highlight a passage with a single tap. However, researchers have asked whether reading on a screen leads to the same level of understanding and memory as reading on paper. In one study, university students were divided into two groups. One group read a short academic article on a tablet, and the other group read the same article in a printed booklet. Afterwards, both groups answered detailed questions about the content. Although students who used the tablet finished slightly faster, those who read the printed version remembered more specific facts and were better at placing events in the correct order. The researchers suggested that the fixed layout of a physical page helps readers build a mental map of the text, so the main advantage of paper may be better long-term",
+    "question": "What word best completes the recording?",
+    "options": [
+      "memory",
+      "battery",
+      "brightness",
+      "speed"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "memory"
+    ],
+    "audio_path": "missingword/Digital Reading.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Digital Reading.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386b2"
+    },
+    "id": 2,
+    "skill": "select_missing_word",
+    "name": "Urban Gardening",
+    "role": 10,
+    "text": "Cities are often seen as places of concrete and glass, but urban gardening is changing that picture. Community gardens, rooftop farms, and small balcony planters can provide fresh herbs and vegetables close to where people live. The benefits are not only nutritional. Shared gardens create social ties, offer exercise, and can make neighbourhoods feel safer because people spend more time outdoors. They also help reduce heat in summer by adding vegetation that cools the air. While urban plots are usually small, they can still contribute to local food security, especially when combined with composting and rainwater collection. However, gardeners need to consider soil quality, because land near roads or old buildings can contain pollutants. For that reason, many projects use raised beds and clean soil to reduce the risk of",
+    "question": "What word best completes the recording?",
+    "options": [
+      "contamination",
+      "celebration",
+      "migration",
+      "navigation"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "contamination"
+    ],
+    "audio_path": "missingword/Urban Gardening.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Urban Gardening.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386b3"
+    },
+    "id": 3,
+    "skill": "select_missing_word",
+    "name": "Sleep And Learning",
+    "role": 10,
+    "text": "Students often try to study late into the night, believing that more hours awake means more information learned. But research on memory suggests the opposite. When you sleep, the brain replays and strengthens the patterns formed during the day, moving some information from short-term storage into more stable long-term networks. Experiments have shown that people who practice a skill, such as a short piano sequence or a typing pattern, improve more after a night of sleep than after an equal amount of time awake. Sleep also helps with understanding. When the brain has time to organise information, people are better at recognising connections and solving problems. Of course, not all sleep is equal. Deep sleep and rapid eye movement sleep play different roles, and interruptions can reduce the benefit. The simple conclusion is that sleeping is not a waste of time; it is part of the learning",
+    "question": "What word best completes the recording?",
+    "options": [
+      "process",
+      "product",
+      "problem",
+      "project"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "process"
+    ],
+    "audio_path": "missingword/Sleep And Learning.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Sleep And Learning.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386b4"
+    },
+    "id": 4,
+    "skill": "select_missing_word",
+    "name": "Electric Buses",
+    "role": 10,
+    "text": "Public transport systems are under pressure to reduce pollution without reducing service. One promising change is the move from diesel buses to electric buses. Electric motors do not produce exhaust on the street, which improves local air quality and reduces noise. Over time, they can also cut greenhouse gas emissions, especially if the electricity is generated from renewable sources. The main barrier is cost. Electric buses are more expensive to buy, and cities often need to build charging infrastructure at depots or along routes. However, operating costs can be lower because electricity is cheaper than diesel and electric motors have fewer moving parts to maintain. Some cities use opportunity charging, where buses quickly charge at major stops during the day, allowing smaller batteries. Others rely on overnight depot charging. As battery prices continue to fall, electric buses may become the standard choice for clean urban",
+    "question": "What word best completes the recording?",
+    "options": [
+      "transport",
+      "traffic",
+      "tourism",
+      "theatre"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "transport"
+    ],
+    "audio_path": "missingword/Electric Buses.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Electric Buses.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386b5"
+    },
+    "id": 5,
+    "skill": "select_missing_word",
+    "name": "Nutrition Labels",
+    "role": 10,
+    "text": "When people shop for food, they often rely on packaging claims like “low fat” or “high protein.” But these claims can be misleading if the product contains a lot of sugar or salt. Nutrition labels are meant to provide clearer information, yet many shoppers find them confusing. One approach to improve understanding is front-of-pack labelling, where a simple summary appears on the front, using colours or stars. For example, a traffic-light system highlights high levels of sugar, salt, or saturated fat in red, moderate levels in amber, and low levels in green. Studies suggest that these visual cues help people make faster comparisons, especially in busy supermarkets. Critics argue that labels can oversimplify and that education matters too, but overall, clearer labelling can support healthier decisions by reducing the effort needed to interpret nutritional",
+    "question": "What word best completes the recording?",
+    "options": [
+      "information",
+      "invention",
+      "inflation",
+      "interaction"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "information"
+    ],
+    "audio_path": "missingword/Nutrition Labels.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Nutrition Labels.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386b6"
+    },
+    "id": 6,
+    "skill": "select_missing_word",
+    "name": "Wildlife Corridors",
+    "role": 10,
+    "text": "As cities expand and roads cut through forests, animals can become trapped in small, isolated habitats. This isolation makes it harder for them to find food, mates, and new territory. It also reduces genetic diversity, which can weaken populations over time. Wildlife corridors are designed to reconnect separated habitats. They can be strips of protected land, bridges over highways, or tunnels under roads. When corridors are placed in the right locations, animals use them surprisingly quickly. Monitoring with cameras and tracking devices has shown species like deer, bears, and small mammals moving safely between areas. Corridors also reduce vehicle collisions with wildlife, improving safety for drivers. Of course, corridors are not a complete solution; protecting large habitats is still important. But as a practical strategy in human-dominated landscapes, corridors can make ecosystems more connected and therefore more",
+    "question": "What word best completes the recording?",
+    "options": [
+      "resilient",
+      "resident",
+      "relevant",
+      "repellent"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "resilient"
+    ],
+    "audio_path": "missingword/Wildlife Corridors.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Wildlife Corridors.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386b7"
+    },
+    "id": 7,
+    "skill": "select_missing_word",
+    "name": "Financial Literacy",
+    "role": 10,
+    "text": "Many adults make important financial decisions without ever receiving formal education on budgeting, credit, or interest. Financial literacy programs aim to fill that gap by teaching practical skills such as tracking expenses, understanding loans, and planning for emergencies. One key concept is compound interest, which can either help people grow savings or cause debt to rise rapidly if payments are missed. Another is the difference between needs and wants, which helps people prioritise spending. Schools have started to include basic finance in their curricula, and some employers offer workshops as part of employee benefits. However, information alone does not always change behaviour. People are influenced by stress, advertising, and social pressure. Effective programs therefore combine knowledge with tools, such as automatic savings plans or reminders, making it easier to act on what people learn. In the long term, stronger financial literacy can reduce vulnerability to scams and support better household",
+    "question": "What word best completes the recording?",
+    "options": [
+      "stability",
+      "celebrity",
+      "humidity",
+      "priority"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "stability"
+    ],
+    "audio_path": "missingword/Financial Literacy.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Financial Literacy.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386b8"
+    },
+    "id": 8,
+    "skill": "select_missing_word",
+    "name": "Recycling Myths",
+    "role": 10,
+    "text": "Recycling is often presented as the easiest way to protect the environment, but many people misunderstand what actually happens after they put items in a recycling bin. One common myth is that all plastics can be recycled in the same way. In reality, different plastics have different chemical structures, and many are difficult or expensive to process. Another myth is that contamination does not matter. If food residue or mixed materials are present, entire batches can be rejected. Because of these challenges, recycling works best when products are designed with recycling in mind, using fewer mixed materials and clear labels. It also helps when consumers rinse containers and separate items properly. Some cities have improved results by switching from complex lists of accepted items to simpler “yes or no” rules and by providing feedback when households make mistakes. The main message is that recycling is useful, but only when the system is supported by good design and correct consumer",
+    "question": "What word best completes the recording?",
+    "options": [
+      "sorting",
+      "sailing",
+      "singing",
+      "sketching"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "sorting"
+    ],
+    "audio_path": "missingword/Recycling Myths.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Recycling Myths.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386b9"
+    },
+    "id": 9,
+    "skill": "select_missing_word",
+    "name": "Team Decision Making",
+    "role": 10,
+    "text": "Teams can make better decisions than individuals because they combine knowledge, perspectives, and skills. However, group discussions can also produce poor outcomes if people feel pressured to agree or if one confident person dominates. Psychologists call this groupthink: a tendency to value harmony over critical evaluation. To avoid it, teams should encourage disagreement and consider multiple alternatives before choosing a plan. One method is to assign a “devil’s advocate” role, asking someone to challenge the main proposal and look for weaknesses. Another is to separate idea generation from evaluation: first, gather many options, then discuss their pros and cons. Leaders can also reduce bias by speaking last, so others are not influenced by their opinion. Finally, writing down individual votes before discussion can reveal whether apparent consensus is real. When teams use these practices, they are more likely to reach decisions that are robust and based on evidence rather than social pressure, improving overall organisational",
+    "question": "What word best completes the recording?",
+    "options": [
+      "performance",
+      "permission",
+      "pollution",
+      "persuasion"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "performance"
+    ],
+    "audio_path": "missingword/Team Decision Making.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Team Decision Making.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386ba"
+    },
+    "id": 10,
+    "skill": "select_missing_word",
+    "name": "Space Debris",
+    "role": 10,
+    "text": "Satellites make modern life possible by supporting communication, navigation, and weather forecasting. But around Earth there is also a growing cloud of space debris: old rocket parts, broken satellites, and tiny fragments created by collisions. Even a small piece can cause serious damage because objects in orbit travel at extremely high speeds. If debris levels rise too far, collisions can trigger a chain reaction, creating even more fragments and making certain orbits unsafe. To reduce the risk, space agencies track large objects and sometimes move satellites out of the way. New rules also require operators to deorbit satellites at the end of their life. Engineers are exploring active debris removal, using nets, robotic arms, or lasers, but these solutions are expensive and technically complex. International cooperation is essential because space is shared, and one country’s debris can threaten everyone’s satellites. Managing debris now is crucial to keep space usable for science and commercial services in the",
+    "question": "What word best completes the recording?",
+    "options": [
+      "future",
+      "forest",
+      "fabric",
+      "fraction"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "future"
+    ],
+    "audio_path": "missingword/Space Debris.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Space Debris.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386bb"
+    },
+    "id": 11,
+    "skill": "select_missing_word",
+    "name": "Language And Identity",
+    "role": 10,
+    "text": "Language is more than a tool for communication; it is closely linked to identity and belonging. When people speak a shared language, they often feel part of a community, even if they have never met. That is why language policies can be politically sensitive. In many countries, minority languages have been suppressed in schools and public life, causing younger generations to lose fluency. Recently, there has been renewed interest in language revitalisation. Communities have created immersion schools, produced media content, and used apps to teach vocabulary and pronunciation. These efforts are not just about grammar. They also preserve stories, humour, and cultural knowledge that may not translate easily. At the same time, multilingualism is increasingly common, and many people switch languages depending on context, showing that identity can be flexible rather than fixed. Supporting languages supports people’s sense of who they are, and language loss can lead to cultural",
+    "question": "What word best completes the recording?",
+    "options": [
+      "erosion",
+      "explosion",
+      "excursion",
+      "equation"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "erosion"
+    ],
+    "audio_path": "missingword/Language And Identity.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Language And Identity.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386bc"
+    },
+    "id": 12,
+    "skill": "select_missing_word",
+    "name": "Microplastics",
+    "role": 10,
+    "text": "Microplastics are tiny pieces of plastic, often smaller than a grain of rice, that are now found in oceans, rivers, soil, and even the air. They come from the breakdown of larger plastic items and from products like synthetic clothing and vehicle tyres. Because they are so small, microplastics are easily eaten by marine animals and can enter the food chain. Scientists are still learning how harmful they are to human health, but there is concern because microplastics can carry chemicals and may cause inflammation. Reducing microplastics requires action at many levels: improving waste management so plastic does not leak into the environment, designing textiles that shed fewer fibres, and adding filters to washing machines and industrial drains. Consumers can help by choosing durable products, washing clothes less aggressively, and supporting policies that reduce single-use plastics. Overall, the issue shows how materials designed for convenience can create long-lasting environmental problems that are difficult to clean up once they are widely",
+    "question": "What word best completes the recording?",
+    "options": [
+      "distributed",
+      "decorated",
+      "delivered",
+      "described"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "distributed"
+    ],
+    "audio_path": "missingword/Microplastics.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Microplastics.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386bd"
+    },
+    "id": 13,
+    "skill": "select_missing_word",
+    "name": "Time Management",
+    "role": 10,
+    "text": "People often complain that they have no time, but the problem is usually not the number of hours in a day; it is how those hours are used. Time management is about making deliberate choices. One helpful idea is to separate tasks by importance and urgency. Urgent tasks demand attention now, but they may not be the most important for long-term goals. Important tasks, such as learning a new skill or planning a project, often have no deadline, so they are easy to postpone. Another strategy is time blocking, where you reserve specific periods for focused work and protect them from interruptions. This can reduce the constant switching between tasks that drains mental energy. Technology can help, but it can also distract, so many people benefit from turning off notifications and checking email at set times. Finally, realistic planning matters: if you overestimate what you can do in a day, you will feel like a failure. If you plan for fewer tasks and complete them, you build momentum and trust in your own schedule. Time management is really attention management, and attention is a limited",
+    "question": "What word best completes the recording?",
+    "options": [
+      "resource",
+      "response",
+      "rehearsal",
+      "revenue"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "resource"
+    ],
+    "audio_path": "missingword/Time Management.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Time Management.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386be"
+    },
+    "id": 14,
+    "skill": "select_missing_word",
+    "name": "Vaccination Benefits",
+    "role": 10,
+    "text": "Vaccines work by training the immune system to recognise a virus or bacterium before a person is exposed to the real disease. This preparation allows the body to respond faster, often preventing serious illness. Vaccination also protects communities through herd immunity. If enough people are immune, a disease has fewer opportunities to spread, which helps protect those who cannot be vaccinated, such as newborns or people with certain medical conditions. History provides strong evidence. Diseases like smallpox have been eliminated worldwide through vaccination campaigns, and others like polio have been greatly reduced. Vaccines are not perfect, and mild side effects such as soreness or fever can happen, but the risk is generally far smaller than the risk of the disease itself. Public confidence matters, so clear communication and transparency about safety monitoring are essential. When vaccination rates fall, outbreaks can return, as seen with measles in some regions. Vaccination is both a personal health choice and a social responsibility that contributes to public health",
+    "question": "What word best completes the recording?",
+    "options": [
+      "protection",
+      "prediction",
+      "production",
+      "pollination"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "protection"
+    ],
+    "audio_path": "missingword/Vaccination Benefits.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Vaccination Benefits.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386bf"
+    },
+    "id": 15,
+    "skill": "select_missing_word",
+    "name": "Customer Service",
+    "role": 10,
+    "text": "Companies often invest heavily in advertising to attract customers, but keeping customers is usually cheaper than finding new ones. That is why customer service is so important. Good service can turn a small problem into a positive experience, while poor service can damage trust quickly, especially when negative stories spread online. Effective customer service starts with listening. Customers want to feel understood, not argued with. Staff training matters, but so do company policies: if employees have no authority to solve common issues, they can only repeat scripted phrases, which frustrates customers. Technology can help by offering self-service options, such as tracking deliveries or resetting passwords, but customers still need human support for unusual cases. Measuring service quality requires more than counting call times; it should include outcomes and customer satisfaction. When organisations treat service as part of their brand, not as a cost to minimise, they can create loyalty that lasts. Service quality is ultimately a function of organisational",
+    "question": "What word best completes the recording?",
+    "options": [
+      "culture",
+      "colour",
+      "courage",
+      "closure"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "culture"
+    ],
+    "audio_path": "missingword/Customer Service.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Customer Service.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386c0"
+    },
+    "id": 16,
+    "skill": "select_missing_word",
+    "name": "Water Scarcity",
+    "role": 10,
+    "text": "Fresh water may seem abundant, but in many regions it is becoming scarce. Population growth increases demand, while climate change can make rainfall less predictable. In some cities, groundwater has been pumped faster than it can be replenished, causing wells to run dry and even leading to land subsidence. Agriculture uses the largest share of fresh water, so improving irrigation efficiency can have a big impact. Techniques like drip irrigation deliver water directly to plant roots, reducing evaporation. Cities can also reduce waste by fixing leaks, using water-efficient appliances, and recycling water for non-drinking purposes. Pricing plays a role: if water is too cheap, there is little incentive to conserve, but policies must protect low-income households. Some coastal regions use desalination, turning seawater into drinking water, but this requires a lot of energy and produces salty waste. Ultimately, managing water scarcity requires a mix of technology, policy, and behaviour change to ensure that communities can meet basic needs without destroying aquatic ecosystems. Water should be treated as a precious shared",
+    "question": "What word best completes the recording?",
+    "options": [
+      "asset",
+      "accident",
+      "attitude",
+      "attempt"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "asset"
+    ],
+    "audio_path": "missingword/Water Scarcity.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Water Scarcity.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386c1"
+    },
+    "id": 17,
+    "skill": "select_missing_word",
+    "name": "Academic Integrity",
+    "role": 10,
+    "text": "Universities care about academic integrity because it protects the value of qualifications and ensures that assessment reflects genuine learning. Cheating can take many forms: copying a friend’s work, using unauthorised notes in an exam, paying someone else to write an assignment, or using AI tools without proper acknowledgement. Some students cheat due to pressure, lack of preparation, or misunderstanding of citation rules. Institutions respond with both education and enforcement. Workshops can teach students how to paraphrase and reference sources, while clear policies explain what is allowed. At the same time, penalties discourage dishonest behaviour. Technology also plays a role: plagiarism detection systems can identify copied text, and exam conditions can reduce opportunities for cheating. However, the most effective approach is building a culture where students see integrity as part of their identity and where support services help them manage workload and stress. In that environment, students are more likely to ask for help rather than taking shortcuts. Integrity is not only about rules but about trust between students, teachers, and society, which depends on honest",
+    "question": "What word best completes the recording?",
+    "options": [
+      "work",
+      "wealth",
+      "weather",
+      "welfare"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "work"
+    ],
+    "audio_path": "missingword/Academic Integrity.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Academic Integrity.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386c2"
+    },
+    "id": 18,
+    "skill": "select_missing_word",
+    "name": "Risk Communication",
+    "role": 10,
+    "text": "When authorities warn people about risks, such as severe weather, health threats, or product dangers, the message needs to be clear and actionable. If warnings are too technical, people may not understand them. If warnings are too vague, people may not take them seriously. Risk communication also depends on trust. People are more likely to follow advice when they believe the source is competent and honest. Timing matters too: early warnings give people more time to prepare, but if early warnings are frequently wrong, the public can become desensitised. Communicators therefore try to express uncertainty in a way that is understandable, for example by using probabilities and clear scenarios. Visual tools, such as maps and colour-coded alerts, can help. In public health, messages need to balance urgency with reassurance to avoid panic. Communication should be two-way: authorities should listen to community concerns and adapt messages accordingly. In the long run, good risk communication can reduce harm by helping people make decisions under uncertainty, and it is a core part of effective emergency",
+    "question": "What word best completes the recording?",
+    "options": [
+      "management",
+      "membership",
+      "maturity",
+      "mechanics"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "management"
+    ],
+    "audio_path": "missingword/Risk Communication.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Risk Communication.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386c3"
+    },
+    "id": 19,
+    "skill": "select_missing_word",
+    "name": "Modern Agriculture",
+    "role": 10,
+    "text": "Agriculture has changed dramatically in the last century. Mechanisation replaced much manual labour, and synthetic fertilisers increased yields. More recently, farmers have adopted precision agriculture, using GPS-guided equipment, sensors, and data analysis to apply water and fertiliser more efficiently. This can reduce waste and lower costs while improving crop health. At the same time, modern agriculture faces environmental concerns. Overuse of fertiliser can pollute rivers and create dead zones in oceans. Monocultures can reduce biodiversity and increase vulnerability to pests, leading to heavy pesticide use. Some farmers address these issues with crop rotation, integrated pest management, and regenerative practices that build soil organic matter. Technology can support these goals, but social and economic factors matter too. Small farmers may not afford expensive equipment, and market pressures can encourage short-term production over long-term soil health. The future of agriculture will need to combine innovation with sustainability to feed a growing population without degrading the ecosystems on which farming depends. The most valuable resource on a farm is healthy",
+    "question": "What word best completes the recording?",
+    "options": [
+      "soil",
+      "salt",
+      "steel",
+      "steam"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "soil"
+    ],
+    "audio_path": "missingword/Modern Agriculture.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Modern Agriculture.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386c4"
+    },
+    "id": 20,
+    "skill": "select_missing_word",
+    "name": "Cybersecurity Basics",
+    "role": 10,
+    "text": "Cybersecurity is often described as a technical problem, but many security failures start with simple human mistakes. Phishing emails trick people into clicking links or sharing passwords, and attackers often exploit reused passwords across multiple sites. One of the most effective protections is using a password manager to create unique passwords and storing them securely. Another is multi-factor authentication, which requires a second proof of identity, such as a code on a phone, even if a password is stolen. Software updates also matter because they patch known vulnerabilities; delaying updates leaves systems exposed. Organisations should train staff to recognise suspicious messages and to report incidents quickly, since early detection limits damage. Backups are important too, especially against ransomware, which locks data and demands payment. Ultimately, good cybersecurity is a habit, combining tools, awareness, and consistent practices. Perfect security does not exist, but basic steps greatly reduce the chance of a successful",
+    "question": "What word best completes the recording?",
+    "options": [
+      "attack",
+      "artist",
+      "answer",
+      "asset"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "attack"
+    ],
+    "audio_path": "missingword/Cybersecurity Basics.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/Cybersecurity Basics.mp3"
+  }
+]

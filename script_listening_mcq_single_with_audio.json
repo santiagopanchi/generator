@@ -1,0 +1,422 @@
+[
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386f1"
+    },
+    "id": 1,
+    "skill": "listening_mcq_single",
+    "name": "Workplace Burnout",
+    "role": 10,
+    "text": "Burnout is not the same as ordinary tiredness. It is long-term workplace stress that has not been handled well: emotional exhaustion, cynicism or detachment, and feeling less effective at work. A holiday alone rarely fixes it, because the pattern comes from how work is organised—constant interruptions, unclear priorities, and little control over how tasks are done all raise the risk. Supportive managers, realistic workloads, and real recovery time lower it. Fixing burnout needs both personal boundaries and organisational change, such as clearer staffing and expectations.",
+    "description": "What is the main point?",
+    "options": [
+      "Burnout is shaped by workplace conditions and requires both personal and organisational changes.",
+      "Burnout is the same as laziness and can be fixed only by motivation.",
+      "Burnout happens only to people who work from home.",
+      "Burnout can always be prevented by drinking more coffee."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Workplace Burnout.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Workplace Burnout.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386f2"
+    },
+    "id": 2,
+    "skill": "listening_mcq_single",
+    "name": "Museum Tickets",
+    "role": 10,
+    "text": "We used to charge one fixed entry fee, and many families told us the price kept them away. From next month we are switching to flexible pricing: discounted days and free entry for local school groups on set dates. The aim is wider access and a broader mix of visitors. We may take in less per ticket on some days, but we expect more memberships and donations as people feel part of the museum. Busy periods will use timed slots so crowds do not damage the exhibits or spoil the visit.",
+    "description": "Why did the museum change its ticketing policy?",
+    "options": [
+      "To make the museum more accessible to a wider range of visitors.",
+      "To reduce the number of school visits to the museum.",
+      "To increase ticket prices for families during weekends.",
+      "To close the museum during peak tourist seasons."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Museum Tickets.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Museum Tickets.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386f3"
+    },
+    "id": 3,
+    "skill": "listening_mcq_single",
+    "name": "Online Reviews",
+    "role": 10,
+    "text": "Online reviews can help you choose a product, but treat them with care. People often post when they are thrilled or furious, so averages may not match a typical experience. Some reviews are fake—bots or paid posts. Before you buy, scan many comments for patterns, read the detailed ones, and ask whether the reviewer cares about the same things you do. Star ratings alone are a weak guide.",
+    "description": "What is the recording mainly advising you to do?",
+    "options": [
+      "Evaluate online reviews carefully because they may be biased or fake.",
+      "Ignore all reviews because they are always false.",
+      "Write more reviews to raise business ratings.",
+      "Choose products only based on the number of stars."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Online Reviews.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Online Reviews.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386f4"
+    },
+    "id": 4,
+    "skill": "listening_mcq_single",
+    "name": "Recycling Rules",
+    "role": 10,
+    "text": "We are tightening what belongs in the recycling bin. For years we accepted many plastics, but most mixed plastics cannot be processed at a profit. When bins are full of the wrong stuff, whole truckloads get rejected and landfilled. From now on, put out paper, glass, and rigid plastics we list on the website; keep soft plastics and greasy food packaging out. The goal is less contamination and more material that actually gets recycled.",
+    "description": "Why is the city simplifying recycling rules?",
+    "options": [
+      "To reduce contamination and ensure more material is actually recycled.",
+      "To encourage residents to throw all waste into one bin.",
+      "To make recycling more complicated for households.",
+      "To increase contamination so recycling companies earn more money."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Recycling Rules.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Recycling Rules.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386f5"
+    },
+    "id": 5,
+    "skill": "listening_mcq_single",
+    "name": "Sleep Schedule",
+    "role": 10,
+    "text": "Total hours in bed matter, but so does regularity. If bedtime and wake time swing wildly through the week, your body clock drifts—almost like mild jet lag. Alertness drops, mood suffers, and the next night’s sleep gets harder. A steady routine, morning daylight, and cutting caffeine late in the day help far more than sleeping twelve hours only on Sunday.",
+    "description": "What is the main message?",
+    "options": [
+      "Keeping a consistent sleep schedule improves sleep quality and alertness.",
+      "Sleeping only on weekends is better than sleeping during the week.",
+      "Caffeine is the only factor that affects sleep.",
+      "The best way to sleep well is to travel frequently."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Sleep Schedule.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Sleep Schedule.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386f6"
+    },
+    "id": 6,
+    "skill": "listening_mcq_single",
+    "name": "Food Labels",
+    "role": 10,
+    "text": "Nutrition tables on the back are accurate but slow to read in a rush. Front-of-pack labels use colours or a simple score so you can compare two products in seconds. They simplify complex science and are not perfect, yet studies show they nudge purchases toward lower sugar and salt when the design is consistent across brands. They work best alongside basic education and rules that push manufacturers to reformulate processed food.",
+    "description": "What is the main purpose of front-of-pack labels?",
+    "options": [
+      "To help shoppers compare products quickly and make healthier choices.",
+      "To hide nutrition information so consumers buy more snacks.",
+      "To guarantee that all labelled foods are completely healthy.",
+      "To replace education and remove the need for nutrition knowledge."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Food Labels.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Food Labels.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386f7"
+    },
+    "id": 7,
+    "skill": "listening_mcq_single",
+    "name": "Traffic Congestion",
+    "role": 10,
+    "text": "Widening a highway often gives only brief relief. Trips feel faster, more people drive, new shops and homes cluster along the corridor, and congestion creeps back. That rebound is called induced demand. Lasting relief needs options that compete with solo driving—reliable buses and trains, safe bike lanes, and pricing that spreads peak trips. Paving alone rarely fixes gridlock in a growing city.",
+    "description": "What is the main point about road expansion?",
+    "options": [
+      "Adding road capacity alone often fails because it encourages more driving.",
+      "Traffic congestion is caused only by bad weather.",
+      "Induced demand means fewer people drive when roads expand.",
+      "The best solution is to ban all public transport."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Traffic Congestion.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Traffic Congestion.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386f8"
+    },
+    "id": 8,
+    "skill": "listening_mcq_single",
+    "name": "Learning Languages",
+    "role": 10,
+    "text": "In the first months of a new language, progress feels fast—every new word shows up in daily life. Around intermediate level, improvement slows. Recognition tasks are no longer enough; you need steady input from real speech and regular output in conversation, not only apps that ask you to tap the right option. Podcasts, partners, and high-frequency phrases beat memorising rare vocabulary lists. The plateau is normal and it breaks with deliberate practice.",
+    "description": "What is mainly being explained?",
+    "options": [
+      "Why progress slows at intermediate level and how to overcome it.",
+      "Why beginners should avoid learning any vocabulary.",
+      "Why reading grammar rules is enough to become fluent.",
+      "Why natural speech is unnecessary for language learning."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Learning Languages.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Learning Languages.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386f9"
+    },
+    "id": 9,
+    "skill": "listening_mcq_single",
+    "name": "Water Bottles",
+    "role": 10,
+    "text": "Bottled water is portable and essential where tap water is unsafe. In many countries, though, tap water meets the same safety standards as bottled brands. Bottles mean plastic waste and fuel burned moving water long distances. Building trust in tap quality and installing refill points cuts routine bottle use without asking anyone to take risks.",
+    "description": "What is the main idea?",
+    "options": [
+      "Bottled water is often unnecessary and has environmental downsides.",
+      "Tap water is never safe and should always be avoided.",
+      "Plastic waste from bottles is impossible to reduce.",
+      "Bottled water is always cheaper than tap water."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Water Bottles.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Water Bottles.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938700"
+    },
+    "id": 10,
+    "skill": "listening_mcq_single",
+    "name": "Habit Formation",
+    "role": 10,
+    "text": "Habits form when the same behaviour repeats in a stable context until it feels automatic. Motivation spikes and fades; what lasts is design. Leave your running shoes by the door and you are more likely to go out. Prep healthy snacks on Sunday and you dodge impulse buys on Tuesday. Start tiny, repeat, and track progress without shame—small wins beat heroic bursts that burn out in a week.",
+    "description": "What is emphasized about building habits?",
+    "options": [
+      "Habits are supported by consistent cues and environment design.",
+      "Habits depend only on strong motivation at all times.",
+      "Tracking progress always causes guilt and should be avoided.",
+      "Large dramatic changes are the easiest habits to keep."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Habit Formation.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Habit Formation.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938701"
+    },
+    "id": 11,
+    "skill": "listening_mcq_single",
+    "name": "Space Debris Risk",
+    "role": 10,
+    "text": "Dead satellites and shattered hardware still circle Earth at kilometres per second. A fragment the size of a bolt can puncture a working spacecraft. More collisions create more fragments; if that spiral runs unchecked, some orbits could become unusable. Networks of radar and telescopes track the largest pieces; operators manoeuvre when a close approach is forecast. New rules push owners to deorbit hardware at end of life. None of that works without shared standards across countries.",
+    "description": "What is the main purpose of this information?",
+    "options": [
+      "To explain why space debris is dangerous and needs coordinated management.",
+      "To argue that satellites should never be used for communication.",
+      "To describe how to build rockets without any safety testing.",
+      "To claim that debris naturally disappears and requires no action."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Space Debris Risk.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Space Debris Risk.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938702"
+    },
+    "id": 12,
+    "skill": "listening_mcq_single",
+    "name": "Team Brainstorming",
+    "role": 10,
+    "text": "Brainstorming dies when people invent and judge in the same breath—everyone plays safe and output shrinks. Split the work: first generate lots of ideas with zero critique, then score them against clear criteria. Open with silent writing so quiet colleagues are not talked over, and keep one facilitator so a single loud voice does not own the room. Structure lowers social pressure and raises real participation.",
+    "description": "What is suggested to improve brainstorming?",
+    "options": [
+      "Separate idea generation from evaluation and use structured facilitation.",
+      "Criticize ideas immediately so people learn faster.",
+      "Allow only the most senior person to speak.",
+      "Avoid writing ideas down because it reduces creativity."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Team Brainstorming.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Team Brainstorming.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938703"
+    },
+    "id": 13,
+    "skill": "listening_mcq_single",
+    "name": "Ocean Acidification",
+    "role": 10,
+    "text": "The ocean absorbs a large fraction of the carbon dioxide we release. Dissolved CO2 shifts seawater chemistry toward acidity. Shell-building animals and corals need stable carbonate chemistry; as acidity rises, growth weakens and reefs fray. Local protection helps reefs cope with other stresses, but the root fix is cutting emissions—acidification tracks CO2 and is already measurable worldwide.",
+    "description": "What is the main point?",
+    "options": [
+      "Ocean acidification results from CO2 absorption and harms marine organisms.",
+      "Ocean acidification is caused only by plastic pollution.",
+      "Acidification makes reefs stronger and more resilient.",
+      "CO2 does not dissolve in seawater and cannot change its chemistry."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Ocean Acidification.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Ocean Acidification.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938704"
+    },
+    "id": 14,
+    "skill": "listening_mcq_single",
+    "name": "Cybersecurity Habits",
+    "role": 10,
+    "text": "Major breaches still begin with basics: one password reused everywhere, one phishing click, one laptop months behind on patches. Use a password manager, turn on multi-factor authentication, and install updates the week they ship. Learn to spot bogus invoices and odd links, and report anything suspicious immediately. Perfect security does not exist, but steady habits block most common attacks.",
+    "description": "What is the main idea?",
+    "options": [
+      "Consistent basic security habits can prevent many common cyber attacks.",
+      "The best security strategy is to never update any software.",
+      "Reusing passwords is safe if the password is long.",
+      "Phishing is impossible to detect so reporting is useless."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Cybersecurity Habits.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Cybersecurity Habits.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938705"
+    },
+    "id": 15,
+    "skill": "listening_mcq_single",
+    "name": "Public Health Messaging",
+    "role": 10,
+    "text": "Campaigns fail when the message is vague, the source is not trusted, or fear is the only tone—people shut down if they feel helpless. Clear steps and hopeful framing work better than panic headlines. Pair communication with services people can use the same week: free vaccines, quit lines, walk-in clinics. Information without access changes little.",
+    "description": "What is the main purpose?",
+    "options": [
+      "To explain what makes public health messages effective and why support measures matter.",
+      "To argue that health campaigns always work the same way for everyone.",
+      "To suggest that fear is the only tool needed to change behavior.",
+      "To claim that trust has no influence on whether people follow advice."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Public Health Messaging.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Public Health Messaging.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938706"
+    },
+    "id": 16,
+    "skill": "listening_mcq_single",
+    "name": "Interview Structure",
+    "role": 10,
+    "text": "Loose, chatty interviews feel natural, but they reward gut feelings and similarity—who reminds me of myself? Fixed questions and shared scoring rubrics keep every candidate on the same track. Applicants should still prepare tight stories: situation, task, action, result. Structure does not kill personality; it makes comparison fair.",
+    "description": "What is the main point?",
+    "options": [
+      "Structured interviews improve fairness and reduce reliance on impressions.",
+      "Unstructured interviews are always the most objective method.",
+      "Interview scoring rubrics make hiring decisions less consistent.",
+      "Candidates should avoid giving examples because they create bias."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Interview Structure.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Interview Structure.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938707"
+    },
+    "id": 17,
+    "skill": "listening_mcq_single",
+    "name": "Heatwave Planning",
+    "role": 10,
+    "text": "Heatwaves kill more quietly than hurricanes, especially among older adults with heart or lung disease. Cities bake longer because concrete and asphalt hold warmth through the night. Heat alerts, cooling centres, shade trees, and reflective roofs save lives. Communicating early matters as much as the hardware.",
+    "description": "What is the purpose of this information?",
+    "options": [
+      "To emphasize that heatwaves are dangerous and planning can reduce harm.",
+      "To explain why heatwaves are harmless compared to other weather.",
+      "To argue that cities should remove trees to increase temperatures.",
+      "To claim that warnings and cooling centers are ineffective."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Heatwave Planning.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Heatwave Planning.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938708"
+    },
+    "id": 18,
+    "skill": "listening_mcq_single",
+    "name": "Ecosystem Value",
+    "role": 10,
+    "text": "Wetlands sponge storm water; forests bank carbon; pollinators keep harvests reliable. None of that shows up on a shop receipt, yet losing those systems forces expensive substitutes—levies, treatment plants, hand pollination trials. Budgeting for nature is not sentiment; it is comparing cheap prevention with costly repair.",
+    "description": "What is mainly being argued?",
+    "options": [
+      "Recognizing ecosystem services helps show why conservation can be a practical investment.",
+      "Ecosystems provide no benefits to people and have no value.",
+      "Flood control is unrelated to wetlands and natural systems.",
+      "Governments should ignore ecosystem impacts when making budgets."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Ecosystem Value.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Ecosystem Value.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938709"
+    },
+    "id": 19,
+    "skill": "listening_mcq_single",
+    "name": "Science Headlines",
+    "role": 10,
+    "text": "Headlines promise breakthroughs from a single paper; solid knowledge usually needs replication and competing labs. Risk language misleads too—doubling a tiny baseline risk still leaves a tiny risk. Before you share a story, check the sample size, whether other teams repeated the work, and what the absolute numbers mean, not only the dramatic relative jump.",
+    "description": "What is the main idea?",
+    "options": [
+      "Science headlines can distort findings, so context and replication matter.",
+      "One study is always enough to prove a scientific claim.",
+      "Relative risk is the only number that matters for health decisions.",
+      "Sensational headlines improve understanding of uncertainty."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Science Headlines.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Science Headlines.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938710"
+    },
+    "id": 20,
+    "skill": "listening_mcq_single",
+    "name": "Customer Complaints",
+    "role": 10,
+    "text": "A complaint is raw feedback, not an attack. Fix it fast and fairly and loyalty often returns stronger than before. Listen, repeat back what you heard, then offer a solution—skipping straight to a script feels dismissive. Frontline staff need authority for routine fixes; if only a manager three tiers up can refund a shipping error, anger spreads. Self-service tracking handles simple cases; humans still carry the messy ones. Service is part of the brand, not a cost centre to starve.",
+    "description": "What is the main message?",
+    "options": [
+      "Handling complaints well requires listening, empowered staff, and a service-focused culture.",
+      "Complaints should be ignored because they harm brand image.",
+      "Scripts alone solve most customer problems better than people do.",
+      "Technology removes the need for any human customer support."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/Customer Complaints.mp3",
+    "isReal": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Customer Complaints.mp3"
+  }
+]

@@ -1,0 +1,1866 @@
+[
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939201"
+    },
+    "id": 1,
+    "role": 10,
+    "text": [
+      "Coastal wetlands have both environmental and economic ",
+      ". They provide natural wealth and filtering capabilities. As runoff water passes through, they ",
+      " excess nutrients and some pollutants before reaching the ocean. They maintain water flow during dry periods. They act as natural ",
+      " of flood waters and reduce soil erosion. They control floods and protect buildings during heavy rains. The hardwood riparian wetlands along the Mississippi River can ",
+      " sixty days of floodwater. These ecosystems support diverse wildlife. Thousands of people depend on ",
+      " that wetlands help replenish for drinking and irrigation."
+    ],
+    "options": [
+      [
+        "value",
+        "significance",
+        "importance",
+        "benefit"
+      ],
+      [
+        "capture",
+        "retain",
+        "release",
+        "absorb"
+      ],
+      [
+        "sponges",
+        "filters",
+        "barriers",
+        "blocks"
+      ],
+      [
+        "store",
+        "hold",
+        "contain",
+        "release"
+      ],
+      [
+        "groundwater",
+        "rainwater",
+        "seawater",
+        "surface"
+      ]
+    ],
+    "answers": [
+      "importance",
+      "retain",
+      "sponges",
+      "store",
+      "groundwater"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939202"
+    },
+    "id": 2,
+    "role": 10,
+    "text": [
+      "Carbon pricing has ",
+      " as a central tool for reducing greenhouse gas emissions. A carbon tax or cap and trade system puts a price on emissions, ",
+      " businesses and consumers to shift towards cleaner options. Economists generally ",
+      " it as an efficient market based approach. Critics argue it raises costs for households and industry. Jurisdictions such as British Columbia and the European Union have seen emissions ",
+      " without severe economic harm. Opposition often focuses on competitiveness, though ",
+      " or revenue recycling can offset household burdens and build public support."
+    ],
+    "options": [
+      [
+        "emerged",
+        "appeared",
+        "disappeared",
+        "vanished"
+      ],
+      [
+        "encouraging",
+        "discouraging",
+        "preventing",
+        "blocking"
+      ],
+      [
+        "favour",
+        "support",
+        "oppose",
+        "reject"
+      ],
+      [
+        "fall",
+        "rise",
+        "increase",
+        "grow"
+      ],
+      [
+        "rebates",
+        "taxes",
+        "fees",
+        "penalties"
+      ]
+    ],
+    "answers": [
+      "emerged",
+      "encouraging",
+      "favour",
+      "fall",
+      "rebates"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939203"
+    },
+    "id": 3,
+    "role": 10,
+    "text": [
+      "Voter turnout in many democracies has ",
+      " over the past fifty years. Political scientists point to growing ",
+      " in institutions and the rise of partisan media. Low participation tends to favour incumbents. Compulsory voting ",
+      " turnout but faces resistance. Civic education and outreach to disengaged groups have shown ",
+      ". The stakes for democratic legitimacy are high Understanding these dynamics is essential for informed decision making Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges The topic remains important for future planning."
+    ],
+    "options": [
+      [
+        "declined",
+        "fallen",
+        "risen",
+        "increased"
+      ],
+      [
+        "distrust",
+        "trust",
+        "confidence",
+        "faith"
+      ],
+      [
+        "raises",
+        "lowers",
+        "reduces",
+        "cuts"
+      ],
+      [
+        "promise",
+        "failure",
+        "doubt",
+        "delay"
+      ]
+    ],
+    "answers": [
+      "declined",
+      "distrust",
+      "raises",
+      "promise"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939204"
+    },
+    "id": 4,
+    "role": 10,
+    "text": [
+      "Crispr has ",
+      " genetic research by allowing precise edits to DNA. Scientists can correct disease causing ",
+      " and engineer crops for resilience. Nevertheless, ethical and safety ",
+      " persist. Germline editing raises questions about consent. Experts agree that broad public ",
+      " is needed before any clinical use of heritable editing Stakeholders hold diverse views on the best path forward Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes The topic remains important for future planning Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes."
+    ],
+    "options": [
+      [
+        "revolutionised",
+        "transformed",
+        "rejected",
+        "abandoned"
+      ],
+      [
+        "mutations",
+        "variations",
+        "fixes",
+        "solutions"
+      ],
+      [
+        "concerns",
+        "issues",
+        "certainties",
+        "confidence"
+      ],
+      [
+        "dialogue",
+        "silence",
+        "debate",
+        "monologue"
+      ]
+    ],
+    "answers": [
+      "revolutionised",
+      "mutations",
+      "concerns",
+      "dialogue"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939205"
+    },
+    "id": 5,
+    "role": 10,
+    "text": [
+      "Battery storage is ",
+      " for integrating wind and solar power into electricity grids. When the sun does not shine, batteries can ",
+      " supply and demand. Lithium ion costs have fallen sharply. Long duration storage remains a ",
+      " for multi day lulls. As renewables grow, storage will determine how far fossil fuels can be ",
+      " These developments have significant implications for policy and practice These developments have significant implications for policy and practice. Further research will help clarify the way ahead The topic remains important for future planning."
+    ],
+    "options": [
+      [
+        "essential",
+        "critical",
+        "optional",
+        "unnecessary"
+      ],
+      [
+        "balance",
+        "imbalance",
+        "disrupt",
+        "ignore"
+      ],
+      [
+        "challenge",
+        "problem",
+        "solution",
+        "ease"
+      ],
+      [
+        "displaced",
+        "replaced",
+        "retained",
+        "restored"
+      ]
+    ],
+    "answers": [
+      "essential",
+      "balance",
+      "challenge",
+      "displaced"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939206"
+    },
+    "id": 6,
+    "role": 10,
+    "text": [
+      "Plastic waste in the ocean has become a global ",
+      ". Rivers in Asia and Africa are major ",
+      " for plastic entering the sea. Once at sea, plastic breaks into microplastics that ",
+      " the food chain. Prevention through reduced production is widely seen as more ",
+      " than clean up. International agreements and circular design offer ",
+      " The issue continues to attract attention from researchers and policymakers The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years The topic remains important for future planning."
+    ],
+    "options": [
+      [
+        "crisis",
+        "problem",
+        "solution",
+        "success"
+      ],
+      [
+        "pathways",
+        "routes",
+        "barriers",
+        "blocks"
+      ],
+      [
+        "enter",
+        "leave",
+        "avoid",
+        "exit"
+      ],
+      [
+        "effective",
+        "efficient",
+        "ineffective",
+        "weak"
+      ],
+      [
+        "alternatives",
+        "options",
+        "problems",
+        "obstacles"
+      ]
+    ],
+    "answers": [
+      "crisis",
+      "pathways",
+      "enter",
+      "effective",
+      "alternatives"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939207"
+    },
+    "id": 7,
+    "role": 10,
+    "text": [
+      "Remote work has prompted ",
+      " over its effects on productivity. Some workers reported higher ",
+      " without commutes. Others struggled with isolation and blurred boundaries. Collaboration may ",
+      " without spontaneous interaction. As hybrid becomes standard, questions about performance will shape workplace ",
+      " for years Understanding these dynamics is essential for informed decision making Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges The topic remains important for future planning Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges."
+    ],
+    "options": [
+      [
+        "debate",
+        "discussion",
+        "agreement",
+        "consensus"
+      ],
+      [
+        "focus",
+        "concentration",
+        "distraction",
+        "confusion"
+      ],
+      [
+        "suffer",
+        "decline",
+        "improve",
+        "thrive"
+      ],
+      [
+        "policy",
+        "chaos",
+        "practice",
+        "theory"
+      ]
+    ],
+    "answers": [
+      "debate",
+      "focus",
+      "suffer",
+      "policy"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939208"
+    },
+    "id": 8,
+    "role": 10,
+    "text": [
+      "Antimicrobial resistance has been described as a silent ",
+      ". Bacteria and parasites are evolving to ",
+      " drugs that once treated them. Overuse of antibiotics accelerates the process. Resistant infections cause hundreds of thousands of deaths ",
+      ". Without coordinated action, common infections could again become ",
+      " Stakeholders hold diverse views on the best path forward Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes The topic remains important for future planning Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes."
+    ],
+    "options": [
+      [
+        "pandemic",
+        "crisis",
+        "solution",
+        "cure"
+      ],
+      [
+        "evade",
+        "escape",
+        "face",
+        "confront"
+      ],
+      [
+        "annually",
+        "yearly",
+        "rarely",
+        "never"
+      ],
+      [
+        "deadly",
+        "fatal",
+        "harmless",
+        "mild"
+      ]
+    ],
+    "answers": [
+      "pandemic",
+      "evade",
+      "annually",
+      "deadly"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939209"
+    },
+    "id": 9,
+    "role": 10,
+    "text": [
+      "Trade tensions between major economies have ",
+      " over the past decade. Tariffs and retaliatory measures affect billions of dollars in ",
+      ". Protectionist rhetoric has risen in response to job losses. The World Trade Organisation struggles to ",
+      " rules. The balance between openness and resilience will define trade ",
+      " for years These developments have significant implications for policy and practice These developments have significant implications for policy and practice. Further research will help clarify the way ahead The topic remains important for future planning These developments have significant implications for policy and practice. Further research will help clarify the way ahead."
+    ],
+    "options": [
+      [
+        "escalated",
+        "increased",
+        "decreased",
+        "ended"
+      ],
+      [
+        "commerce",
+        "trade",
+        "isolation",
+        "war"
+      ],
+      [
+        "enforce",
+        "apply",
+        "ignore",
+        "violate"
+      ],
+      [
+        "policy",
+        "chaos",
+        "strategy",
+        "failure"
+      ]
+    ],
+    "answers": [
+      "escalated",
+      "commerce",
+      "enforce",
+      "policy"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939210"
+    },
+    "id": 10,
+    "role": 10,
+    "text": [
+      "Cryptocurrencies have grown from a niche experiment into a multi trillion dollar ",
+      " class. Regulators worldwide struggle to ",
+      " on how to treat them. Approaches range from outright bans to comprehensive frameworks. Central banks are exploring digital currencies as a public ",
+      ". The regulatory landscape will likely continue to ",
+      " rapidly The issue continues to attract attention from researchers and policymakers The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years The topic remains important for future planning."
+    ],
+    "options": [
+      [
+        "asset",
+        "liability",
+        "burden",
+        "debt"
+      ],
+      [
+        "agree",
+        "consensus",
+        "disagree",
+        "fight"
+      ],
+      [
+        "alternative",
+        "option",
+        "threat",
+        "replacement"
+      ],
+      [
+        "evolve",
+        "change",
+        "stagnate",
+        "freeze"
+      ]
+    ],
+    "answers": [
+      "asset",
+      "agree",
+      "alternative",
+      "evolve"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939211"
+    },
+    "id": 11,
+    "role": 10,
+    "text": [
+      "Social media use and mental health have attracted intense ",
+      ". Studies report associations between heavy use and anxiety or ",
+      ". Algorithms that prioritise engagement may amplify harmful ",
+      ". Yet causation is hard to establish. Platform companies face pressure to improve safety and ",
+      " Understanding these dynamics is essential for informed decision making Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges The topic remains important for future planning Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges."
+    ],
+    "options": [
+      [
+        "research",
+        "study",
+        "ignorance",
+        "neglect"
+      ],
+      [
+        "depression",
+        "happiness",
+        "calm",
+        "peace"
+      ],
+      [
+        "content",
+        "material",
+        "information",
+        "silence"
+      ],
+      [
+        "transparency",
+        "clarity",
+        "secrecy",
+        "opacity"
+      ]
+    ],
+    "answers": [
+      "research",
+      "depression",
+      "content",
+      "transparency"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939212"
+    },
+    "id": 12,
+    "role": 10,
+    "text": [
+      "Inflation ",
+      " in many economies after pandemic stimulus and supply shocks. Central banks raised interest rates ",
+      ". Higher rates cool demand but increase borrowing costs. Emerging markets face pressure from capital ",
+      ". Price stability remains the primary ",
+      " for central banks Stakeholders hold diverse views on the best path forward Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes The topic remains important for future planning Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes."
+    ],
+    "options": [
+      [
+        "surged",
+        "rose",
+        "fell",
+        "dropped"
+      ],
+      [
+        "aggressively",
+        "strongly",
+        "weakly",
+        "slowly"
+      ],
+      [
+        "outflows",
+        "inflows",
+        "gains",
+        "stability"
+      ],
+      [
+        "goal",
+        "target",
+        "failure",
+        "obstacle"
+      ]
+    ],
+    "answers": [
+      "surged",
+      "aggressively",
+      "outflows",
+      "goal"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939213"
+    },
+    "id": 13,
+    "role": 10,
+    "text": [
+      "Deforestation continues at high ",
+      " in the Amazon and Southeast Asia. Commodity supply chains for soy, palm oil, and timber are major ",
+      ". Companies face pressure to eliminate deforestation from sourcing. Indigenous and local communities play a ",
+      " role in forest protection. Halting deforestation requires coordinated ",
+      "across producers and governments These developments have significant implications for policy and practice These developments have significant implications for policy and practice. Further research will help clarify the way ahead The topic remains important for future planning These developments have significant implications for policy and practice. Further research will help clarify the way"
+    ],
+    "options": [
+      [
+        "rates",
+        "speeds",
+        "levels",
+        "prices"
+      ],
+      [
+        "contributors",
+        "causes",
+        "solutions",
+        "cures"
+      ],
+      [
+        "vital",
+        "key",
+        "minor",
+        "trivial"
+      ],
+      [
+        "action",
+        "effort",
+        "inaction",
+        "delay"
+      ]
+    ],
+    "answers": [
+      "rates",
+      "contributors",
+      "vital",
+      "action"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939214"
+    },
+    "id": 14,
+    "role": 10,
+    "text": [
+      "Artificial intelligence and automation are ",
+      " labour markets. Routine tasks are most susceptible to ",
+      ". Historical precedent suggests technology creates new jobs even as it destroys others. Reskilling and lifelong learning are widely ",
+      ". The distribution of productivity ",
+      " will shape outcomes The issue continues to attract attention from researchers and policymakers The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years The topic remains important for future planning The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years."
+    ],
+    "options": [
+      [
+        "reshaping",
+        "changing",
+        "preserving",
+        "freezing"
+      ],
+      [
+        "displacement",
+        "replacement",
+        "retention",
+        "creation"
+      ],
+      [
+        "advocated",
+        "supported",
+        "opposed",
+        "rejected"
+      ],
+      [
+        "gains",
+        "losses",
+        "benefits",
+        "costs"
+      ]
+    ],
+    "answers": [
+      "reshaping",
+      "displacement",
+      "advocated",
+      "gains"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939215"
+    },
+    "id": 15,
+    "role": 10,
+    "text": [
+      "Agriculture accounts for roughly seventy percent of global freshwater ",
+      ". Many regions face growing water ",
+      ". Irrigation has depleted aquifers and altered river flows. Precision irrigation and drought tolerant crops can ",
+      " demand. Smallholder farmers in dry regions are especially ",
+      " Understanding these dynamics is essential for informed decision making Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges The topic remains important for future planning Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges."
+    ],
+    "options": [
+      [
+        "use",
+        "consumption",
+        "waste",
+        "conservation"
+      ],
+      [
+        "scarcity",
+        "abundance",
+        "plenty",
+        "excess"
+      ],
+      [
+        "reduce",
+        "cut",
+        "increase",
+        "raise"
+      ],
+      [
+        "vulnerable",
+        "exposed",
+        "resistant",
+        "protected"
+      ]
+    ],
+    "answers": [
+      "use",
+      "scarcity",
+      "reduce",
+      "vulnerable"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939216"
+    },
+    "id": 16,
+    "role": 10,
+    "text": [
+      "Election integrity faces ",
+      " from disinformation and foreign interference. False content spreads rapidly on social media. Paper trails and audits are ",
+      " for verification. Cybersecurity threats target voter registration systems. Restoring ",
+      " requires action by governments, platforms, and civil ",
+      " Stakeholders hold diverse views on the best path forward Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes The topic remains important for future planning Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes."
+    ],
+    "options": [
+      [
+        "challenges",
+        "threats",
+        "supports",
+        "defences"
+      ],
+      [
+        "recommended",
+        "suggested",
+        "rejected",
+        "banned"
+      ],
+      [
+        "trust",
+        "confidence",
+        "distrust",
+        "doubt"
+      ],
+      [
+        "society",
+        "community",
+        "government",
+        "industry"
+      ]
+    ],
+    "answers": [
+      "challenges",
+      "recommended",
+      "trust",
+      "society"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939217"
+    },
+    "id": 17,
+    "role": 10,
+    "text": [
+      "Quantum computers ",
+      " quantum mechanics to perform certain calculations far faster than classical machines. Potential applications include drug discovery and ",
+      ". Current devices are noisy and limited in scale. Quantum computers could ",
+      " widely used encryption. Governments are preparing post quantum ",
+      " These developments have significant implications for policy and practice These developments have significant implications for policy and practice. Further research will help clarify the way ahead The topic remains important for future planning These developments have significant implications for policy and practice. Further research will help clarify the way ahead."
+    ],
+    "options": [
+      [
+        "exploit",
+        "use",
+        "ignore",
+        "reject"
+      ],
+      [
+        "cryptography",
+        "security",
+        "privacy",
+        "theft"
+      ],
+      [
+        "break",
+        "crack",
+        "strengthen",
+        "protect"
+      ],
+      [
+        "standards",
+        "norms",
+        "chaos",
+        "confusion"
+      ]
+    ],
+    "answers": [
+      "exploit",
+      "cryptography",
+      "break",
+      "standards"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939218"
+    },
+    "id": 18,
+    "role": 10,
+    "text": [
+      "Housing affordability has ",
+      " in many cities. Prices outpace incomes and rental costs consume large shares of ",
+      ". Supply constraints limit new building. Young people and low income renters are disproportionately ",
+      ". Structural reforms may be needed for ",
+      " change The issue continues to attract attention from researchers and policymakers The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years The topic remains important for future planning The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years."
+    ],
+    "options": [
+      [
+        "deteriorated",
+        "declined",
+        "improved",
+        "risen"
+      ],
+      [
+        "budgets",
+        "savings",
+        "income",
+        "debt"
+      ],
+      [
+        "affected",
+        "impacted",
+        "unaffected",
+        "spared"
+      ],
+      [
+        "lasting",
+        "permanent",
+        "temporary",
+        "brief"
+      ]
+    ],
+    "answers": [
+      "deteriorated",
+      "budgets",
+      "affected",
+      "lasting"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939219"
+    },
+    "id": 19,
+    "role": 10,
+    "text": [
+      "The pandemic ",
+      " gaps in global pandemic preparedness. Surveillance and healthcare capacity were overwhelmed. Vaccine development succeeded faster than ",
+      ". Distribution was unequal, with rich nations securing doses first. Building ",
+      " requires sustained commitment and cooperation across ",
+      " Understanding these dynamics is essential for informed decision making Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges The topic remains important for future planning Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges."
+    ],
+    "options": [
+      [
+        "exposed",
+        "revealed",
+        "hid",
+        "concealed"
+      ],
+      [
+        "expected",
+        "anticipated",
+        "delayed",
+        "slowed"
+      ],
+      [
+        "resilience",
+        "strength",
+        "weakness",
+        "vulnerability"
+      ],
+      [
+        "borders",
+        "nations",
+        "regions",
+        "continents"
+      ]
+    ],
+    "answers": [
+      "exposed",
+      "expected",
+      "resilience",
+      "borders"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939220"
+    },
+    "id": 20,
+    "role": 10,
+    "text": [
+      "Many developing countries face ",
+      " debt burdens. Borrowing surged during the pandemic. Repayments now ",
+      " budgets and crowd out spending on health and education. The Common Framework for debt treatment has made limited ",
+      ". Finding balance between sustainability and creditor ",
+      " will shape development Stakeholders hold diverse views on the best path forward Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes The topic remains important for future planning Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes."
+    ],
+    "options": [
+      [
+        "mounting",
+        "growing",
+        "shrinking",
+        "falling"
+      ],
+      [
+        "strain",
+        "stress",
+        "ease",
+        "relieve"
+      ],
+      [
+        "progress",
+        "advancement",
+        "regress",
+        "setback"
+      ],
+      [
+        "recovery",
+        "recuperation",
+        "loss",
+        "default"
+      ]
+    ],
+    "answers": [
+      "mounting",
+      "strain",
+      "progress",
+      "recovery"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939221"
+    },
+    "id": 21,
+    "role": 10,
+    "text": [
+      "Government support for renewable energy has ",
+      " rapid growth in wind and solar capacity. Costs have fallen ",
+      ". In many regions renewables are now the cheapest new power source. Phase out of support raises questions about grid ",
+      ". As renewables mature, the role of subsidies may ",
+      " towards integration These developments have significant implications for policy and practice These developments have significant implications for policy and practice. Further research will help clarify the way ahead The topic remains important for future planning These developments have significant implications for policy and practice. Further research will help clarify the way ahead."
+    ],
+    "options": [
+      [
+        "driven",
+        "fueled",
+        "blocked",
+        "hindered"
+      ],
+      [
+        "dramatically",
+        "sharply",
+        "slightly",
+        "barely"
+      ],
+      [
+        "stability",
+        "instability",
+        "chaos",
+        "crisis"
+      ],
+      [
+        "shift",
+        "move",
+        "stay",
+        "remain"
+      ]
+    ],
+    "answers": [
+      "driven",
+      "dramatically",
+      "stability",
+      "shift"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939222"
+    },
+    "id": 22,
+    "role": 10,
+    "text": [
+      "Ageing populations in advanced economies create labour ",
+      ". Migration is often proposed to bolster working age populations. Immigrants tend to be younger and ",
+      " gaps in care and technology. Yet political resistance to immigration remains ",
+      ". The balance between demographic needs and political ",
+      "will shape migration policy The issue continues to attract attention from researchers and policymakers The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years The topic remains important for future planning The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for"
+    ],
+    "options": [
+      [
+        "shortages",
+        "gaps",
+        "surpluses",
+        "excess"
+      ],
+      [
+        "fill",
+        "close",
+        "widen",
+        "ignore"
+      ],
+      [
+        "strong",
+        "firm",
+        "weak",
+        "soft"
+      ],
+      [
+        "constraints",
+        "limits",
+        "freedom",
+        "openness"
+      ]
+    ],
+    "answers": [
+      "shortages",
+      "fill",
+      "strong",
+      "constraints"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939223"
+    },
+    "id": 23,
+    "role": 10,
+    "text": [
+      "Nuclear power is experiencing ",
+      " interest as countries seek low carbon alternatives. New builds face high upfront costs and long ",
+      " times. Small modular reactors promise smaller scale and faster deployment. Safety ",
+      " persist after past accidents. Fusion remains a long term ",
+      " Understanding these dynamics is essential for informed decision making Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges The topic remains important for future planning Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges."
+    ],
+    "options": [
+      [
+        "renewed",
+        "revived",
+        "declining",
+        "waning"
+      ],
+      [
+        "lead",
+        "delay",
+        "wait",
+        "pause"
+      ],
+      [
+        "concerns",
+        "worries",
+        "confidence",
+        "assurance"
+      ],
+      [
+        "prospect",
+        "hope",
+        "threat",
+        "risk"
+      ]
+    ],
+    "answers": [
+      "renewed",
+      "lead",
+      "concerns",
+      "prospect"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939224"
+    },
+    "id": 24,
+    "role": 10,
+    "text": [
+      "The gig economy has ",
+      " rapidly. Workers often lack employment protections such as minimum wage and sick ",
+      ". Courts and legislators have reclassified some gig workers as employees. Hybrid models aim to preserve flexibility while ",
+      " conditions. The balance between innovation and worker ",
+      " will shape regulation Stakeholders hold diverse views on the best path forward Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes The topic remains important for future planning Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes."
+    ],
+    "options": [
+      [
+        "expanded",
+        "grown",
+        "shrunk",
+        "collapsed"
+      ],
+      [
+        "leave",
+        "absence",
+        "presence",
+        "work"
+      ],
+      [
+        "improving",
+        "better",
+        "worsening",
+        "declining"
+      ],
+      [
+        "welfare",
+        "wellbeing",
+        "harm",
+        "exploitation"
+      ]
+    ],
+    "answers": [
+      "expanded",
+      "leave",
+      "improving",
+      "welfare"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939225"
+    },
+    "id": 25,
+    "role": 10,
+    "text": [
+      "Biodiversity loss ",
+      " ecosystem services that underpin economies. Business dependence on nature is increasingly ",
+      ". Supply chains linked to deforestation face regulatory risk. The Kunming Montreal agreement sets ",
+      " for 2030. Companies that act early may gain ",
+      " while laggards face transition risk These developments have significant implications for policy and practice These developments have significant implications for policy and practice. Further research will help clarify the way ahead The topic remains important for future planning These developments have significant implications for policy and practice. Further research will help clarify the way ahead."
+    ],
+    "options": [
+      [
+        "threatens",
+        "endangers",
+        "protects",
+        "preserves"
+      ],
+      [
+        "recognised",
+        "acknowledged",
+        "ignored",
+        "denied"
+      ],
+      [
+        "targets",
+        "goals",
+        "failures",
+        "obstacles"
+      ],
+      [
+        "advantage",
+        "benefit",
+        "disadvantage",
+        "loss"
+      ]
+    ],
+    "answers": [
+      "threatens",
+      "recognised",
+      "targets",
+      "advantage"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939226"
+    },
+    "id": 26,
+    "role": 10,
+    "text": [
+      "The number of satellites in orbit has ",
+      ". Defunct satellites and rocket stages persist for decades. Fragments from collisions can ",
+      " cascading breakups. Liability for debris remains unclear. As space becomes more crowded, governance will need to ",
+      ". Sustainable use requires new ",
+      " The issue continues to attract attention from researchers and policymakers The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years The topic remains important for future planning The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years."
+    ],
+    "options": [
+      [
+        "surged",
+        "risen",
+        "fallen",
+        "dropped"
+      ],
+      [
+        "trigger",
+        "cause",
+        "prevent",
+        "avoid"
+      ],
+      [
+        "evolve",
+        "change",
+        "stagnate",
+        "freeze"
+      ],
+      [
+        "rules",
+        "regulations",
+        "chaos",
+        "anarchy"
+      ]
+    ],
+    "answers": [
+      "surged",
+      "trigger",
+      "evolve",
+      "rules"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939227"
+    },
+    "id": 27,
+    "role": 10,
+    "text": [
+      "Healthcare costs ",
+      " an increasing share of national income. Ageing, technology, and rising prices drive growth. Payers seek to ",
+      " spending through value based care. Preventive care can reduce downstream costs but receives insufficient ",
+      ". Balancing access, quality, and sustainability remains a central ",
+      " Understanding these dynamics is essential for informed decision making Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges The topic remains important for future planning Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges."
+    ],
+    "options": [
+      [
+        "consume",
+        "use",
+        "save",
+        "conserve"
+      ],
+      [
+        "contain",
+        "limit",
+        "increase",
+        "expand"
+      ],
+      [
+        "investment",
+        "funding",
+        "cuts",
+        "reduction"
+      ],
+      [
+        "challenge",
+        "problem",
+        "solution",
+        "success"
+      ]
+    ],
+    "answers": [
+      "consume",
+      "contain",
+      "investment",
+      "challenge"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939228"
+    },
+    "id": 28,
+    "role": 10,
+    "text": [
+      "Climate change ",
+      " food security through extreme weather and shifting seasons. Agriculture both contributes to and is affected by ",
+      ". Smallholders in tropical regions are especially vulnerable. Trade can ",
+      " local shocks but depends on open markets. The interplay of climate and economics will define global food ",
+      " Stakeholders hold diverse views on the best path forward Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes The topic remains important for future planning Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes."
+    ],
+    "options": [
+      [
+        "threatens",
+        "endangers",
+        "protects",
+        "ensures"
+      ],
+      [
+        "emissions",
+        "pollution",
+        "conservation",
+        "cleanliness"
+      ],
+      [
+        "buffer",
+        "cushion",
+        "worsen",
+        "amplify"
+      ],
+      [
+        "security",
+        "safety",
+        "insecurity",
+        "risk"
+      ]
+    ],
+    "answers": [
+      "threatens",
+      "emissions",
+      "buffer",
+      "security"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939229"
+    },
+    "id": 29,
+    "role": 10,
+    "text": [
+      "Data flows across borders ",
+      " global commerce. Privacy regulations differ widely. The GDPR in Europe sets ",
+      " rules. Cross border transfer restrictions can fragment markets. Balancing privacy, innovation, and ",
+      " is difficult. International cooperation could reduce ",
+      " These developments have significant implications for policy and practice These developments have significant implications for policy and practice. Further research will help clarify the way ahead The topic remains important for future planning These developments have significant implications for policy and practice. Further research will help clarify the way ahead."
+    ],
+    "options": [
+      [
+        "underpin",
+        "support",
+        "undermine",
+        "weaken"
+      ],
+      [
+        "strict",
+        "tight",
+        "loose",
+        "flexible"
+      ],
+      [
+        "security",
+        "safety",
+        "risk",
+        "danger"
+      ],
+      [
+        "friction",
+        "tension",
+        "harmony",
+        "agreement"
+      ]
+    ],
+    "answers": [
+      "underpin",
+      "strict",
+      "security",
+      "friction"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939230"
+    },
+    "id": 30,
+    "role": 10,
+    "text": [
+      "Fiscal rules aim to ",
+      " government borrowing. Rules were suspended during the pandemic. Debt levels have ",
+      ". Critics argue that rigid rules can be procyclical during downturns. Credibility and ",
+      " matter as much as the rules themselves. Ageing will add ",
+      " to spending The issue continues to attract attention from researchers and policymakers The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years The topic remains important for future planning The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years."
+    ],
+    "options": [
+      [
+        "constrain",
+        "limit",
+        "encourage",
+        "expand"
+      ],
+      [
+        "risen",
+        "increased",
+        "fallen",
+        "dropped"
+      ],
+      [
+        "enforcement",
+        "implementation",
+        "neglect",
+        "ignorance"
+      ],
+      [
+        "pressure",
+        "stress",
+        "relief",
+        "ease"
+      ]
+    ],
+    "answers": [
+      "constrain",
+      "risen",
+      "enforcement",
+      "pressure"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939231"
+    },
+    "id": 31,
+    "role": 10,
+    "text": [
+      "Urban areas are often several degrees warmer than ",
+      " countryside. Heat islands worsen during heatwaves. Green spaces and reflective surfaces can ",
+      " the effect. Climate change will intensify heatwaves. Investment in cooling measures yields health and energy ",
+      ". Equity in access to green space is ",
+      " Understanding these dynamics is essential for informed decision making Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges The topic remains important for future planning Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges."
+    ],
+    "options": [
+      [
+        "surrounding",
+        "nearby",
+        "distant",
+        "remote"
+      ],
+      [
+        "mitigate",
+        "reduce",
+        "worsen",
+        "amplify"
+      ],
+      [
+        "benefits",
+        "gains",
+        "costs",
+        "harms"
+      ],
+      [
+        "important",
+        "vital",
+        "trivial",
+        "minor"
+      ]
+    ],
+    "answers": [
+      "surrounding",
+      "mitigate",
+      "benefits",
+      "important"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939232"
+    },
+    "id": 32,
+    "role": 10,
+    "text": [
+      "Global supply chains proved ",
+      " during the pandemic. Shortages highlighted dependence on distant suppliers. Companies are ",
+      " inventory and diversifying sourcing. Reshoring and friend shoring aim to reduce risk. The trade off between efficiency and ",
+      " will shape strategy. No single approach ",
+      " all contexts Stakeholders hold diverse views on the best path forward Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes The topic remains important for future planning Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes."
+    ],
+    "options": [
+      [
+        "vulnerable",
+        "exposed",
+        "resilient",
+        "strong"
+      ],
+      [
+        "reassessing",
+        "reviewing",
+        "ignoring",
+        "accepting"
+      ],
+      [
+        "resilience",
+        "strength",
+        "weakness",
+        "fragility"
+      ],
+      [
+        "fits",
+        "suits",
+        "fails",
+        "rejects"
+      ]
+    ],
+    "answers": [
+      "vulnerable",
+      "reassessing",
+      "resilience",
+      "fits"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939233"
+    },
+    "id": 33,
+    "role": 10,
+    "text": [
+      "Employers report difficulty finding workers with the right ",
+      ". Many graduates are underemployed. The mismatch reflects rapid technological ",
+      " and lagging curricula. Lifelong learning is advocated but underfunded. Addressing the mismatch requires ",
+      " among educators, employers, and governments. Vocational and technical pathways are ",
+      " undervalued These developments have significant implications for policy and practice These developments have significant implications for policy and practice. Further research will help clarify the way ahead The topic remains important for future planning These developments have significant implications for policy and practice. Further research will help clarify the way ahead."
+    ],
+    "options": [
+      [
+        "skills",
+        "abilities",
+        "weaknesses",
+        "gaps"
+      ],
+      [
+        "change",
+        "shift",
+        "stability",
+        "stagnation"
+      ],
+      [
+        "coordination",
+        "cooperation",
+        "conflict",
+        "competition"
+      ],
+      [
+        "often",
+        "frequently",
+        "rarely",
+        "never"
+      ]
+    ],
+    "answers": [
+      "skills",
+      "change",
+      "coordination",
+      "often"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939234"
+    },
+    "id": 34,
+    "role": 10,
+    "text": [
+      "Technology supply chains are increasingly ",
+      " along geopolitical lines. The US, China, and the EU pursue different ",
+      ". Export controls and investment screening restrict cross border flows. Companies must ",
+      " multiple regulatory regimes. Diplomacy and selective cooperation may preserve some common ",
+      " The issue continues to attract attention from researchers and policymakers The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years The topic remains important for future planning The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years."
+    ],
+    "options": [
+      [
+        "fragmented",
+        "split",
+        "unified",
+        "integrated"
+      ],
+      [
+        "approaches",
+        "strategies",
+        "failures",
+        "obstacles"
+      ],
+      [
+        "navigate",
+        "traverse",
+        "ignore",
+        "avoid"
+      ],
+      [
+        "ground",
+        "terrain",
+        "division",
+        "conflict"
+      ]
+    ],
+    "answers": [
+      "fragmented",
+      "approaches",
+      "navigate",
+      "ground"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939235"
+    },
+    "id": 35,
+    "role": 10,
+    "text": [
+      "Private philanthropy has grown in scale and ",
+      ". Foundations fund health, education, and climate initiatives. Supporters argue that private capital can move faster than ",
+      ". Critics worry about accountability and agenda setting by the wealthy. As wealth concentrates, the ",
+      " of large donors will grow. Transparency could strengthen ",
+      " Understanding these dynamics is essential for informed decision making Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges The topic remains important for future planning Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges."
+    ],
+    "options": [
+      [
+        "ambition",
+        "aspiration",
+        "modesty",
+        "humility"
+      ],
+      [
+        "governments",
+        "states",
+        "markets",
+        "citizens"
+      ],
+      [
+        "influence",
+        "power",
+        "weakness",
+        "irrelevance"
+      ],
+      [
+        "legitimacy",
+        "credibility",
+        "doubt",
+        "suspicion"
+      ]
+    ],
+    "answers": [
+      "ambition",
+      "governments",
+      "influence",
+      "legitimacy"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939236"
+    },
+    "id": 36,
+    "role": 10,
+    "text": [
+      "Hydrogen produced from renewable electricity could ",
+      " hard to electrify sectors. Green hydrogen requires cheap renewable power and efficient ",
+      ". Infrastructure for production and transport is limited. Blue hydrogen with carbon capture is promoted as a ",
+      ". Policy support and industry commitments are ",
+      " investment Stakeholders hold diverse views on the best path forward Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes The topic remains important for future planning Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes."
+    ],
+    "options": [
+      [
+        "decarbonise",
+        "decarbonize",
+        "pollute",
+        "contaminate"
+      ],
+      [
+        "electrolysers",
+        "converters",
+        "generators",
+        "consumers"
+      ],
+      [
+        "bridge",
+        "link",
+        "barrier",
+        "obstacle"
+      ],
+      [
+        "accelerating",
+        "speeding",
+        "slowing",
+        "halting"
+      ]
+    ],
+    "answers": [
+      "decarbonise",
+      "electrolysers",
+      "bridge",
+      "accelerating"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939237"
+    },
+    "id": 37,
+    "role": 10,
+    "text": [
+      "Workforces in many countries are ",
+      ". Older workers bring experience but may face discrimination. Retirement ages have been raised to ",
+      " pension systems. Flexible arrangements could retain talent. Policy must balance pension sustainability and ",
+      ". Age friendly workplaces and lifelong learning can ",
+      " working lives These developments have significant implications for policy and practice These developments have significant implications for policy and practice. Further research will help clarify the way ahead The topic remains important for future planning These developments have significant implications for policy and practice. Further research will help clarify the way ahead."
+    ],
+    "options": [
+      [
+        "ageing",
+        "growing",
+        "shrinking",
+        "youthful"
+      ],
+      [
+        "sustain",
+        "support",
+        "undermine",
+        "weaken"
+      ],
+      [
+        "fairness",
+        "justice",
+        "inequity",
+        "bias"
+      ],
+      [
+        "extend",
+        "lengthen",
+        "shorten",
+        "reduce"
+      ]
+    ],
+    "answers": [
+      "ageing",
+      "sustain",
+      "fairness",
+      "extend"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939238"
+    },
+    "id": 38,
+    "role": 10,
+    "text": [
+      "The circular economy aims to ",
+      " waste by designing for reuse and recycling. Linear take make dispose models ",
+      " resources. Extended producer responsibility pushes manufacturers to manage end of life products. Success depends on ",
+      " across value chains. Plastic and textiles remain ",
+      " materials The issue continues to attract attention from researchers and policymakers The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years The topic remains important for future planning The issue continues to attract attention from researchers and policymakers. The debate is likely to continue for years."
+    ],
+    "options": [
+      [
+        "minimise",
+        "reduce",
+        "maximise",
+        "increase"
+      ],
+      [
+        "strain",
+        "stress",
+        "preserve",
+        "conserve"
+      ],
+      [
+        "collaboration",
+        "cooperation",
+        "competition",
+        "conflict"
+      ],
+      [
+        "challenging",
+        "difficult",
+        "easy",
+        "simple"
+      ]
+    ],
+    "answers": [
+      "minimise",
+      "strain",
+      "collaboration",
+      "challenging"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939239"
+    },
+    "id": 39,
+    "role": 10,
+    "text": [
+      "Central banks are ",
+      " digital currencies. Motivations include financial inclusion and preserving monetary ",
+      ". Commercial banks worry about disintermediation. Some countries have launched ",
+      ". The path from pilot to full rollout is ",
+      " Understanding these dynamics is essential for informed decision making Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges The topic remains important for future planning Understanding these dynamics is essential for informed decision making. Stakeholders must work together to address the challenges The topic remains important for future planning."
+    ],
+    "options": [
+      [
+        "exploring",
+        "considering",
+        "rejecting",
+        "abandoning"
+      ],
+      [
+        "sovereignty",
+        "independence",
+        "dependence",
+        "submission"
+      ],
+      [
+        "pilots",
+        "trials",
+        "failures",
+        "rejections"
+      ],
+      [
+        "uncertain",
+        "unclear",
+        "certain",
+        "clear"
+      ]
+    ],
+    "answers": [
+      "exploring",
+      "sovereignty",
+      "pilots",
+      "uncertain"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939240"
+    },
+    "id": 40,
+    "role": 10,
+    "text": [
+      "Indigenous knowledge systems offer ",
+      " into ecology and sustainability. Western science has often marginalised this knowledge. Recognition is growing that integrating ",
+      " knowledge can improve research. Climate adaptation and biodiversity conservation benefit from local ",
+      ". Collaborative research that respects ",
+      " is advancing Stakeholders hold diverse views on the best path forward Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes The topic remains important for future planning Stakeholders hold diverse views on the best path forward. A balanced approach may yield the best outcomes."
+    ],
+    "options": [
+      [
+        "insights",
+        "views",
+        "blindness",
+        "ignorance"
+      ],
+      [
+        "diverse",
+        "varied",
+        "uniform",
+        "homogeneous"
+      ],
+      [
+        "perspectives",
+        "views",
+        "blindness",
+        "ignorance"
+      ],
+      [
+        "sovereignty",
+        "independence",
+        "submission",
+        "dependence"
+      ]
+    ],
+    "answers": [
+      "insights",
+      "diverse",
+      "perspectives",
+      "sovereignty"
+    ]
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939101"
+    },
+    "id": 1,
+    "role": 10,
+    "label": "Coastal wetlands",
+    "options": [
+      "Coastal wetlands have both environmental and economic importance, which continues to shape how practitioners respond in practice across regions.",
+      "As runoff water passes through, they retain excess nutrients and some pollutants, which remains important for policy and practice today.",
+      "They act as natural sponges of flood waters and reduce soil erosion, which remains important for policy and practice today.",
+      "The hardwood riparian wetlands along the Mississippi River can store sixty days of floodwater, which remains relevant for policy today.",
+      "Thousands of people depend on groundwater that wetlands help replenish, which continues to shape debate among stakeholders and policymakers today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939102"
+    },
+    "id": 2,
+    "role": 10,
+    "label": "Carbon pricing",
+    "options": [
+      "Carbon pricing has emerged as a central tool for reducing greenhouse gas emissions, which remains relevant for policy and practice.",
+      "A carbon tax or cap and trade system puts a price on emissions, which remains relevant for policy and practice.",
+      "Economists generally favour it as an efficient market based approach, which continues to shape debate among stakeholders and policymakers today.",
+      "Jurisdictions such as British Columbia and the European Union have seen emissions fall, which remains relevant for policy and practice.",
+      "Critics argue it raises costs, though rebates can offset household burdens, which continues to shape debate among stakeholders and policymakers."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939103"
+    },
+    "id": 3,
+    "role": 10,
+    "label": "Voter turnout",
+    "options": [
+      "Voter turnout in many democracies has declined over the past fifty years, which remains important for policy and practice today.",
+      "Political scientists point to growing distrust in institutions, which continues to shape how practitioners respond in practice across regions.",
+      "The rise of partisan media has deepened polarisation, which continues to shape how practitioners respond in practice across regions.",
+      "Compulsory voting raises turnout but faces resistance, which continues to shape how practitioners respond in practice across regions today.",
+      "Civic education and outreach to disengaged groups have shown promise, which continues to shape debate among stakeholders and policymakers today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939104"
+    },
+    "id": 4,
+    "role": 10,
+    "label": "Crispr gene editing",
+    "options": [
+      "Crispr has revolutionised genetic research by allowing precise edits to DNA, which continues to shape debate among stakeholders and policymakers.",
+      "Scientists can correct disease causing mutations and engineer crops for resilience, which continues to shape debate among stakeholders and policymakers.",
+      "Nevertheless, ethical and safety concerns persist, which continues to shape how practitioners respond in practice across regions today.",
+      "Germline editing raises questions about consent and long term effects, which continues to shape debate among stakeholders and policymakers today.",
+      "Experts agree that broad public dialogue is needed before any clinical use, which remains important for policy and practice today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939105"
+    },
+    "id": 5,
+    "role": 10,
+    "label": "Battery storage",
+    "options": [
+      "Battery storage is essential for integrating wind and solar power into grids, which remains important for policy and practice today.",
+      "When the sun does not shine, batteries can balance supply and demand, which remains important for policy and practice today.",
+      "Lithium ion costs have fallen sharply in recent years, which continues to shape how practitioners respond in practice across regions.",
+      "Long duration storage remains a challenge for multi day lulls, which continues to shape debate among stakeholders and policymakers today.",
+      "As renewables grow, storage will determine how far fossil fuels can be displaced, which remains relevant for policy and practice."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939106"
+    },
+    "id": 6,
+    "role": 10,
+    "label": "Ocean plastic",
+    "options": [
+      "Plastic waste in the ocean has become a global crisis, which continues to shape debate among stakeholders and policymakers today.",
+      "Rivers in Asia and Africa are major pathways for plastic entering the sea, which remains relevant for policy and practice.",
+      "Once at sea, plastic breaks into microplastics that enter the food chain, which remains important for policy and practice today.",
+      "Prevention through reduced production is widely seen as more effective than clean up, which remains relevant for policy and practice.",
+      "International agreements and circular design offer alternatives, which continues to shape how practitioners respond in practice across regions today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939107"
+    },
+    "id": 7,
+    "role": 10,
+    "label": "Remote work",
+    "options": [
+      "Remote work has prompted debate over its effects on productivity, which continues to shape debate among stakeholders and policymakers today.",
+      "Some workers reported higher focus without commutes, which continues to shape how practitioners respond in practice across regions today.",
+      "Others struggled with isolation and blurred boundaries, which continues to shape how practitioners respond in practice across regions today.",
+      "Collaboration may suffer without spontaneous interaction, which continues to shape how practitioners respond in practice across regions today.",
+      "As hybrid becomes standard, questions about performance will shape policy, which continues to shape debate among stakeholders and policymakers today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939108"
+    },
+    "id": 8,
+    "role": 10,
+    "label": "Antimicrobial resistance",
+    "options": [
+      "Antimicrobial resistance has been described as a silent pandemic, which continues to shape how practitioners respond in practice across regions.",
+      "Bacteria and parasites are evolving to evade drugs that once treated them, which remains important for policy and practice today.",
+      "Overuse of antibiotics accelerates the process, which continues to shape how practitioners respond in practice across regions today.",
+      "Resistant infections cause hundreds of thousands of deaths annually, which continues to shape how practitioners respond in practice across regions.",
+      "Without coordinated action, common infections could again become deadly, which continues to shape how practitioners respond in practice across regions."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939109"
+    },
+    "id": 9,
+    "role": 10,
+    "label": "Trade tensions",
+    "options": [
+      "Trade tensions between major economies have escalated over the past decade, which continues to shape debate among stakeholders and policymakers.",
+      "Tariffs and retaliatory measures affect billions of dollars in commerce, which continues to shape debate among stakeholders and policymakers today.",
+      "Protectionist rhetoric has risen in response to job losses, which continues to shape how practitioners respond in practice across regions.",
+      "The World Trade Organisation struggles to enforce rules, which continues to shape how practitioners respond in practice across regions.",
+      "The balance between openness and resilience will define trade policy, which continues to shape debate among stakeholders and policymakers today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939110"
+    },
+    "id": 10,
+    "role": 10,
+    "label": "Cryptocurrency",
+    "options": [
+      "Cryptocurrencies have grown from a niche experiment into a multi trillion dollar asset class, which remains relevant for policy today.",
+      "Regulators worldwide struggle to agree on how to treat them, which continues to shape debate among stakeholders and policymakers today.",
+      "Approaches range from outright bans to comprehensive frameworks, which continues to shape how practitioners respond in practice across regions.",
+      "Central banks are exploring digital currencies as a public alternative, which continues to shape debate among stakeholders and policymakers today.",
+      "The regulatory landscape will likely continue to evolve rapidly, which continues to shape how practitioners respond in practice across regions."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939111"
+    },
+    "id": 11,
+    "role": 10,
+    "label": "Social media and mental health",
+    "options": [
+      "Social media use and mental health have attracted intense research, which continues to shape debate among stakeholders and policymakers today.",
+      "Studies report associations between heavy use and anxiety or depression, which continues to shape debate among stakeholders and policymakers today.",
+      "Algorithms that prioritise engagement may amplify harmful content, which continues to shape how practitioners respond in practice across regions.",
+      "Yet causation is hard to establish, which continues to shape how practitioners respond in practice across regions today.",
+      "Platform companies face pressure to improve safety and transparency, which continues to shape how practitioners respond in practice across regions."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939112"
+    },
+    "id": 12,
+    "role": 10,
+    "label": "Inflation",
+    "options": [
+      "Inflation surged in many economies after pandemic stimulus and supply shocks, which continues to shape debate among stakeholders and policymakers.",
+      "Central banks raised interest rates aggressively, which continues to shape how practitioners respond in practice across regions today.",
+      "Higher rates cool demand but increase borrowing costs, which continues to shape how practitioners respond in practice across regions.",
+      "Emerging markets face pressure from capital outflows, which continues to shape how practitioners respond in practice across regions today.",
+      "Price stability remains the primary goal for central banks, which continues to shape how practitioners respond in practice across regions."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939113"
+    },
+    "id": 13,
+    "role": 10,
+    "label": "Deforestation",
+    "options": [
+      "Deforestation continues at high rates in the Amazon and Southeast Asia, which continues to shape debate among stakeholders and policymakers.",
+      "Commodity supply chains for soy, palm oil, and timber are major contributors, which remains important for policy and practice today.",
+      "Companies face pressure to eliminate deforestation from sourcing, which continues to shape how practitioners respond in practice across regions.",
+      "Indigenous and local communities play a vital role in forest protection, which continues to shape debate among stakeholders and policymakers.",
+      "Halting deforestation requires coordinated action across producers and governments, which continues to shape how practitioners respond in practice across regions."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939114"
+    },
+    "id": 14,
+    "role": 10,
+    "label": "AI and employment",
+    "options": [
+      "Artificial intelligence and automation are reshaping labour markets, which continues to shape how practitioners respond in practice across regions.",
+      "Routine tasks are most susceptible to displacement, which continues to shape how practitioners respond in practice across regions today.",
+      "Historical precedent suggests technology creates new jobs even as it destroys others, which remains important for policy and practice today.",
+      "Reskilling and lifelong learning are widely advocated, which continues to shape how practitioners respond in practice across regions today.",
+      "The distribution of productivity gains will shape outcomes, which continues to shape how practitioners respond in practice across regions."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939115"
+    },
+    "id": 15,
+    "role": 10,
+    "label": "Water scarcity",
+    "options": [
+      "Agriculture accounts for roughly seventy percent of global freshwater use, which continues to shape debate among stakeholders and policymakers today.",
+      "Many regions face growing water scarcity, which continues to shape how practitioners respond in practice across regions today.",
+      "Irrigation has depleted aquifers and altered river flows, which continues to shape how practitioners respond in practice across regions.",
+      "Precision irrigation and drought tolerant crops can reduce demand, which continues to shape how practitioners respond in practice across regions.",
+      "Smallholder farmers in dry regions are especially vulnerable, which continues to shape how practitioners respond in practice across regions."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939116"
+    },
+    "id": 16,
+    "role": 10,
+    "label": "Election integrity",
+    "options": [
+      "Election integrity faces challenges from disinformation and foreign interference, which continues to shape how practitioners respond in practice across regions.",
+      "False content spreads rapidly on social media, which continues to shape how practitioners respond in practice across regions today.",
+      "Paper trails and audits are recommended for verification, which continues to shape how practitioners respond in practice across regions.",
+      "Cybersecurity threats target voter registration systems, which continues to shape how practitioners respond in practice across regions today.",
+      "Restoring trust requires action by governments, platforms, and civil society, which continues to shape debate among stakeholders and policymakers today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939117"
+    },
+    "id": 17,
+    "role": 10,
+    "label": "Quantum computing",
+    "options": [
+      "Quantum computers exploit quantum mechanics to perform certain calculations far faster than classical machines, which remains relevant for policy today.",
+      "Potential applications include drug discovery and cryptography, which continues to shape how practitioners respond in practice across regions today.",
+      "Current devices are noisy and limited in scale, which continues to shape how practitioners respond in practice across regions.",
+      "Quantum computers could break widely used encryption, which continues to shape how practitioners respond in practice across regions today.",
+      "Governments are preparing post quantum standards, which continues to shape how practitioners respond in practice across regions today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939118"
+    },
+    "id": 18,
+    "role": 10,
+    "label": "Housing affordability",
+    "options": [
+      "Housing affordability has deteriorated in many cities, which continues to shape how practitioners respond in practice across regions today.",
+      "Prices outpace incomes and rental costs consume large shares of budgets, which continues to shape debate among stakeholders and policymakers.",
+      "Supply constraints limit new building, which continues to shape how practitioners respond in practice across regions today.",
+      "Young people and low income renters are disproportionately affected, which continues to shape how practitioners respond in practice across regions.",
+      "Structural reforms may be needed for lasting change, which continues to shape how practitioners respond in practice across regions."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939119"
+    },
+    "id": 19,
+    "role": 10,
+    "label": "Pandemic preparedness",
+    "options": [
+      "The pandemic exposed gaps in global pandemic preparedness, which continues to shape how practitioners respond in practice across regions.",
+      "Surveillance and healthcare capacity were overwhelmed, which continues to shape how practitioners respond in practice across regions today.",
+      "Vaccine development succeeded faster than expected, which continues to shape how practitioners respond in practice across regions today.",
+      "Distribution was unequal, with rich nations securing doses first, which continues to shape how practitioners respond in practice across regions.",
+      "Building resilience requires sustained commitment across borders, which continues to shape how practitioners respond in practice across regions today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939120"
+    },
+    "id": 20,
+    "role": 10,
+    "label": "Developing country debt",
+    "options": [
+      "Many developing countries face mounting debt burdens, which continues to shape how practitioners respond in practice across regions today.",
+      "Borrowing surged during the pandemic, which continues to shape how practitioners respond in practice across regions today.",
+      "Repayments now strain budgets and crowd out spending on health and education, which remains important for policy and practice today.",
+      "The Common Framework for debt treatment has made limited progress, which continues to shape debate among stakeholders and policymakers today.",
+      "Finding balance between sustainability and recovery will shape development, which continues to shape how practitioners respond in practice across regions."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939121"
+    },
+    "id": 21,
+    "role": 10,
+    "label": "Renewable energy",
+    "options": [
+      "Government support for renewable energy has driven rapid growth in wind and solar capacity, which remains relevant for policy today.",
+      "Costs have fallen dramatically in recent years, which continues to shape how practitioners respond in practice across regions today.",
+      "In many regions renewables are now the cheapest new power source, which continues to shape debate among stakeholders and policymakers.",
+      "Phase out of support raises questions about grid stability, which continues to shape how practitioners respond in practice across regions.",
+      "As renewables mature, the role of subsidies may shift towards integration, which continues to shape debate among stakeholders and policymakers."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939122"
+    },
+    "id": 22,
+    "role": 10,
+    "label": "Migration and ageing",
+    "options": [
+      "Ageing populations in advanced economies create labour shortages, which continues to shape how practitioners respond in practice across regions.",
+      "Migration is often proposed to bolster working age populations, which continues to shape how practitioners respond in practice across regions.",
+      "Immigrants tend to be younger and fill gaps in care and technology, which remains important for policy and practice today.",
+      "Yet political resistance to immigration remains strong, which continues to shape how practitioners respond in practice across regions today.",
+      "The balance between demographic needs and political constraints will shape policy, which continues to shape debate among stakeholders and policymakers."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939123"
+    },
+    "id": 23,
+    "role": 10,
+    "label": "Nuclear power",
+    "options": [
+      "Nuclear power is experiencing renewed interest as countries seek low carbon alternatives, which remains important for policy and practice today.",
+      "New builds face high upfront costs and long lead times, which continues to shape debate among stakeholders and policymakers today.",
+      "Small modular reactors promise smaller scale and faster deployment, which continues to shape how practitioners respond in practice across regions.",
+      "Safety concerns persist after past accidents, which continues to shape how practitioners respond in practice across regions today.",
+      "Fusion remains a long term prospect, which continues to shape how practitioners respond in practice across regions today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939124"
+    },
+    "id": 24,
+    "role": 10,
+    "label": "Gig economy",
+    "options": [
+      "The gig economy has expanded rapidly, which continues to shape how practitioners respond in practice across regions today.",
+      "Workers often lack employment protections such as minimum wage and sick leave, which remains important for policy and practice today.",
+      "Courts and legislators have reclassified some gig workers as employees, which continues to shape debate among stakeholders and policymakers today.",
+      "Hybrid models aim to preserve flexibility while improving conditions, which continues to shape how practitioners respond in practice across regions.",
+      "The balance between innovation and worker welfare will shape regulation, which continues to shape debate among stakeholders and policymakers today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939125"
+    },
+    "id": 25,
+    "role": 10,
+    "label": "Biodiversity",
+    "options": [
+      "Biodiversity loss threatens ecosystem services that underpin economies, which continues to shape how practitioners respond in practice across regions.",
+      "Business dependence on nature is increasingly recognised, which continues to shape how practitioners respond in practice across regions today.",
+      "Supply chains linked to deforestation face regulatory risk, which continues to shape how practitioners respond in practice across regions.",
+      "The Kunming Montreal agreement sets targets for 2030, which continues to shape how practitioners respond in practice across regions.",
+      "Companies that act early may gain advantage while laggards face transition risk, which remains important for policy and practice today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939126"
+    },
+    "id": 26,
+    "role": 10,
+    "label": "Space debris",
+    "options": [
+      "The number of satellites in orbit has surged, which continues to shape how practitioners respond in practice across regions.",
+      "Defunct satellites and rocket stages persist for decades, which continues to shape how practitioners respond in practice across regions.",
+      "Fragments from collisions can trigger cascading breakups, which continues to shape how practitioners respond in practice across regions today.",
+      "Liability for debris remains unclear, which continues to shape how practitioners respond in practice across regions today.",
+      "As space becomes more crowded, governance will need to evolve, which continues to shape debate among stakeholders and policymakers today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939127"
+    },
+    "id": 27,
+    "role": 10,
+    "label": "Healthcare costs",
+    "options": [
+      "Healthcare costs consume an increasing share of national income, which continues to shape how practitioners respond in practice across regions.",
+      "Ageing, technology, and rising prices drive growth, which continues to shape how practitioners respond in practice across regions today.",
+      "Payers seek to contain spending through value based care, which continues to shape how practitioners respond in practice across regions.",
+      "Preventive care can reduce downstream costs but receives insufficient investment, which continues to shape debate among stakeholders and policymakers today.",
+      "Balancing access, quality, and sustainability remains a central challenge, which continues to shape how practitioners respond in practice across regions."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939128"
+    },
+    "id": 28,
+    "role": 10,
+    "label": "Climate and food security",
+    "options": [
+      "Climate change threatens food security through extreme weather and shifting seasons, which continues to shape debate among stakeholders and policymakers.",
+      "Agriculture both contributes to and is affected by emissions, which continues to shape how practitioners respond in practice across regions.",
+      "Smallholders in tropical regions are especially vulnerable, which continues to shape how practitioners respond in practice across regions today.",
+      "Trade can buffer local shocks but depends on open markets, which continues to shape debate among stakeholders and policymakers today.",
+      "The interplay of climate and economics will define global food security, which continues to shape debate among stakeholders and policymakers."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939129"
+    },
+    "id": 29,
+    "role": 10,
+    "label": "Data privacy",
+    "options": [
+      "Data flows across borders underpin global commerce, which continues to shape how practitioners respond in practice across regions today.",
+      "Privacy regulations differ widely across jurisdictions, which continues to shape how practitioners respond in practice across regions today.",
+      "The GDPR in Europe sets strict rules, which continues to shape how practitioners respond in practice across regions today.",
+      "Cross border transfer restrictions can fragment markets, which continues to shape how practitioners respond in practice across regions today.",
+      "Balancing privacy, innovation, and security is difficult, which continues to shape how practitioners respond in practice across regions today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939130"
+    },
+    "id": 30,
+    "role": 10,
+    "label": "Fiscal rules",
+    "options": [
+      "Fiscal rules aim to constrain government borrowing, which continues to shape how practitioners respond in practice across regions today.",
+      "Rules were suspended during the pandemic, which continues to shape how practitioners respond in practice across regions today.",
+      "Debt levels have risen in many countries, which continues to shape how practitioners respond in practice across regions today.",
+      "Critics argue that rigid rules can be procyclical during downturns, which continues to shape debate among stakeholders and policymakers today.",
+      "Credibility and enforcement matter as much as the rules themselves, which continues to shape debate among stakeholders and policymakers today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939131"
+    },
+    "id": 31,
+    "role": 10,
+    "label": "Urban heat islands",
+    "options": [
+      "Urban areas are often several degrees warmer than surrounding countryside, which continues to shape debate among stakeholders and policymakers today.",
+      "Heat islands worsen during heatwaves, which continues to shape how practitioners respond in practice across regions today.",
+      "Green spaces and reflective surfaces can mitigate the effect, which continues to shape how practitioners respond in practice across regions.",
+      "Climate change will intensify heatwaves in cities, which continues to shape how practitioners respond in practice across regions today.",
+      "Investment in cooling measures yields health and energy benefits, which continues to shape how practitioners respond in practice across regions."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939132"
+    },
+    "id": 32,
+    "role": 10,
+    "label": "Supply chains",
+    "options": [
+      "Global supply chains proved vulnerable during the pandemic, which continues to shape how practitioners respond in practice across regions.",
+      "Shortages highlighted dependence on distant suppliers, which continues to shape how practitioners respond in practice across regions today.",
+      "Companies are reassessing inventory and diversifying sourcing, which continues to shape how practitioners respond in practice across regions today.",
+      "Reshoring and friend shoring aim to reduce risk, which continues to shape how practitioners respond in practice across regions.",
+      "The trade off between efficiency and resilience will shape strategy, which continues to shape debate among stakeholders and policymakers today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939133"
+    },
+    "id": 33,
+    "role": 10,
+    "label": "Skills mismatch",
+    "options": [
+      "Employers report difficulty finding workers with the right skills, which continues to shape how practitioners respond in practice across regions.",
+      "Many graduates are underemployed or in mismatched jobs, which continues to shape how practitioners respond in practice across regions.",
+      "The mismatch reflects rapid technological change and lagging curricula, which continues to shape how practitioners respond in practice across regions.",
+      "Lifelong learning is advocated but underfunded, which continues to shape how practitioners respond in practice across regions today.",
+      "Addressing the mismatch requires coordination among educators, employers, and governments, which continues to shape debate among stakeholders and policymakers today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939134"
+    },
+    "id": 34,
+    "role": 10,
+    "label": "Tech fragmentation",
+    "options": [
+      "Technology supply chains are increasingly fragmented along geopolitical lines, which continues to shape how practitioners respond in practice across regions.",
+      "The US, China, and the EU pursue different approaches, which continues to shape how practitioners respond in practice across regions.",
+      "Export controls and investment screening restrict cross border flows, which continues to shape how practitioners respond in practice across regions.",
+      "Companies must navigate multiple regulatory regimes, which continues to shape how practitioners respond in practice across regions today.",
+      "Diplomacy and selective cooperation may preserve some common ground, which continues to shape how practitioners respond in practice across regions."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939135"
+    },
+    "id": 35,
+    "role": 10,
+    "label": "Philanthropy",
+    "options": [
+      "Private philanthropy has grown in scale and ambition, which continues to shape how practitioners respond in practice across regions.",
+      "Foundations fund health, education, and climate initiatives, which continues to shape how practitioners respond in practice across regions today.",
+      "Supporters argue that private capital can move faster than governments, which continues to shape debate among stakeholders and policymakers today.",
+      "Critics worry about accountability and agenda setting by the wealthy, which continues to shape debate among stakeholders and policymakers today.",
+      "As wealth concentrates, the influence of large donors will grow, which continues to shape debate among stakeholders and policymakers today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939136"
+    },
+    "id": 36,
+    "role": 10,
+    "label": "Hydrogen",
+    "options": [
+      "Hydrogen produced from renewable electricity could decarbonise hard to electrify sectors, which continues to shape debate among stakeholders and policymakers.",
+      "Green hydrogen requires cheap renewable power and efficient electrolysers, which continues to shape how practitioners respond in practice across regions.",
+      "Infrastructure for production and transport is limited, which continues to shape how practitioners respond in practice across regions today.",
+      "Blue hydrogen from natural gas with carbon capture is promoted as a bridge, which remains relevant for policy and practice.",
+      "Policy support and industry commitments are accelerating investment, which continues to shape how practitioners respond in practice across regions."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939137"
+    },
+    "id": 37,
+    "role": 10,
+    "label": "Ageing workforce",
+    "options": [
+      "Workforces in many countries are ageing, which continues to shape how practitioners respond in practice across regions today.",
+      "Older workers bring experience but may face discrimination, which continues to shape how practitioners respond in practice across regions.",
+      "Retirement ages have been raised to sustain pension systems, which continues to shape how practitioners respond in practice across regions.",
+      "Flexible arrangements could retain talent, which continues to shape how practitioners respond in practice across regions today.",
+      "Policy must balance pension sustainability and fairness, which continues to shape how practitioners respond in practice across regions today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939138"
+    },
+    "id": 38,
+    "role": 10,
+    "label": "Circular economy",
+    "options": [
+      "The circular economy aims to minimise waste by designing for reuse and recycling, which remains relevant for policy and practice.",
+      "Linear take make dispose models strain resources, which continues to shape how practitioners respond in practice across regions today.",
+      "Extended producer responsibility pushes manufacturers to manage end of life products, which continues to shape debate among stakeholders and policymakers.",
+      "Plastic and textiles remain challenging materials for recycling, which continues to shape how practitioners respond in practice across regions.",
+      "Success depends on collaboration across value chains, which continues to shape how practitioners respond in practice across regions today."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939139"
+    },
+    "id": 39,
+    "role": 10,
+    "label": "Central bank digital currency",
+    "options": [
+      "Central banks are exploring digital currencies, which continues to shape how practitioners respond in practice across regions today.",
+      "Motivations include financial inclusion and preserving monetary sovereignty, which continues to shape how practitioners respond in practice across regions.",
+      "Commercial banks worry about disintermediation, which continues to shape how practitioners respond in practice across regions today.",
+      "Some countries have launched pilots, which continues to shape how practitioners respond in practice across regions today.",
+      "The path from pilot to full rollout is uncertain, which continues to shape how practitioners respond in practice across regions."
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9939140"
+    },
+    "id": 40,
+    "role": 10,
+    "label": "Indigenous knowledge",
+    "options": [
+      "Indigenous knowledge systems offer insights into ecology and sustainability, which continues to shape how practitioners respond in practice across regions.",
+      "Western science has often marginalised this knowledge, which continues to shape how practitioners respond in practice across regions today.",
+      "Recognition is growing that integrating diverse knowledge can improve research, which continues to shape debate among stakeholders and policymakers today.",
+      "Climate adaptation and biodiversity conservation benefit from local perspectives, which continues to shape how practitioners respond in practice across regions.",
+      "Collaborative research that respects sovereignty is advancing, which continues to shape how practitioners respond in practice across regions today."
+    ]
+  }
+]
