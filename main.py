@@ -50,6 +50,7 @@ POSTGRES_SCHEMA = os.environ.get("POSTGRES_SCHEMA", "pte").strip() or "pte"
 
 # Default when pressing Enter at interactive prompts (menu data generation).
 DEFAULT_GENERATION_BATCH = 20
+DEFAULT_ALL_SKILLS_BATCH = 100
 DEFAULT_DOC_FLAGS = {
     "isAI": True,
     "isExam": False,
@@ -318,6 +319,26 @@ def prompt_process_limit(total: int, *, interactive: bool) -> Optional[int]:
     if n >= total:
         return None
     return min(n, total)
+
+
+def prompt_all_skills_count() -> int:
+    """Single prompt for option A count per skill."""
+    while True:
+        raw = input(
+            "How many NEW records per skill for option A? "
+            f"(Enter = {DEFAULT_ALL_SKILLS_BATCH}): "
+        ).strip()
+        if not raw:
+            return DEFAULT_ALL_SKILLS_BATCH
+        try:
+            n = int(raw)
+        except ValueError:
+            print("Please enter an integer.")
+            continue
+        if n <= 0:
+            print("Please enter a positive number.")
+            continue
+        return n
 
 
 def _try_append_new_records_for_skill(skill_key: str, n: int, script_path: Path) -> bool:
@@ -1155,6 +1176,43 @@ def refresh_db_script_sql() -> None:
         )
 
 
+def write_posgresql_script_from_template() -> Path:
+    """
+    Build posgresql_script.sql from db_script.sql and normalize SQL "index"
+    values to start at 1 per table.
+    """
+    source = BASE_DIR / "db_script.sql"
+    target = BASE_DIR / "posgresql_script.sql"
+    if not source.exists():
+        raise FileNotFoundError(f"Template script not found: {source}")
+
+    lines = source.read_text(encoding="utf-8").splitlines()
+    table_counter: dict[str, int] = {}
+    output: list[str] = []
+
+    for line in lines:
+        if line.startswith('INSERT INTO "'):
+            try:
+                table_start = len('INSERT INTO "')
+                table_end = line.index('"', table_start)
+                table = line[table_start:table_end]
+                table_counter[table] = table_counter.get(table, 0) + 1
+                new_index = table_counter[table]
+
+                values_marker = " VALUES ("
+                values_pos = line.index(values_marker) + len(values_marker)
+                first_comma = line.index(",", values_pos)
+                second_comma = line.index(",", first_comma + 1)
+                line = f"{line[: first_comma + 2]}{new_index}{line[second_comma:]}"
+            except Exception:
+                # Preserve original line if SQL format differs.
+                pass
+        output.append(line)
+
+    target.write_text("\n".join(output) + "\n", encoding="utf-8")
+    return target
+
+
 def _gender_from_string(value: str) -> texttospeech.SsmlVoiceGender:
     v = (value or "").strip().upper()
     if v == "MALE":
@@ -1471,7 +1529,12 @@ def _generate_describe_image(item: dict) -> tuple[bytes, str]:
     raise ValueError(f"Unsupported chart type: {ctype}")
 
 
-def generate_images_for_skill(skill_key: str, *, interactive: bool = True):
+def generate_images_for_skill(
+    skill_key: str,
+    *,
+    interactive: bool = True,
+    forced_new_records: Optional[int] = None,
+):
     """Generate images for Describe Image and upload to GCS."""
     ensure_credentials()
 
@@ -1490,7 +1553,11 @@ def generate_images_for_skill(skill_key: str, *, interactive: bool = True):
     with open(script_path, "r", encoding="utf-8") as f:
         items = json.load(f)
 
-    new_n = prompt_new_record_count(interactive=interactive)
+    new_n = (
+        forced_new_records
+        if forced_new_records is not None
+        else prompt_new_record_count(interactive=interactive)
+    )
     if new_n > 0:
         print(
             "No automated NEW-record generator is implemented for Describe Image. Skipping."
@@ -1572,13 +1639,22 @@ def generate_images_for_skill(skill_key: str, *, interactive: bool = True):
     refresh_db_script_sql()
 
 
-def generate_for_skill(skill_key: str, *, interactive: bool = True):
+def generate_for_skill(
+    skill_key: str,
+    *,
+    interactive: bool = True,
+    forced_new_records: Optional[int] = None,
+):
     if skill_key not in SKILLS:
         print(f"Unknown skill: {skill_key}")
         return
 
     if skill_key == "describeimage":
-        generate_images_for_skill(skill_key, interactive=interactive)
+        generate_images_for_skill(
+            skill_key,
+            interactive=interactive,
+            forced_new_records=forced_new_records,
+        )
         return
 
     cfg = SKILLS[skill_key]
@@ -1599,7 +1675,11 @@ def generate_for_skill(skill_key: str, *, interactive: bool = True):
     with open(script_path, "r", encoding="utf-8") as f:
         full_questions: list = json.load(f)
 
-    new_n = prompt_new_record_count(interactive=interactive)
+    new_n = (
+        forced_new_records
+        if forced_new_records is not None
+        else prompt_new_record_count(interactive=interactive)
+    )
     if new_n > 0 and _try_append_new_records_for_skill(
         skill_key, new_n, script_path
     ):
@@ -1766,12 +1846,24 @@ def main():
             break
 
         if choice.upper() == "A":
-            print("\nGenerating audio/images for ALL skills (no prompts)...")
+            per_skill_count = prompt_all_skills_count()
+            print(
+                f"\nGenerating audio/images for ALL skills with {per_skill_count} new records each..."
+            )
             for skill_key in keys:
                 if SKILLS[skill_key].get("content_only"):
                     continue
                 print(f"\n{'='*50}")
-                generate_for_skill(skill_key, interactive=False)
+                generate_for_skill(
+                    skill_key,
+                    interactive=False,
+                    forced_new_records=per_skill_count,
+                )
+            try:
+                pg_script_path = write_posgresql_script_from_template()
+                print(f"\nCreated SQL file: {pg_script_path}")
+            except Exception as e:
+                print(f"\nFailed to create posgresql_script.sql: {e}")
             print(f"\n{'='*50}")
             print("All skills completed.")
             continue

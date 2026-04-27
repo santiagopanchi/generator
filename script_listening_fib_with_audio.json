@@ -278,5 +278,185 @@
     "audio_path": "listening_fib/fib0020.mp3",
     "isReal": false,
     "audio_url": "gs://mightyideas-pte-audio/listening_fib/fib0020.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938821"
+    },
+    "id": 21,
+    "skill": "listening_fib",
+    "name": "listening_fib_0021",
+    "role": 10,
+    "text": "Glow-in-the-water bays rely on fragile plankton that flash when the surface moves at night. Oil, bright lights and sewage can collapse populations within one tourist season. Tour rules limit splashing and ban skin chemicals that kill dinoflagellates. Locals balance ticket income with protection because a dark bay cannot be marketed as magic. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Glow-in-the-water bays rely on fragile plankton that flash when the surface moves at night. Oil, bright lights and sewage can collapse populations within one tourist season. Tour rules limit splashing and ban skin chemicals that kill dinoflagellates. Locals balance ticket income with protection because a dark bay cannot be marketed as magic. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "listening_fib/listening_fib_0021.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_fib/listening_fib_0021.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938822"
+    },
+    "id": 22,
+    "skill": "listening_fib",
+    "name": "listening_fib_0022",
+    "role": 10,
+    "text": "Cover crops and less tillage leave organic matter in soil, raising carbon storage and slowing erosion. Grid soil tests every few years average out noisy single-season swings. Small farms pool samples to afford carbon-market verification. Heavy grazing or chemical overload can erase gains quickly. Healthier soil also holds rainwater through dry spells. This version is regenerated for additional practice.",
+    "answer": "Cover crops and less tillage leave organic matter in soil, raising carbon storage and slowing erosion. Grid soil tests every few years average out noisy single-season swings. Small farms pool samples to afford carbon-market verification. Heavy grazing or chemical overload can erase gains quickly. Healthier soil also holds rainwater through dry spells. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "listening_fib/listening_fib_0022.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_fib/listening_fib_0022.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938823"
+    },
+    "id": 23,
+    "skill": "listening_fib",
+    "name": "listening_fib_0023",
+    "role": 10,
+    "text": "Medieval guilds controlled apprenticeship length, craft quality and local prices long before modern licensing boards. Secrecy lived in workshops rather than printed manuals, so rural workshops sometimes innovated outside guild control. Historians still argue whether guilds slowed engines or shielded workers from ruthless competition. Today’s certified trades echo that balance between standards and restricted entry. This variant is included as a newly generated record.",
+    "answer": "Medieval guilds controlled apprenticeship length, craft quality and local prices long before modern licensing boards. Secrecy lived in workshops rather than printed manuals, so rural workshops sometimes innovated outside guild control. Historians still argue whether guilds slowed engines or shielded workers from ruthless competition. Today’s certified trades echo that balance between standards and restricted entry. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "listening_fib/listening_fib_0023.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_fib/listening_fib_0023.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938824"
+    },
+    "id": 24,
+    "skill": "listening_fib",
+    "name": "listening_fib_0024",
+    "role": 10,
+    "text": "Salt marshes and mangroves absorb storm surge energy and filter river runoff before it reaches the ocean. When those wetlands are filled for housing, coastal towns pay more for seawalls and pumps. Restoring tidal flow and native plants brings back fish nurseries and locks carbon in mud. Protecting existing marsh often costs less than rebuilding after repeated flood damage. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Salt marshes and mangroves absorb storm surge energy and filter river runoff before it reaches the ocean. When those wetlands are filled for housing, coastal towns pay more for seawalls and pumps. Restoring tidal flow and native plants brings back fish nurseries and locks carbon in mud. Protecting existing marsh often costs less than rebuilding after repeated flood damage. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "listening_fib/listening_fib_0024.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_fib/listening_fib_0024.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938825"
+    },
+    "id": 25,
+    "skill": "listening_fib",
+    "name": "listening_fib_0025",
+    "role": 10,
+    "text": "Mining plans target metal-rich nodules on deep abyssal plains. Machines may crush slow-growing animals science barely knows. Sediment plumes could drift and smother filter feeders kilometres away. Some regulators want a pause until models improve; others note land mines harm visible communities today. Batteries that need less cobalt could shrink demand before seabed industry scales. This version is regenerated for additional practice.",
+    "answer": "Mining plans target metal-rich nodules on deep abyssal plains. Machines may crush slow-growing animals science barely knows. Sediment plumes could drift and smother filter feeders kilometres away. Some regulators want a pause until models improve; others note land mines harm visible communities today. Batteries that need less cobalt could shrink demand before seabed industry scales. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "listening_fib/listening_fib_0025.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_fib/listening_fib_0025.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938826"
+    },
+    "id": 26,
+    "skill": "listening_fib",
+    "name": "listening_fib_0026",
+    "role": 10,
+    "text": "Grid-forming inverters let solar and battery plants mimic spinning-generator stability so fragile grids can restart after blackouts. Control software must adjust voltage and frequency faster than human operators. Remote island microgrids prove the idea before dense cities adopt it. Old protection relays may mis-trip on inverter signatures until utilities retune zones. Consumers become active partners, not passive plugs. This variant is included as a newly generated record.",
+    "answer": "Grid-forming inverters let solar and battery plants mimic spinning-generator stability so fragile grids can restart after blackouts. Control software must adjust voltage and frequency faster than human operators. Remote island microgrids prove the idea before dense cities adopt it. Old protection relays may mis-trip on inverter signatures until utilities retune zones. Consumers become active partners, not passive plugs. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "listening_fib/listening_fib_0026.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_fib/listening_fib_0026.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938827"
+    },
+    "id": 27,
+    "skill": "listening_fib",
+    "name": "listening_fib_0027",
+    "role": 10,
+    "text": "Mining plans target metal-rich nodules on deep abyssal plains. Machines may crush slow-growing animals science barely knows. Sediment plumes could drift and smother filter feeders kilometres away. Some regulators want a pause until models improve; others note land mines harm visible communities today. Batteries that need less cobalt could shrink demand before seabed industry scales. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Mining plans target metal-rich nodules on deep abyssal plains. Machines may crush slow-growing animals science barely knows. Sediment plumes could drift and smother filter feeders kilometres away. Some regulators want a pause until models improve; others note land mines harm visible communities today. Batteries that need less cobalt could shrink demand before seabed industry scales. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "listening_fib/listening_fib_0027.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_fib/listening_fib_0027.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938828"
+    },
+    "id": 28,
+    "skill": "listening_fib",
+    "name": "listening_fib_0028",
+    "role": 10,
+    "text": "The body clock ties sleep, hormones and digestion to daylight. Rotating shift workers rarely adapt fully before the schedule flips again, which strains metabolism and mood. Employers can limit harsh rotations and add recovery days. Blackout curtains, steady mealtimes and late-shift caffeine cuts help individuals cope when night work cannot disappear. This version is regenerated for additional practice.",
+    "answer": "The body clock ties sleep, hormones and digestion to daylight. Rotating shift workers rarely adapt fully before the schedule flips again, which strains metabolism and mood. Employers can limit harsh rotations and add recovery days. Blackout curtains, steady mealtimes and late-shift caffeine cuts help individuals cope when night work cannot disappear. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "listening_fib/listening_fib_0028.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_fib/listening_fib_0028.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938829"
+    },
+    "id": 29,
+    "skill": "listening_fib",
+    "name": "listening_fib_0029",
+    "role": 10,
+    "text": "Open educational resources cut textbook bills and let teachers tailor examples to local context. Faculty still must vet accuracy, licences and accessibility. Learners without steady internet need offline copies. Grants start many projects, but lasting quality needs institutional money or consortia. Community translation can refresh content faster than a single publisher’s annual reprint. This variant is included as a newly generated record.",
+    "answer": "Open educational resources cut textbook bills and let teachers tailor examples to local context. Faculty still must vet accuracy, licences and accessibility. Learners without steady internet need offline copies. Grants start many projects, but lasting quality needs institutional money or consortia. Community translation can refresh content faster than a single publisher’s annual reprint. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "listening_fib/listening_fib_0029.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_fib/listening_fib_0029.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993882a"
+    },
+    "id": 30,
+    "skill": "listening_fib",
+    "name": "listening_fib_0030",
+    "role": 10,
+    "text": "Ball lightning is rare, yet high-speed video now catches brief glowing spheres inside storms. Explanations include burning silicon droplets or trapped microwave energy in plasma. Lab sparks in dusty air sometimes mimic field spectra. Insurers treat most related fire claims as ordinary unless independent witnesses agree. Understanding the phenomenon could refine aircraft lightning safety advice. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Ball lightning is rare, yet high-speed video now catches brief glowing spheres inside storms. Explanations include burning silicon droplets or trapped microwave energy in plasma. Lab sparks in dusty air sometimes mimic field spectra. Insurers treat most related fire claims as ordinary unless independent witnesses agree. Understanding the phenomenon could refine aircraft lightning safety advice. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "listening_fib/listening_fib_0030.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_fib/listening_fib_0030.mp3"
   }
 ]

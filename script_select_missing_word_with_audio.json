@@ -478,5 +478,285 @@
     "audio_path": "missingword/Cybersecurity Basics.mp3",
     "isReal": false,
     "audio_url": "gs://mightyideas-pte-audio/missingword/Cybersecurity Basics.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386c5"
+    },
+    "id": 21,
+    "skill": "select_missing_word",
+    "name": "select_missing_word_0021",
+    "role": 10,
+    "text": "Cities are often seen as places of concrete and glass, but urban gardening is changing that picture. Community gardens, rooftop farms, and small balcony planters can provide fresh herbs and vegetables close to where people live. The benefits are not only nutritional. Shared gardens create social ties, offer exercise, and can make neighbourhoods feel safer because people spend more time outdoors. They also help reduce heat in summer by adding vegetation that cools the air. While urban plots are usually small, they can still contribute to local food security, especially when combined with composting and rainwater collection. However, gardeners need to consider soil quality, because land near roads or old buildings can contain pollutants. For that reason, many projects use raised beds and clean soil to reduce the risk of. This updated item keeps the same concept with a fresh wording.",
+    "question": "What word best completes the recording?",
+    "options": [
+      "contamination",
+      "celebration",
+      "migration",
+      "navigation"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "contamination"
+    ],
+    "audio_path": "missingword/select_missing_word_0021.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/select_missing_word_0021.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386c6"
+    },
+    "id": 22,
+    "skill": "select_missing_word",
+    "name": "select_missing_word_0022",
+    "role": 10,
+    "text": "Satellites make modern life possible by supporting communication, navigation, and weather forecasting. But around Earth there is also a growing cloud of space debris: old rocket parts, broken satellites, and tiny fragments created by collisions. Even a small piece can cause serious damage because objects in orbit travel at extremely high speeds. If debris levels rise too far, collisions can trigger a chain reaction, creating even more fragments and making certain orbits unsafe. To reduce the risk, space agencies track large objects and sometimes move satellites out of the way. New rules also require operators to deorbit satellites at the end of their life. Engineers are exploring active debris removal, using nets, robotic arms, or lasers, but these solutions are expensive and technically complex. International cooperation is essential because space is shared, and one country’s debris can threaten everyone’s satellites. Managing debris now is crucial to keep space usable for science and commercial services in the. This version is regenerated for additional practice.",
+    "question": "What word best completes the recording?",
+    "options": [
+      "future",
+      "forest",
+      "fabric",
+      "fraction"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "future"
+    ],
+    "audio_path": "missingword/select_missing_word_0022.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/select_missing_word_0022.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386c7"
+    },
+    "id": 23,
+    "skill": "select_missing_word",
+    "name": "select_missing_word_0023",
+    "role": 10,
+    "text": "Public transport systems are under pressure to reduce pollution without reducing service. One promising change is the move from diesel buses to electric buses. Electric motors do not produce exhaust on the street, which improves local air quality and reduces noise. Over time, they can also cut greenhouse gas emissions, especially if the electricity is generated from renewable sources. The main barrier is cost. Electric buses are more expensive to buy, and cities often need to build charging infrastructure at depots or along routes. However, operating costs can be lower because electricity is cheaper than diesel and electric motors have fewer moving parts to maintain. Some cities use opportunity charging, where buses quickly charge at major stops during the day, allowing smaller batteries. Others rely on overnight depot charging. As battery prices continue to fall, electric buses may become the standard choice for clean urban. This variant is included as a newly generated record.",
+    "question": "What word best completes the recording?",
+    "options": [
+      "transport",
+      "traffic",
+      "tourism",
+      "theatre"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "transport"
+    ],
+    "audio_path": "missingword/select_missing_word_0023.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/select_missing_word_0023.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386c8"
+    },
+    "id": 24,
+    "skill": "select_missing_word",
+    "name": "select_missing_word_0024",
+    "role": 10,
+    "text": "Microplastics are tiny pieces of plastic, often smaller than a grain of rice, that are now found in oceans, rivers, soil, and even the air. They come from the breakdown of larger plastic items and from products like synthetic clothing and vehicle tyres. Because they are so small, microplastics are easily eaten by marine animals and can enter the food chain. Scientists are still learning how harmful they are to human health, but there is concern because microplastics can carry chemicals and may cause inflammation. Reducing microplastics requires action at many levels: improving waste management so plastic does not leak into the environment, designing textiles that shed fewer fibres, and adding filters to washing machines and industrial drains. Consumers can help by choosing durable products, washing clothes less aggressively, and supporting policies that reduce single-use plastics. Overall, the issue shows how materials designed for convenience can create long-lasting environmental problems that are difficult to clean up once they are widely. This updated item keeps the same concept with a fresh wording.",
+    "question": "What word best completes the recording?",
+    "options": [
+      "distributed",
+      "decorated",
+      "delivered",
+      "described"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "distributed"
+    ],
+    "audio_path": "missingword/select_missing_word_0024.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/select_missing_word_0024.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386c9"
+    },
+    "id": 25,
+    "skill": "select_missing_word",
+    "name": "select_missing_word_0025",
+    "role": 10,
+    "text": "Companies often invest heavily in advertising to attract customers, but keeping customers is usually cheaper than finding new ones. That is why customer service is so important. Good service can turn a small problem into a positive experience, while poor service can damage trust quickly, especially when negative stories spread online. Effective customer service starts with listening. Customers want to feel understood, not argued with. Staff training matters, but so do company policies: if employees have no authority to solve common issues, they can only repeat scripted phrases, which frustrates customers. Technology can help by offering self-service options, such as tracking deliveries or resetting passwords, but customers still need human support for unusual cases. Measuring service quality requires more than counting call times; it should include outcomes and customer satisfaction. When organisations treat service as part of their brand, not as a cost to minimise, they can create loyalty that lasts. Service quality is ultimately a function of organisational. This version is regenerated for additional practice.",
+    "question": "What word best completes the recording?",
+    "options": [
+      "culture",
+      "colour",
+      "courage",
+      "closure"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "culture"
+    ],
+    "audio_path": "missingword/select_missing_word_0025.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/select_missing_word_0025.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386ca"
+    },
+    "id": 26,
+    "skill": "select_missing_word",
+    "name": "select_missing_word_0026",
+    "role": 10,
+    "text": "Cybersecurity is often described as a technical problem, but many security failures start with simple human mistakes. Phishing emails trick people into clicking links or sharing passwords, and attackers often exploit reused passwords across multiple sites. One of the most effective protections is using a password manager to create unique passwords and storing them securely. Another is multi-factor authentication, which requires a second proof of identity, such as a code on a phone, even if a password is stolen. Software updates also matter because they patch known vulnerabilities; delaying updates leaves systems exposed. Organisations should train staff to recognise suspicious messages and to report incidents quickly, since early detection limits damage. Backups are important too, especially against ransomware, which locks data and demands payment. Ultimately, good cybersecurity is a habit, combining tools, awareness, and consistent practices. Perfect security does not exist, but basic steps greatly reduce the chance of a successful. This variant is included as a newly generated record.",
+    "question": "What word best completes the recording?",
+    "options": [
+      "attack",
+      "artist",
+      "answer",
+      "asset"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "attack"
+    ],
+    "audio_path": "missingword/select_missing_word_0026.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/select_missing_word_0026.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386cb"
+    },
+    "id": 27,
+    "skill": "select_missing_word",
+    "name": "select_missing_word_0027",
+    "role": 10,
+    "text": "Fresh water may seem abundant, but in many regions it is becoming scarce. Population growth increases demand, while climate change can make rainfall less predictable. In some cities, groundwater has been pumped faster than it can be replenished, causing wells to run dry and even leading to land subsidence. Agriculture uses the largest share of fresh water, so improving irrigation efficiency can have a big impact. Techniques like drip irrigation deliver water directly to plant roots, reducing evaporation. Cities can also reduce waste by fixing leaks, using water-efficient appliances, and recycling water for non-drinking purposes. Pricing plays a role: if water is too cheap, there is little incentive to conserve, but policies must protect low-income households. Some coastal regions use desalination, turning seawater into drinking water, but this requires a lot of energy and produces salty waste. Ultimately, managing water scarcity requires a mix of technology, policy, and behaviour change to ensure that communities can meet basic needs without destroying aquatic ecosystems. Water should be treated as a precious shared. This updated item keeps the same concept with a fresh wording.",
+    "question": "What word best completes the recording?",
+    "options": [
+      "asset",
+      "accident",
+      "attitude",
+      "attempt"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "asset"
+    ],
+    "audio_path": "missingword/select_missing_word_0027.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/select_missing_word_0027.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386cc"
+    },
+    "id": 28,
+    "skill": "select_missing_word",
+    "name": "select_missing_word_0028",
+    "role": 10,
+    "text": "When authorities warn people about risks, such as severe weather, health threats, or product dangers, the message needs to be clear and actionable. If warnings are too technical, people may not understand them. If warnings are too vague, people may not take them seriously. Risk communication also depends on trust. People are more likely to follow advice when they believe the source is competent and honest. Timing matters too: early warnings give people more time to prepare, but if early warnings are frequently wrong, the public can become desensitised. Communicators therefore try to express uncertainty in a way that is understandable, for example by using probabilities and clear scenarios. Visual tools, such as maps and colour-coded alerts, can help. In public health, messages need to balance urgency with reassurance to avoid panic. Communication should be two-way: authorities should listen to community concerns and adapt messages accordingly. In the long run, good risk communication can reduce harm by helping people make decisions under uncertainty, and it is a core part of effective emergency. This version is regenerated for additional practice.",
+    "question": "What word best completes the recording?",
+    "options": [
+      "management",
+      "membership",
+      "maturity",
+      "mechanics"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "management"
+    ],
+    "audio_path": "missingword/select_missing_word_0028.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/select_missing_word_0028.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386cd"
+    },
+    "id": 29,
+    "skill": "select_missing_word",
+    "name": "select_missing_word_0029",
+    "role": 10,
+    "text": "Over the past decade, digital reading has become a normal part of everyday life. Many students now complete most of their coursework on tablets, phones, and laptops, while printed books are used less often. Digital devices are light to carry, can store thousands of texts, and allow readers to search for a word or highlight a passage with a single tap. However, researchers have asked whether reading on a screen leads to the same level of understanding and memory as reading on paper. In one study, university students were divided into two groups. One group read a short academic article on a tablet, and the other group read the same article in a printed booklet. Afterwards, both groups answered detailed questions about the content. Although students who used the tablet finished slightly faster, those who read the printed version remembered more specific facts and were better at placing events in the correct order. The researchers suggested that the fixed layout of a physical page helps readers build a mental map of the text, so the main advantage of paper may be better long-term. This variant is included as a newly generated record.",
+    "question": "What word best completes the recording?",
+    "options": [
+      "memory",
+      "battery",
+      "brightness",
+      "speed"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "memory"
+    ],
+    "audio_path": "missingword/select_missing_word_0029.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/select_missing_word_0029.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99386ce"
+    },
+    "id": 30,
+    "skill": "select_missing_word",
+    "name": "select_missing_word_0030",
+    "role": 10,
+    "text": "People often complain that they have no time, but the problem is usually not the number of hours in a day; it is how those hours are used. Time management is about making deliberate choices. One helpful idea is to separate tasks by importance and urgency. Urgent tasks demand attention now, but they may not be the most important for long-term goals. Important tasks, such as learning a new skill or planning a project, often have no deadline, so they are easy to postpone. Another strategy is time blocking, where you reserve specific periods for focused work and protect them from interruptions. This can reduce the constant switching between tasks that drains mental energy. Technology can help, but it can also distract, so many people benefit from turning off notifications and checking email at set times. Finally, realistic planning matters: if you overestimate what you can do in a day, you will feel like a failure. If you plan for fewer tasks and complete them, you build momentum and trust in your own schedule. Time management is really attention management, and attention is a limited. This updated item keeps the same concept with a fresh wording.",
+    "question": "What word best completes the recording?",
+    "options": [
+      "resource",
+      "response",
+      "rehearsal",
+      "revenue"
+    ],
+    "correct_summary_index": 0,
+    "answer": [
+      "resource"
+    ],
+    "audio_path": "missingword/select_missing_word_0030.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/missingword/select_missing_word_0030.mp3"
   }
 ]

@@ -4081,5 +4081,2170 @@
     },
     "audio_path": "summarizegroupdiscussion/060 - Artificial Intelligence in Education - Stakeholder Forum.mp3",
     "isReal": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393dd"
+    },
+    "id": 61,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0061",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Online Learning vs Classroom - Policy Roundtable. This version is regenerated for additional practice.",
+    "topic": "Online Learning vs Classroom - Policy Roundtable. This version is regenerated for additional practice.",
+    "keywords": [
+      "online",
+      "learning",
+      "classroom",
+      "policy",
+      "roundtable",
+      "consultation",
+      "time",
+      "citizens",
+      "process",
+      "review",
+      "fairness"
+    ],
+    "summary": "Values versus speed frames Online Learning vs Classroom - Policy Roundtable: participation versus decision deadlines. They argue, then accept bounded consultation with published raw input and time limits. This version is regenerated for additional practice.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Jack",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "Can we admit Online Learning vs Classroom - Policy Roundtable isn't a technical fix only—it's values in disguise?",
+          "Which is why I want public deliberation, not just expert panels.",
+          "Experts matter, but they disagree too; hiding disagreement doesn't help citizens.",
+          "I'll keep pushing participation even if it slows the rollout slightly."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Kate",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "Participation can slow things to death—sometimes you need a decision, not another workshop on Online Learning vs Classroom - Policy Roundtable.",
+          "Democracy isn't a luxury, but neither is missing a legislative window.",
+          "I'd time-box consultation: eight weeks, then decide, with written reasons.",
+          "If you don't cap it, organised interests capture the process. I've seen it."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Leo",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Time-boxing is sensible; so is publishing raw comments, not cherry-picked summaries.",
+          "And pay participants for serious engagement—otherwise you hear only the loud and retired.",
+          "After the cap, allow one judicial or ombudsman review on process fairness—not on policy merits.",
+          "That's workable. I still think we'll argue about Online Learning vs Classroom - Policy Roundtable next year, but at least it won't be covert."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 103,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0061.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393de"
+    },
+    "id": 62,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0062",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Social Media and Mental Health. This variant is included as a newly generated record.",
+    "topic": "Social Media and Mental Health. This variant is included as a newly generated record.",
+    "keywords": [
+      "social",
+      "media",
+      "and",
+      "mental",
+      "health",
+      "budget",
+      "revenue",
+      "cost",
+      "tax",
+      "sunset",
+      "cashflow"
+    ],
+    "summary": "Funding and honesty dominate Social Media and Mental Health: blunt talk about line items clashes with coalition-building. They converge partly on publishing costs and renewal votes. This variant is included as a newly generated record.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Mia",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "I'll be blunt: Social Media and Mental Health gets used as a slogan by people who won't pay for it.",
+          "Show me the line item, not the press release.",
+          "If the money isn't there, say so—voters aren't children.",
+          "Transparency on cost is the least we owe."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Noah",
+        "voice": "en-GB-Neural2-B",
+        "lines": [
+          "Blunt is fine, but shaming doesn't move budgets—coalitions do, and you're not building any with that tone.",
+          "Revenue options exist: polluter pays, progressive fees—pick one and defend it.",
+          "I won't apologise for asking who gets taxed. Someone always does.",
+          "We can fight about fairness of funding without pretending it's free."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Olivia",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "Tone aside, you're circling the same point: Social Media and Mental Health needs a visible funding mechanism.",
+          "Publish a ten-year cash-flow alongside the policy. If it goes red, say where you'll cut or tax.",
+          "Sunset clauses help—force a vote to renew instead of drifting forever.",
+          "Agreed on publishing cash-flow; I'm less sure sunset helps complex systems, but we can test it."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 94,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0062.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393df"
+    },
+    "id": 63,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0063",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Gig Economy and Workers' Rights - Policy Roundtable. This updated item keeps the same concept with a fresh wording.",
+    "topic": "Gig Economy and Workers' Rights - Policy Roundtable. This updated item keeps the same concept with a fresh wording.",
+    "keywords": [
+      "gig",
+      "economy",
+      "and",
+      "workers",
+      "rights",
+      "policy",
+      "roundtable",
+      "budget",
+      "revenue",
+      "cost",
+      "tax",
+      "sunset"
+    ],
+    "summary": "Funding and honesty dominate Gig Economy and Workers' Rights - Policy Roundtable: blunt talk about line items clashes with coalition-building. They converge partly on publishing costs and renewal votes. This updated item keeps the same concept with a fresh wording.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Mia",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "I'll be blunt: Gig Economy and Workers' Rights - Policy Roundtable gets used as a slogan by people who won't pay for it.",
+          "Show me the line item, not the press release.",
+          "If the money isn't there, say so—voters aren't children.",
+          "Transparency on cost is the least we owe."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Noah",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Blunt is fine, but shaming doesn't move budgets—coalitions do, and you're not building any with that tone.",
+          "Revenue options exist: polluter pays, progressive fees—pick one and defend it.",
+          "I won't apologise for asking who gets taxed. Someone always does.",
+          "We can fight about fairness of funding without pretending it's free."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Olivia",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "Tone aside, you're circling the same point: Gig Economy and Workers' Rights - Policy Roundtable needs a visible funding mechanism.",
+          "Publish a ten-year cash-flow alongside the policy. If it goes red, say where you'll cut or tax.",
+          "Sunset clauses help—force a vote to renew instead of drifting forever.",
+          "Agreed on publishing cash-flow; I'm less sure sunset helps complex systems, but we can test it."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 104,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0063.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393e0"
+    },
+    "id": 64,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0064",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Online Learning vs Classroom. This version is regenerated for additional practice.",
+    "topic": "Online Learning vs Classroom. This version is regenerated for additional practice.",
+    "keywords": [
+      "online",
+      "learning",
+      "classroom",
+      "deadline",
+      "compliance",
+      "small",
+      "firms",
+      "enforcement",
+      "audit",
+      "tension"
+    ],
+    "summary": "The discussion on Online Learning vs Classroom turns contentious around deadlines, support for smaller actors, and whether incremental reform helps or delays. Speakers clash on metrics versus lived experience, then sketch a compromise involving clearer communication and accountability. This version is regenerated for additional practice.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "David",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "My worry with Online Learning vs Classroom is we keep treating symptoms while the incentives stay crooked.",
+          "Still, incremental rules beat paralysis—I've seen Online Learning vs Classroom move when regulators set a floor, not a sermon.",
+          "We should fund enforcement, not just paper; otherwise it's theatre.",
+          "I'll concede enforcement is the hinge—without it, we're debating a brochure."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Emma",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "I disagree that incrementalism is enough; Online Learning vs Classroom needs a hard deadline or industry waits us out.",
+          "Floors help, but one-size rules crush small players—I'd rather see tiered compliance by firm size.",
+          "Deadlines without technical assistance just shift costs onto workers. That's not neutral.",
+          "So we're stuck: you want speed, I want cushioning. That's a real fight, not a misunderstanding."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Frank",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "Both of you are half right: deadlines create momentum, but blunt deadlines create backlash.",
+          "Pair the date with a help desk and templates—boring, but it cuts non-compliance that isn't malicious.",
+          "And publish who gets exemptions, or people assume corruption.",
+          "Fine—date plus support plus sunlight. I'm still sceptical it'll survive politics."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 88,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0064.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393e1"
+    },
+    "id": 65,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0065",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Corporate Tax Avoidance - Policy Roundtable. This variant is included as a newly generated record.",
+    "topic": "Corporate Tax Avoidance - Policy Roundtable. This variant is included as a newly generated record.",
+    "keywords": [
+      "corporate",
+      "tax",
+      "avoidance",
+      "policy",
+      "roundtable",
+      "deadline",
+      "compliance",
+      "small",
+      "firms",
+      "enforcement",
+      "audit",
+      "tension"
+    ],
+    "summary": "The discussion on Corporate Tax Avoidance - Policy Roundtable turns contentious around deadlines, support for smaller actors, and whether incremental reform helps or delays. Speakers clash on metrics versus lived experience, then sketch a compromise involving clearer communication and accountability. This variant is included as a newly generated record.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "David",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "My worry with Corporate Tax Avoidance - Policy Roundtable is we keep treating symptoms while the incentives stay crooked.",
+          "Still, incremental rules beat paralysis—I've seen Corporate Tax Avoidance - Policy Roundtable move when regulators set a floor, not a sermon.",
+          "We should fund enforcement, not just paper; otherwise it's theatre.",
+          "I'll concede enforcement is the hinge—without it, we're debating a brochure."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Emma",
+        "voice": "en-GB-Neural2-B",
+        "lines": [
+          "I disagree that incrementalism is enough; Corporate Tax Avoidance - Policy Roundtable needs a hard deadline or industry waits us out.",
+          "Floors help, but one-size rules crush small players—I'd rather see tiered compliance by firm size.",
+          "Deadlines without technical assistance just shift costs onto workers. That's not neutral.",
+          "So we're stuck: you want speed, I want cushioning. That's a real fight, not a misunderstanding."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Frank",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "Both of you are half right: deadlines create momentum, but blunt deadlines create backlash.",
+          "Pair the date with a help desk and templates—boring, but it cuts non-compliance that isn't malicious.",
+          "And publish who gets exemptions, or people assume corruption.",
+          "Fine—date plus support plus sunlight. I'm still sceptical it'll survive politics."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 101,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0065.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393e2"
+    },
+    "id": 66,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0066",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Social Media and Mental Health - Policy Roundtable. This updated item keeps the same concept with a fresh wording.",
+    "topic": "Social Media and Mental Health - Policy Roundtable. This updated item keeps the same concept with a fresh wording.",
+    "keywords": [
+      "social",
+      "media",
+      "and",
+      "mental",
+      "health",
+      "policy",
+      "roundtable",
+      "trust",
+      "delivery",
+      "failure",
+      "verification",
+      "institutions"
+    ],
+    "summary": "Trust and delivery trade-offs shape Social Media and Mental Health - Policy Roundtable: repair versus action. They agree on parallel small wins and third-party verification, without pretending trust is fixed quickly. This updated item keeps the same concept with a fresh wording.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Sam",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "I think we're underestimating how much Social Media and Mental Health - Policy Roundtable depends on trust in institutions that people already doubt.",
+          "Repair trust first—smaller promises kept beat grand promises broken.",
+          "That might mean slower visible progress. I'm okay with that.",
+          "Speed without trust is just louder failure."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Tina",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Trust isn't a prerequisite you can manufacture in a workshop—it's earned by delivering services.",
+          "Waiting for trust can become an excuse to stall Social Media and Mental Health - Policy Roundtable indefinitely.",
+          "I'd ship a narrow win fast, even modest, and point to it.",
+          "Small visible wins, yes—but don't pretend a ribbon-cutting fixes structural distrust."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Uma",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "Maybe the sequence is parallel: deliver something tangible while running honest repair on process.",
+          "Name failures publicly—people respect that more than cheerleading.",
+          "Third-party verification helps—NGOs, auditors, not only government press offices.",
+          "I'll sign up for parallel delivery and honest failure logs. Still hard, but less insulting than spin."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 109,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0066.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393e3"
+    },
+    "id": 67,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0067",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Immigration and Labour Markets. This version is regenerated for additional practice.",
+    "topic": "Immigration and Labour Markets. This version is regenerated for additional practice.",
+    "keywords": [
+      "immigration",
+      "and",
+      "labour",
+      "markets",
+      "rules",
+      "guidance",
+      "stability",
+      "updates",
+      "cadence",
+      "training"
+    ],
+    "summary": "Rule stability versus evidence updates splits the panel on Immigration and Labour Markets. They land on a scheduled review calendar and training before changes. This version is regenerated for additional practice.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Paul",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "From the field, Immigration and Labour Markets fails when front-line staff get a new form every month.",
+          "Stabilise the rules for two years—let people learn the dance.",
+          "Churn in guidance is a hidden tax on compliance.",
+          "Stability isn't sexy; it's load-bearing."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Quinn",
+        "voice": "en-GB-Neural2-B",
+        "lines": [
+          "I hear you, but stable can mean frozen—sometimes Immigration and Labour Markets needs updates when evidence flips.",
+          "Two years of wrong rules is expensive too—ask anyone who implemented the old standard.",
+          "I'd rather version software-style: clear changelog, predictable cadence.",
+          "So I'm against a blanket freeze; I'm for predictable release rhythm."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Rachel",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "You're arguing cadence versus stability—publish a calendar: major review every 24 months, patch window quarterly.",
+          "Train helpdesks before each patch; don't dump on municipalities Friday afternoon.",
+          "And measure confusion directly—survey implementers, not just headlines.",
+          "I can live with that calendar. I still think politics will break it, but try."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 87,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0067.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393e4"
+    },
+    "id": 68,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0068",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Privacy in the Digital Age - Policy Roundtable. This variant is included as a newly generated record.",
+    "topic": "Privacy in the Digital Age - Policy Roundtable. This variant is included as a newly generated record.",
+    "keywords": [
+      "privacy",
+      "the",
+      "digital",
+      "age",
+      "policy",
+      "roundtable",
+      "deadline",
+      "compliance",
+      "small",
+      "firms",
+      "enforcement",
+      "audit"
+    ],
+    "summary": "The discussion on Privacy in the Digital Age - Policy Roundtable turns contentious around deadlines, support for smaller actors, and whether incremental reform helps or delays. Speakers clash on metrics versus lived experience, then sketch a compromise involving clearer communication and accountability. This variant is included as a newly generated record.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "David",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "My worry with Privacy in the Digital Age - Policy Roundtable is we keep treating symptoms while the incentives stay crooked.",
+          "Still, incremental rules beat paralysis—I've seen Privacy in the Digital Age - Policy Roundtable move when regulators set a floor, not a sermon.",
+          "We should fund enforcement, not just paper; otherwise it's theatre.",
+          "I'll concede enforcement is the hinge—without it, we're debating a brochure."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Emma",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "I disagree that incrementalism is enough; Privacy in the Digital Age - Policy Roundtable needs a hard deadline or industry waits us out.",
+          "Floors help, but one-size rules crush small players—I'd rather see tiered compliance by firm size.",
+          "Deadlines without technical assistance just shift costs onto workers. That's not neutral.",
+          "So we're stuck: you want speed, I want cushioning. That's a real fight, not a misunderstanding."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Frank",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Both of you are half right: deadlines create momentum, but blunt deadlines create backlash.",
+          "Pair the date with a help desk and templates—boring, but it cuts non-compliance that isn't malicious.",
+          "And publish who gets exemptions, or people assume corruption.",
+          "Fine—date plus support plus sunlight. I'm still sceptical it'll survive politics."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 105,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0068.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393e5"
+    },
+    "id": 69,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0069",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Privacy in the Digital Age - Policy Roundtable. This updated item keeps the same concept with a fresh wording.",
+    "topic": "Privacy in the Digital Age - Policy Roundtable. This updated item keeps the same concept with a fresh wording.",
+    "keywords": [
+      "privacy",
+      "the",
+      "digital",
+      "age",
+      "policy",
+      "roundtable",
+      "deadline",
+      "compliance",
+      "small",
+      "firms",
+      "enforcement",
+      "audit"
+    ],
+    "summary": "The discussion on Privacy in the Digital Age - Policy Roundtable turns contentious around deadlines, support for smaller actors, and whether incremental reform helps or delays. Speakers clash on metrics versus lived experience, then sketch a compromise involving clearer communication and accountability. This updated item keeps the same concept with a fresh wording.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "David",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "My worry with Privacy in the Digital Age - Policy Roundtable is we keep treating symptoms while the incentives stay crooked.",
+          "Still, incremental rules beat paralysis—I've seen Privacy in the Digital Age - Policy Roundtable move when regulators set a floor, not a sermon.",
+          "We should fund enforcement, not just paper; otherwise it's theatre.",
+          "I'll concede enforcement is the hinge—without it, we're debating a brochure."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Emma",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "I disagree that incrementalism is enough; Privacy in the Digital Age - Policy Roundtable needs a hard deadline or industry waits us out.",
+          "Floors help, but one-size rules crush small players—I'd rather see tiered compliance by firm size.",
+          "Deadlines without technical assistance just shift costs onto workers. That's not neutral.",
+          "So we're stuck: you want speed, I want cushioning. That's a real fight, not a misunderstanding."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Frank",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Both of you are half right: deadlines create momentum, but blunt deadlines create backlash.",
+          "Pair the date with a help desk and templates—boring, but it cuts non-compliance that isn't malicious.",
+          "And publish who gets exemptions, or people assume corruption.",
+          "Fine—date plus support plus sunlight. I'm still sceptical it'll survive politics."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 105,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0069.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393e6"
+    },
+    "id": 70,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0070",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Four-Day Work Week. This version is regenerated for additional practice.",
+    "topic": "Four-Day Work Week. This version is regenerated for additional practice.",
+    "keywords": [
+      "four",
+      "day",
+      "work",
+      "week",
+      "urgency",
+      "evaluation",
+      "funding",
+      "appeals",
+      "transparency",
+      "compromise"
+    ],
+    "summary": "On Four-Day Work Week, one speaker attacks hype versus funding; another demands urgency over slow pilots. They argue about evaluation independence and appeals, then settle loosely on publishing failures as well as wins. This version is regenerated for additional practice.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Grace",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "I think Four-Day Work Week is overhyped in the press and underfunded in practice—classic mismatch.",
+          "That doesn't mean do nothing; it means match ambition to staffing budgets.",
+          "I'd ring-fence evaluation money so the programme can't eat its own measurement.",
+          "We can argue hype forever; I'd rather steal money from glossy launches and pay evaluators."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Henry",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "You're underestimating urgency—delay on Four-Day Work Week has real casualties, not just 'implementation details'.",
+          "Ring-fencing sounds neat until finance raids it next year. I've watched that movie.",
+          "If we wait for perfect staffing, we wait forever. Start messy, fix while moving.",
+          "So no, I'm not signing up for slow pilot purism when people need relief now."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Ivy",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Hot take: you're both describing the same organisation under stress—speed and rigour pull opposite ways.",
+          "Protect a tiny evaluation unit politically—give it a boss who reports outside the programme.",
+          "And be honest in public: partial fixes now, fuller fix next budget. People handle truth better than spin.",
+          "I'll back that compromise if the messy start includes a real appeals process. No appeals, no legitimacy."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 104,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0070.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393e7"
+    },
+    "id": 71,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0071",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Housing Affordability. This variant is included as a newly generated record.",
+    "topic": "Housing Affordability. This variant is included as a newly generated record.",
+    "keywords": [
+      "housing",
+      "affordability",
+      "trust",
+      "delivery",
+      "failure",
+      "verification",
+      "institutions",
+      "honesty"
+    ],
+    "summary": "Trust and delivery trade-offs shape Housing Affordability: repair versus action. They agree on parallel small wins and third-party verification, without pretending trust is fixed quickly. This variant is included as a newly generated record.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Sam",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "I think we're underestimating how much Housing Affordability depends on trust in institutions that people already doubt.",
+          "Repair trust first—smaller promises kept beat grand promises broken.",
+          "That might mean slower visible progress. I'm okay with that.",
+          "Speed without trust is just louder failure."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Tina",
+        "voice": "en-GB-Neural2-B",
+        "lines": [
+          "Trust isn't a prerequisite you can manufacture in a workshop—it's earned by delivering services.",
+          "Waiting for trust can become an excuse to stall Housing Affordability indefinitely.",
+          "I'd ship a narrow win fast, even modest, and point to it.",
+          "Small visible wins, yes—but don't pretend a ribbon-cutting fixes structural distrust."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Uma",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "Maybe the sequence is parallel: deliver something tangible while running honest repair on process.",
+          "Name failures publicly—people respect that more than cheerleading.",
+          "Third-party verification helps—NGOs, auditors, not only government press offices.",
+          "I'll sign up for parallel delivery and honest failure logs. Still hard, but less insulting than spin."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 89,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0071.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393e8"
+    },
+    "id": 72,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0072",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Single-Use Plastics Ban - Policy Roundtable. This updated item keeps the same concept with a fresh wording.",
+    "topic": "Single-Use Plastics Ban - Policy Roundtable. This updated item keeps the same concept with a fresh wording.",
+    "keywords": [
+      "single",
+      "use",
+      "plastics",
+      "ban",
+      "policy",
+      "roundtable",
+      "consultation",
+      "time",
+      "citizens",
+      "process",
+      "review",
+      "fairness"
+    ],
+    "summary": "Values versus speed frames Single-Use Plastics Ban - Policy Roundtable: participation versus decision deadlines. They argue, then accept bounded consultation with published raw input and time limits. This updated item keeps the same concept with a fresh wording.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Jack",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "Can we admit Single-Use Plastics Ban - Policy Roundtable isn't a technical fix only—it's values in disguise?",
+          "Which is why I want public deliberation, not just expert panels.",
+          "Experts matter, but they disagree too; hiding disagreement doesn't help citizens.",
+          "I'll keep pushing participation even if it slows the rollout slightly."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Kate",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Participation can slow things to death—sometimes you need a decision, not another workshop on Single-Use Plastics Ban - Policy Roundtable.",
+          "Democracy isn't a luxury, but neither is missing a legislative window.",
+          "I'd time-box consultation: eight weeks, then decide, with written reasons.",
+          "If you don't cap it, organised interests capture the process. I've seen it."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Leo",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "Time-boxing is sensible; so is publishing raw comments, not cherry-picked summaries.",
+          "And pay participants for serious engagement—otherwise you hear only the loud and retired.",
+          "After the cap, allow one judicial or ombudsman review on process fairness—not on policy merits.",
+          "That's workable. I still think we'll argue about Single-Use Plastics Ban - Policy Roundtable next year, but at least it won't be covert."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 92,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0072.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393e9"
+    },
+    "id": 73,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0073",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Screen Time for Children - Policy Roundtable. This version is regenerated for additional practice.",
+    "topic": "Screen Time for Children - Policy Roundtable. This version is regenerated for additional practice.",
+    "keywords": [
+      "screen",
+      "time",
+      "for",
+      "children",
+      "policy",
+      "roundtable",
+      "trust",
+      "delivery",
+      "failure",
+      "verification",
+      "institutions",
+      "honesty"
+    ],
+    "summary": "Trust and delivery trade-offs shape Screen Time for Children - Policy Roundtable: repair versus action. They agree on parallel small wins and third-party verification, without pretending trust is fixed quickly. This version is regenerated for additional practice.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Sam",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "I think we're underestimating how much Screen Time for Children - Policy Roundtable depends on trust in institutions that people already doubt.",
+          "Repair trust first—smaller promises kept beat grand promises broken.",
+          "That might mean slower visible progress. I'm okay with that.",
+          "Speed without trust is just louder failure."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Tina",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "Trust isn't a prerequisite you can manufacture in a workshop—it's earned by delivering services.",
+          "Waiting for trust can become an excuse to stall Screen Time for Children - Policy Roundtable indefinitely.",
+          "I'd ship a narrow win fast, even modest, and point to it.",
+          "Small visible wins, yes—but don't pretend a ribbon-cutting fixes structural distrust."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Uma",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Maybe the sequence is parallel: deliver something tangible while running honest repair on process.",
+          "Name failures publicly—people respect that more than cheerleading.",
+          "Third-party verification helps—NGOs, auditors, not only government press offices.",
+          "I'll sign up for parallel delivery and honest failure logs. Still hard, but less insulting than spin."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 105,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0073.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393ea"
+    },
+    "id": 74,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0074",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Censorship and Free Speech Online - Policy Roundtable. This variant is included as a newly generated record.",
+    "topic": "Censorship and Free Speech Online - Policy Roundtable. This variant is included as a newly generated record.",
+    "keywords": [
+      "censorship",
+      "and",
+      "free",
+      "speech",
+      "online",
+      "policy",
+      "roundtable",
+      "consultation",
+      "time",
+      "citizens",
+      "process",
+      "review"
+    ],
+    "summary": "Values versus speed frames Censorship and Free Speech Online - Policy Roundtable: participation versus decision deadlines. They argue, then accept bounded consultation with published raw input and time limits. This variant is included as a newly generated record.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Jack",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "Can we admit Censorship and Free Speech Online - Policy Roundtable isn't a technical fix only—it's values in disguise?",
+          "Which is why I want public deliberation, not just expert panels.",
+          "Experts matter, but they disagree too; hiding disagreement doesn't help citizens.",
+          "I'll keep pushing participation even if it slows the rollout slightly."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Kate",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Participation can slow things to death—sometimes you need a decision, not another workshop on Censorship and Free Speech Online - Policy Roundtable.",
+          "Democracy isn't a luxury, but neither is missing a legislative window.",
+          "I'd time-box consultation: eight weeks, then decide, with written reasons.",
+          "If you don't cap it, organised interests capture the process. I've seen it."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Leo",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "Time-boxing is sensible; so is publishing raw comments, not cherry-picked summaries.",
+          "And pay participants for serious engagement—otherwise you hear only the loud and retired.",
+          "After the cap, allow one judicial or ombudsman review on process fairness—not on policy merits.",
+          "That's workable. I still think we'll argue about Censorship and Free Speech Online - Policy Roundtable next year, but at least it won't be covert."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 102,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0074.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393eb"
+    },
+    "id": 75,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0075",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Social Media and Mental Health - Stakeholder Forum. This updated item keeps the same concept with a fresh wording.",
+    "topic": "Social Media and Mental Health - Stakeholder Forum. This updated item keeps the same concept with a fresh wording.",
+    "keywords": [
+      "social",
+      "media",
+      "and",
+      "mental",
+      "health",
+      "stakeholder",
+      "forum",
+      "debate",
+      "disagree",
+      "evidence",
+      "tradeoffs",
+      "pilots"
+    ],
+    "summary": "Panellists dispute how to measure and fund Social Media and Mental Health - Stakeholder Forum, with one side stressing pilots and evidence and another warning about pace and unfair burdens. A third voice pushes transparency and independent review. They do not fully resolve the tension but agree bad implementation would waste trust. This updated item keeps the same concept with a fresh wording.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Alice",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "Honestly, I'd start with Social Media and Mental Health - Stakeholder Forum by asking who actually benefits when we measure success the same way for every job.",
+          "Fair, but the hybrid studies on Social Media and Mental Health - Stakeholder Forum aren't worthless—they're just noisy, and noisy data still beats gut feeling sometimes.",
+          "Practically, I'd pilot it in one unit and publish attrition and wellbeing alongside output, not instead of it.",
+          "So I think we agree on testing, even if we disagree on how much to read into early numbers."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Brian",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "I get the instinct, but I don't buy that Social Media and Mental Health - Stakeholder Forum can be scored fairly across teams—some work only shows up when something breaks.",
+          "That 'noisy data' line worries me: it gets used to justify quick mandates without fixing who pays for equipment and quiet space.",
+          "If you pilot, fund IT and childcare support first, or you're measuring privilege, not policy.",
+          "I wouldn't call what we have 'agreement'—I'd call it a ceasefire until someone independent audits the pilot."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Clara",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "You're talking past each other a bit: one wants metrics, the other wants humility about metrics. Both can be true.",
+          "International examples of Social Media and Mental Health - Stakeholder Forum fall apart when agencies issue three different guidance documents in one quarter.",
+          "Communicate trade-offs in plain language—if you hide the losers, the losers will shout later.",
+          "I'll settle for that: publish the misses, not just the wins, and reconvene after one full evaluation cycle."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 109,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0075.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393ec"
+    },
+    "id": 76,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0076",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Corporate Tax Avoidance - Policy Roundtable. This version is regenerated for additional practice.",
+    "topic": "Corporate Tax Avoidance - Policy Roundtable. This version is regenerated for additional practice.",
+    "keywords": [
+      "corporate",
+      "tax",
+      "avoidance",
+      "policy",
+      "roundtable",
+      "deadline",
+      "compliance",
+      "small",
+      "firms",
+      "enforcement",
+      "audit",
+      "tension"
+    ],
+    "summary": "The discussion on Corporate Tax Avoidance - Policy Roundtable turns contentious around deadlines, support for smaller actors, and whether incremental reform helps or delays. Speakers clash on metrics versus lived experience, then sketch a compromise involving clearer communication and accountability. This version is regenerated for additional practice.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "David",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "My worry with Corporate Tax Avoidance - Policy Roundtable is we keep treating symptoms while the incentives stay crooked.",
+          "Still, incremental rules beat paralysis—I've seen Corporate Tax Avoidance - Policy Roundtable move when regulators set a floor, not a sermon.",
+          "We should fund enforcement, not just paper; otherwise it's theatre.",
+          "I'll concede enforcement is the hinge—without it, we're debating a brochure."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Emma",
+        "voice": "en-GB-Neural2-B",
+        "lines": [
+          "I disagree that incrementalism is enough; Corporate Tax Avoidance - Policy Roundtable needs a hard deadline or industry waits us out.",
+          "Floors help, but one-size rules crush small players—I'd rather see tiered compliance by firm size.",
+          "Deadlines without technical assistance just shift costs onto workers. That's not neutral.",
+          "So we're stuck: you want speed, I want cushioning. That's a real fight, not a misunderstanding."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Frank",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "Both of you are half right: deadlines create momentum, but blunt deadlines create backlash.",
+          "Pair the date with a help desk and templates—boring, but it cuts non-compliance that isn't malicious.",
+          "And publish who gets exemptions, or people assume corruption.",
+          "Fine—date plus support plus sunlight. I'm still sceptical it'll survive politics."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 101,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0076.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393ed"
+    },
+    "id": 77,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0077",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Electric Vehicles and Infrastructure - Policy Roundtable. This variant is included as a newly generated record.",
+    "topic": "Electric Vehicles and Infrastructure - Policy Roundtable. This variant is included as a newly generated record.",
+    "keywords": [
+      "electric",
+      "vehicles",
+      "and",
+      "infrastructure",
+      "policy",
+      "roundtable",
+      "rules",
+      "guidance",
+      "stability",
+      "updates",
+      "cadence",
+      "training"
+    ],
+    "summary": "Rule stability versus evidence updates splits the panel on Electric Vehicles and Infrastructure - Policy Roundtable. They land on a scheduled review calendar and training before changes. This variant is included as a newly generated record.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Paul",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "From the field, Electric Vehicles and Infrastructure - Policy Roundtable fails when front-line staff get a new form every month.",
+          "Stabilise the rules for two years—let people learn the dance.",
+          "Churn in guidance is a hidden tax on compliance.",
+          "Stability isn't sexy; it's load-bearing."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Quinn",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "I hear you, but stable can mean frozen—sometimes Electric Vehicles and Infrastructure - Policy Roundtable needs updates when evidence flips.",
+          "Two years of wrong rules is expensive too—ask anyone who implemented the old standard.",
+          "I'd rather version software-style: clear changelog, predictable cadence.",
+          "So I'm against a blanket freeze; I'm for predictable release rhythm."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Rachel",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "You're arguing cadence versus stability—publish a calendar: major review every 24 months, patch window quarterly.",
+          "Train helpdesks before each patch; don't dump on municipalities Friday afternoon.",
+          "And measure confusion directly—survey implementers, not just headlines.",
+          "I can live with that calendar. I still think politics will break it, but try."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 107,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0077.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393ee"
+    },
+    "id": 78,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0078",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Mental Health Support in Schools - Policy Roundtable. This updated item keeps the same concept with a fresh wording.",
+    "topic": "Mental Health Support in Schools - Policy Roundtable. This updated item keeps the same concept with a fresh wording.",
+    "keywords": [
+      "mental",
+      "health",
+      "support",
+      "schools",
+      "policy",
+      "roundtable",
+      "budget",
+      "revenue",
+      "cost",
+      "tax",
+      "sunset",
+      "cashflow"
+    ],
+    "summary": "Funding and honesty dominate Mental Health Support in Schools - Policy Roundtable: blunt talk about line items clashes with coalition-building. They converge partly on publishing costs and renewal votes. This updated item keeps the same concept with a fresh wording.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Mia",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "I'll be blunt: Mental Health Support in Schools - Policy Roundtable gets used as a slogan by people who won't pay for it.",
+          "Show me the line item, not the press release.",
+          "If the money isn't there, say so—voters aren't children.",
+          "Transparency on cost is the least we owe."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Noah",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "Blunt is fine, but shaming doesn't move budgets—coalitions do, and you're not building any with that tone.",
+          "Revenue options exist: polluter pays, progressive fees—pick one and defend it.",
+          "I won't apologise for asking who gets taxed. Someone always does.",
+          "We can fight about fairness of funding without pretending it's free."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Olivia",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Tone aside, you're circling the same point: Mental Health Support in Schools - Policy Roundtable needs a visible funding mechanism.",
+          "Publish a ten-year cash-flow alongside the policy. If it goes red, say where you'll cut or tax.",
+          "Sunset clauses help—force a vote to renew instead of drifting forever.",
+          "Agreed on publishing cash-flow; I'm less sure sunset helps complex systems, but we can test it."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 101,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0078.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393ef"
+    },
+    "id": 79,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0079",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Universal Basic Income. This version is regenerated for additional practice.",
+    "topic": "Universal Basic Income. This version is regenerated for additional practice.",
+    "keywords": [
+      "universal",
+      "basic",
+      "income",
+      "rules",
+      "guidance",
+      "stability",
+      "updates",
+      "cadence",
+      "training"
+    ],
+    "summary": "Rule stability versus evidence updates splits the panel on Universal Basic Income. They land on a scheduled review calendar and training before changes. This version is regenerated for additional practice.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Paul",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "From the field, Universal Basic Income fails when front-line staff get a new form every month.",
+          "Stabilise the rules for two years—let people learn the dance.",
+          "Churn in guidance is a hidden tax on compliance.",
+          "Stability isn't sexy; it's load-bearing."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Quinn",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "I hear you, but stable can mean frozen—sometimes Universal Basic Income needs updates when evidence flips.",
+          "Two years of wrong rules is expensive too—ask anyone who implemented the old standard.",
+          "I'd rather version software-style: clear changelog, predictable cadence.",
+          "So I'm against a blanket freeze; I'm for predictable release rhythm."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Rachel",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "You're arguing cadence versus stability—publish a calendar: major review every 24 months, patch window quarterly.",
+          "Train helpdesks before each patch; don't dump on municipalities Friday afternoon.",
+          "And measure confusion directly—survey implementers, not just headlines.",
+          "I can live with that calendar. I still think politics will break it, but try."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 96,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0079.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393f0"
+    },
+    "id": 80,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0080",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Government Surveillance and Security - Policy Roundtable. This variant is included as a newly generated record.",
+    "topic": "Government Surveillance and Security - Policy Roundtable. This variant is included as a newly generated record.",
+    "keywords": [
+      "government",
+      "surveillance",
+      "and",
+      "security",
+      "policy",
+      "roundtable",
+      "urgency",
+      "evaluation",
+      "funding",
+      "appeals",
+      "transparency",
+      "compromise"
+    ],
+    "summary": "On Government Surveillance and Security - Policy Roundtable, one speaker attacks hype versus funding; another demands urgency over slow pilots. They argue about evaluation independence and appeals, then settle loosely on publishing failures as well as wins. This variant is included as a newly generated record.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Grace",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "I think Government Surveillance and Security - Policy Roundtable is overhyped in the press and underfunded in practice—classic mismatch.",
+          "That doesn't mean do nothing; it means match ambition to staffing budgets.",
+          "I'd ring-fence evaluation money so the programme can't eat its own measurement.",
+          "We can argue hype forever; I'd rather steal money from glossy launches and pay evaluators."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Henry",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "You're underestimating urgency—delay on Government Surveillance and Security - Policy Roundtable has real casualties, not just 'implementation details'.",
+          "Ring-fencing sounds neat until finance raids it next year. I've watched that movie.",
+          "If we wait for perfect staffing, we wait forever. Start messy, fix while moving.",
+          "So no, I'm not signing up for slow pilot purism when people need relief now."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Ivy",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "Hot take: you're both describing the same organisation under stress—speed and rigour pull opposite ways.",
+          "Protect a tiny evaluation unit politically—give it a boss who reports outside the programme.",
+          "And be honest in public: partial fixes now, fuller fix next budget. People handle truth better than spin.",
+          "I'll back that compromise if the messy start includes a real appeals process. No appeals, no legitimacy."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 107,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0080.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393f1"
+    },
+    "id": 81,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0081",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Free Public Transport. This updated item keeps the same concept with a fresh wording.",
+    "topic": "Free Public Transport. This updated item keeps the same concept with a fresh wording.",
+    "keywords": [
+      "free",
+      "public",
+      "transport",
+      "budget",
+      "revenue",
+      "cost",
+      "tax",
+      "sunset",
+      "cashflow"
+    ],
+    "summary": "Funding and honesty dominate Free Public Transport: blunt talk about line items clashes with coalition-building. They converge partly on publishing costs and renewal votes. This updated item keeps the same concept with a fresh wording.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Mia",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "I'll be blunt: Free Public Transport gets used as a slogan by people who won't pay for it.",
+          "Show me the line item, not the press release.",
+          "If the money isn't there, say so—voters aren't children.",
+          "Transparency on cost is the least we owe."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Noah",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "Blunt is fine, but shaming doesn't move budgets—coalitions do, and you're not building any with that tone.",
+          "Revenue options exist: polluter pays, progressive fees—pick one and defend it.",
+          "I won't apologise for asking who gets taxed. Someone always does.",
+          "We can fight about fairness of funding without pretending it's free."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Olivia",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Tone aside, you're circling the same point: Free Public Transport needs a visible funding mechanism.",
+          "Publish a ten-year cash-flow alongside the policy. If it goes red, say where you'll cut or tax.",
+          "Sunset clauses help—force a vote to renew instead of drifting forever.",
+          "Agreed on publishing cash-flow; I'm less sure sunset helps complex systems, but we can test it."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 90,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0081.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393f2"
+    },
+    "id": 82,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0082",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Immigration and Labour Markets - Policy Roundtable. This version is regenerated for additional practice.",
+    "topic": "Immigration and Labour Markets - Policy Roundtable. This version is regenerated for additional practice.",
+    "keywords": [
+      "immigration",
+      "and",
+      "labour",
+      "markets",
+      "policy",
+      "roundtable",
+      "local",
+      "national",
+      "data",
+      "inequality",
+      "floor",
+      "complexity"
+    ],
+    "summary": "Local disaggregation versus national simplicity drives debate on Immigration and Labour Markets - Policy Roundtable. They sketch a national floor with transparent regional maps and capped local add-ons. This version is regenerated for additional practice.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Victor",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "If we only talk about Immigration and Labour Markets - Policy Roundtable in national averages, we'll miss who's getting crushed locally.",
+          "Disaggregate data by region and income or don't bother.",
+          "Uniform policy with unequal pain isn't fair policy.",
+          "I'll die on that hill—averages lie."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Wendy",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Disaggregation is expensive and can be weaponised—every mayor will lobby for carve-outs.",
+          "You'll turn Immigration and Labour Markets - Policy Roundtable into a patchwork that nobody can navigate.",
+          "Sometimes blunt national rules protect weaker regions from local elites.",
+          "I push back on romanticising local nuance—it's often inequality with a postcode."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Xavier",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "You're both pointing at real failure modes: hiding local pain versus fragmenting rules.",
+          "National floor, local add-ons with capped complexity—boring hybrid.",
+          "Publish a map of outcomes so citizens see variance without needing a law degree.",
+          "That's clunky but honest. I don't love it, but I prefer clunky to blind or chaotic."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 103,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0082.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393f3"
+    },
+    "id": 83,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0083",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Gig Economy and Workers' Rights. This variant is included as a newly generated record.",
+    "topic": "Gig Economy and Workers' Rights. This variant is included as a newly generated record.",
+    "keywords": [
+      "gig",
+      "economy",
+      "and",
+      "workers",
+      "rights",
+      "urgency",
+      "evaluation",
+      "funding",
+      "appeals",
+      "transparency",
+      "compromise"
+    ],
+    "summary": "On Gig Economy and Workers' Rights, one speaker attacks hype versus funding; another demands urgency over slow pilots. They argue about evaluation independence and appeals, then settle loosely on publishing failures as well as wins. This variant is included as a newly generated record.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Grace",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "I think Gig Economy and Workers' Rights is overhyped in the press and underfunded in practice—classic mismatch.",
+          "That doesn't mean do nothing; it means match ambition to staffing budgets.",
+          "I'd ring-fence evaluation money so the programme can't eat its own measurement.",
+          "We can argue hype forever; I'd rather steal money from glossy launches and pay evaluators."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Henry",
+        "voice": "en-GB-Neural2-B",
+        "lines": [
+          "You're underestimating urgency—delay on Gig Economy and Workers' Rights has real casualties, not just 'implementation details'.",
+          "Ring-fencing sounds neat until finance raids it next year. I've watched that movie.",
+          "If we wait for perfect staffing, we wait forever. Start messy, fix while moving.",
+          "So no, I'm not signing up for slow pilot purism when people need relief now."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Ivy",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "Hot take: you're both describing the same organisation under stress—speed and rigour pull opposite ways.",
+          "Protect a tiny evaluation unit politically—give it a boss who reports outside the programme.",
+          "And be honest in public: partial fixes now, fuller fix next budget. People handle truth better than spin.",
+          "I'll back that compromise if the messy start includes a real appeals process. No appeals, no legitimacy."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 89,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0083.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393f4"
+    },
+    "id": 84,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0084",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Privacy in the Digital Age. This updated item keeps the same concept with a fresh wording.",
+    "topic": "Privacy in the Digital Age. This updated item keeps the same concept with a fresh wording.",
+    "keywords": [
+      "privacy",
+      "the",
+      "digital",
+      "age",
+      "local",
+      "national",
+      "data",
+      "inequality",
+      "floor",
+      "complexity"
+    ],
+    "summary": "Local disaggregation versus national simplicity drives debate on Privacy in the Digital Age. They sketch a national floor with transparent regional maps and capped local add-ons. This updated item keeps the same concept with a fresh wording.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Victor",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "If we only talk about Privacy in the Digital Age in national averages, we'll miss who's getting crushed locally.",
+          "Disaggregate data by region and income or don't bother.",
+          "Uniform policy with unequal pain isn't fair policy.",
+          "I'll die on that hill—averages lie."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Wendy",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Disaggregation is expensive and can be weaponised—every mayor will lobby for carve-outs.",
+          "You'll turn Privacy in the Digital Age into a patchwork that nobody can navigate.",
+          "Sometimes blunt national rules protect weaker regions from local elites.",
+          "I push back on romanticising local nuance—it's often inequality with a postcode."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Xavier",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "You're both pointing at real failure modes: hiding local pain versus fragmenting rules.",
+          "National floor, local add-ons with capped complexity—boring hybrid.",
+          "Publish a map of outcomes so citizens see variance without needing a law degree.",
+          "That's clunky but honest. I don't love it, but I prefer clunky to blind or chaotic."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 89,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0084.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393f5"
+    },
+    "id": 85,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0085",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Gig Economy and Workers' Rights. This version is regenerated for additional practice.",
+    "topic": "Gig Economy and Workers' Rights. This version is regenerated for additional practice.",
+    "keywords": [
+      "gig",
+      "economy",
+      "and",
+      "workers",
+      "rights",
+      "urgency",
+      "evaluation",
+      "funding",
+      "appeals",
+      "transparency",
+      "compromise"
+    ],
+    "summary": "On Gig Economy and Workers' Rights, one speaker attacks hype versus funding; another demands urgency over slow pilots. They argue about evaluation independence and appeals, then settle loosely on publishing failures as well as wins. This version is regenerated for additional practice.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Grace",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "I think Gig Economy and Workers' Rights is overhyped in the press and underfunded in practice—classic mismatch.",
+          "That doesn't mean do nothing; it means match ambition to staffing budgets.",
+          "I'd ring-fence evaluation money so the programme can't eat its own measurement.",
+          "We can argue hype forever; I'd rather steal money from glossy launches and pay evaluators."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Henry",
+        "voice": "en-GB-Neural2-B",
+        "lines": [
+          "You're underestimating urgency—delay on Gig Economy and Workers' Rights has real casualties, not just 'implementation details'.",
+          "Ring-fencing sounds neat until finance raids it next year. I've watched that movie.",
+          "If we wait for perfect staffing, we wait forever. Start messy, fix while moving.",
+          "So no, I'm not signing up for slow pilot purism when people need relief now."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Ivy",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "Hot take: you're both describing the same organisation under stress—speed and rigour pull opposite ways.",
+          "Protect a tiny evaluation unit politically—give it a boss who reports outside the programme.",
+          "And be honest in public: partial fixes now, fuller fix next budget. People handle truth better than spin.",
+          "I'll back that compromise if the messy start includes a real appeals process. No appeals, no legitimacy."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 89,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0085.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393f6"
+    },
+    "id": 86,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0086",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Automation and Job Displacement. This variant is included as a newly generated record.",
+    "topic": "Automation and Job Displacement. This variant is included as a newly generated record.",
+    "keywords": [
+      "automation",
+      "and",
+      "job",
+      "displacement",
+      "consultation",
+      "time",
+      "citizens",
+      "process",
+      "review",
+      "fairness"
+    ],
+    "summary": "Values versus speed frames Automation and Job Displacement: participation versus decision deadlines. They argue, then accept bounded consultation with published raw input and time limits. This variant is included as a newly generated record.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Jack",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Can we admit Automation and Job Displacement isn't a technical fix only—it's values in disguise?",
+          "Which is why I want public deliberation, not just expert panels.",
+          "Experts matter, but they disagree too; hiding disagreement doesn't help citizens.",
+          "I'll keep pushing participation even if it slows the rollout slightly."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Kate",
+        "voice": "en-GB-Neural2-B",
+        "lines": [
+          "Participation can slow things to death—sometimes you need a decision, not another workshop on Automation and Job Displacement.",
+          "Democracy isn't a luxury, but neither is missing a legislative window.",
+          "I'd time-box consultation: eight weeks, then decide, with written reasons.",
+          "If you don't cap it, organised interests capture the process. I've seen it."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Leo",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "Time-boxing is sensible; so is publishing raw comments, not cherry-picked summaries.",
+          "And pay participants for serious engagement—otherwise you hear only the loud and retired.",
+          "After the cap, allow one judicial or ombudsman review on process fairness—not on policy merits.",
+          "That's workable. I still think we'll argue about Automation and Job Displacement next year, but at least it won't be covert."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 91,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0086.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393f7"
+    },
+    "id": 87,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0087",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Renewable Energy Transition - Policy Roundtable. This updated item keeps the same concept with a fresh wording.",
+    "topic": "Renewable Energy Transition - Policy Roundtable. This updated item keeps the same concept with a fresh wording.",
+    "keywords": [
+      "renewable",
+      "energy",
+      "transition",
+      "policy",
+      "roundtable",
+      "rules",
+      "guidance",
+      "stability",
+      "updates",
+      "cadence",
+      "training"
+    ],
+    "summary": "Rule stability versus evidence updates splits the panel on Renewable Energy Transition - Policy Roundtable. They land on a scheduled review calendar and training before changes. This updated item keeps the same concept with a fresh wording.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Paul",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "From the field, Renewable Energy Transition - Policy Roundtable fails when front-line staff get a new form every month.",
+          "Stabilise the rules for two years—let people learn the dance.",
+          "Churn in guidance is a hidden tax on compliance.",
+          "Stability isn't sexy; it's load-bearing."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Quinn",
+        "voice": "en-GB-Neural2-B",
+        "lines": [
+          "I hear you, but stable can mean frozen—sometimes Renewable Energy Transition - Policy Roundtable needs updates when evidence flips.",
+          "Two years of wrong rules is expensive too—ask anyone who implemented the old standard.",
+          "I'd rather version software-style: clear changelog, predictable cadence.",
+          "So I'm against a blanket freeze; I'm for predictable release rhythm."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Rachel",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "You're arguing cadence versus stability—publish a calendar: major review every 24 months, patch window quarterly.",
+          "Train helpdesks before each patch; don't dump on municipalities Friday afternoon.",
+          "And measure confusion directly—survey implementers, not just headlines.",
+          "I can live with that calendar. I still think politics will break it, but try."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 107,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0087.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393f8"
+    },
+    "id": 88,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0088",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Privacy in the Digital Age - Policy Roundtable. This version is regenerated for additional practice.",
+    "topic": "Privacy in the Digital Age - Policy Roundtable. This version is regenerated for additional practice.",
+    "keywords": [
+      "privacy",
+      "the",
+      "digital",
+      "age",
+      "policy",
+      "roundtable",
+      "deadline",
+      "compliance",
+      "small",
+      "firms",
+      "enforcement",
+      "audit"
+    ],
+    "summary": "The discussion on Privacy in the Digital Age - Policy Roundtable turns contentious around deadlines, support for smaller actors, and whether incremental reform helps or delays. Speakers clash on metrics versus lived experience, then sketch a compromise involving clearer communication and accountability. This version is regenerated for additional practice.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "David",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "My worry with Privacy in the Digital Age - Policy Roundtable is we keep treating symptoms while the incentives stay crooked.",
+          "Still, incremental rules beat paralysis—I've seen Privacy in the Digital Age - Policy Roundtable move when regulators set a floor, not a sermon.",
+          "We should fund enforcement, not just paper; otherwise it's theatre.",
+          "I'll concede enforcement is the hinge—without it, we're debating a brochure."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Emma",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "I disagree that incrementalism is enough; Privacy in the Digital Age - Policy Roundtable needs a hard deadline or industry waits us out.",
+          "Floors help, but one-size rules crush small players—I'd rather see tiered compliance by firm size.",
+          "Deadlines without technical assistance just shift costs onto workers. That's not neutral.",
+          "So we're stuck: you want speed, I want cushioning. That's a real fight, not a misunderstanding."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Frank",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Both of you are half right: deadlines create momentum, but blunt deadlines create backlash.",
+          "Pair the date with a help desk and templates—boring, but it cuts non-compliance that isn't malicious.",
+          "And publish who gets exemptions, or people assume corruption.",
+          "Fine—date plus support plus sunlight. I'm still sceptical it'll survive politics."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 105,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0088.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393f9"
+    },
+    "id": 89,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0089",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Automation and Job Displacement - Policy Roundtable. This variant is included as a newly generated record.",
+    "topic": "Automation and Job Displacement - Policy Roundtable. This variant is included as a newly generated record.",
+    "keywords": [
+      "automation",
+      "and",
+      "job",
+      "displacement",
+      "policy",
+      "roundtable",
+      "rules",
+      "guidance",
+      "stability",
+      "updates",
+      "cadence",
+      "training"
+    ],
+    "summary": "Rule stability versus evidence updates splits the panel on Automation and Job Displacement - Policy Roundtable. They land on a scheduled review calendar and training before changes. This variant is included as a newly generated record.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Paul",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "From the field, Automation and Job Displacement - Policy Roundtable fails when front-line staff get a new form every month.",
+          "Stabilise the rules for two years—let people learn the dance.",
+          "Churn in guidance is a hidden tax on compliance.",
+          "Stability isn't sexy; it's load-bearing."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Quinn",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "I hear you, but stable can mean frozen—sometimes Automation and Job Displacement - Policy Roundtable needs updates when evidence flips.",
+          "Two years of wrong rules is expensive too—ask anyone who implemented the old standard.",
+          "I'd rather version software-style: clear changelog, predictable cadence.",
+          "So I'm against a blanket freeze; I'm for predictable release rhythm."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Rachel",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "You're arguing cadence versus stability—publish a calendar: major review every 24 months, patch window quarterly.",
+          "Train helpdesks before each patch; don't dump on municipalities Friday afternoon.",
+          "And measure confusion directly—survey implementers, not just headlines.",
+          "I can live with that calendar. I still think politics will break it, but try."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 106,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0089.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99393fa"
+    },
+    "id": 90,
+    "skill": "summarise_group_discussion",
+    "name": "summarizegroupdiscussion_0090",
+    "role": 10,
+    "title": "PTE Summarise Group Discussion - Remote Healthcare and Telemedicine - Policy Roundtable. This updated item keeps the same concept with a fresh wording.",
+    "topic": "Remote Healthcare and Telemedicine - Policy Roundtable. This updated item keeps the same concept with a fresh wording.",
+    "keywords": [
+      "remote",
+      "healthcare",
+      "and",
+      "telemedicine",
+      "policy",
+      "roundtable",
+      "urgency",
+      "evaluation",
+      "funding",
+      "appeals",
+      "transparency",
+      "compromise"
+    ],
+    "summary": "On Remote Healthcare and Telemedicine - Policy Roundtable, one speaker attacks hype versus funding; another demands urgency over slow pilots. They argue about evaluation independence and appeals, then settle loosely on publishing failures as well as wins. This updated item keeps the same concept with a fresh wording.",
+    "speakers": [
+      {
+        "id": "speaker_1",
+        "name": "Grace",
+        "voice": "en-GB-Neural2-C",
+        "lines": [
+          "I think Remote Healthcare and Telemedicine - Policy Roundtable is overhyped in the press and underfunded in practice—classic mismatch.",
+          "That doesn't mean do nothing; it means match ambition to staffing budgets.",
+          "I'd ring-fence evaluation money so the programme can't eat its own measurement.",
+          "We can argue hype forever; I'd rather steal money from glossy launches and pay evaluators."
+        ]
+      },
+      {
+        "id": "speaker_2",
+        "name": "Henry",
+        "voice": "en-US-Neural2-F",
+        "lines": [
+          "You're underestimating urgency—delay on Remote Healthcare and Telemedicine - Policy Roundtable has real casualties, not just 'implementation details'.",
+          "Ring-fencing sounds neat until finance raids it next year. I've watched that movie.",
+          "If we wait for perfect staffing, we wait forever. Start messy, fix while moving.",
+          "So no, I'm not signing up for slow pilot purism when people need relief now."
+        ]
+      },
+      {
+        "id": "speaker_3",
+        "name": "Ivy",
+        "voice": "en-US-Neural2-D",
+        "lines": [
+          "Hot take: you're both describing the same organisation under stress—speed and rigour pull opposite ways.",
+          "Protect a tiny evaluation unit politically—give it a boss who reports outside the programme.",
+          "And be honest in public: partial fixes now, fuller fix next budget. People handle truth better than spin.",
+          "I'll back that compromise if the messy start includes a real appeals process. No appeals, no legitimacy."
+        ]
+      }
+    ],
+    "metadata": {
+      "task_type": "pte_group_discussion",
+      "difficulty": "medium",
+      "duration_seconds": 100,
+      "intended_use": "PTE Summarise Group Discussion practice"
+    },
+    "audio_path": "summarizegroupdiscussion/summarizegroupdiscussion_0090.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
   }
 ]

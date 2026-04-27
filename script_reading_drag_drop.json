@@ -758,5 +758,1895 @@
       "prolonged"
     ],
     "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384187",
+    "id": 41,
+    "role": 10,
+    "text": [
+      "In democratic systems, voter ",
+      " depends on trust in institutions and accessible polling ",
+      ". Transparent campaign finance rules reduce hidden funding ",
+      " and discourage misinformation. Independent electoral ",
+      " oversee voting procedures and publish results. After elections, peaceful transfers of power rely on public ",
+      "."
+    ],
+    "options": [
+      "sources",
+      "involvement",
+      "bodies",
+      "confidence",
+      "centres"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384188",
+    "id": 42,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "network",
+      "buffers",
+      "health",
+      "production",
+      "supply"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384189",
+    "id": 43,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "patches",
+      "scams",
+      "loss",
+      "identity controls",
+      "traffic"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838418a",
+    "id": 44,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "management",
+      "movements",
+      "links",
+      "health",
+      "communities"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838418b",
+    "id": 45,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "error",
+      "evidence",
+      "integrity",
+      "rigour",
+      "assertions"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838418c",
+    "id": 46,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "system",
+      "yields",
+      "buffers",
+      "markets",
+      "structure"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838418d",
+    "id": 47,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "numbers",
+      "health",
+      "pathways",
+      "policy",
+      "patterns"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838418e",
+    "id": 48,
+    "role": 10,
+    "text": [
+      "In democratic systems, voter ",
+      " depends on trust in institutions and accessible polling ",
+      ". Transparent campaign finance rules reduce hidden funding ",
+      " and discourage misinformation. Independent electoral ",
+      " oversee voting procedures and publish results. After elections, peaceful transfers of power rely on public ",
+      "."
+    ],
+    "options": [
+      "agencies",
+      "streams",
+      "legitimacy",
+      "centres",
+      "engagement"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838418f",
+    "id": 49,
+    "role": 10,
+    "text": [
+      "In democratic systems, voter ",
+      " depends on trust in institutions and accessible polling ",
+      ". Transparent campaign finance rules reduce hidden funding ",
+      " and discourage misinformation. Independent electoral ",
+      " oversee voting procedures and publish results. After elections, peaceful transfers of power rely on public ",
+      "."
+    ],
+    "options": [
+      "involvement",
+      "legitimacy",
+      "stations",
+      "routes",
+      "agencies"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384190",
+    "id": 50,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "statements",
+      "knowledge",
+      "distortion",
+      "integrity",
+      "discipline"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384191",
+    "id": 51,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "harvests",
+      "imports",
+      "system",
+      "storage",
+      "fertility"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384192",
+    "id": 52,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "trade",
+      "yields",
+      "reserves",
+      "chain",
+      "fertility"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384193",
+    "id": 53,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "buffers",
+      "system",
+      "moisture",
+      "output",
+      "supply"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384194",
+    "id": 54,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "attacks",
+      "identity controls",
+      "updates",
+      "loss",
+      "signals"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384195",
+    "id": 55,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "evidence",
+      "integrity",
+      "robustness",
+      "conclusions",
+      "distortion"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384196",
+    "id": 56,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "releases",
+      "attacks",
+      "loss",
+      "verification",
+      "activity"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384197",
+    "id": 57,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "system",
+      "structure",
+      "imports",
+      "storage",
+      "harvests"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384198",
+    "id": 58,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "bias",
+      "precision",
+      "integrity",
+      "understanding",
+      "claims"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e02018384199",
+    "id": 59,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "trade",
+      "system",
+      "health",
+      "harvests",
+      "stocks"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838419a",
+    "id": 60,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "links",
+      "species",
+      "patterns",
+      "use",
+      "stability"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838419b",
+    "id": 61,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "identity controls",
+      "scams",
+      "releases",
+      "traffic",
+      "loss"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838419c",
+    "id": 62,
+    "role": 10,
+    "text": [
+      "Central banks adjust interest rates to influence consumer ",
+      " and reduce persistent inflation. Higher borrowing costs can slow housing ",
+      " and dampen business investment. Policymakers track wage growth, energy prices, and household ",
+      " to calibrate decisions. Clear guidance helps markets form stable ",
+      " about future policy. The goal is sustainable long-term economic ",
+      "."
+    ],
+    "options": [
+      "stability",
+      "certainty",
+      "signals",
+      "costs",
+      "outlays"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838419d",
+    "id": 63,
+    "role": 10,
+    "text": [
+      "Central banks adjust interest rates to influence consumer ",
+      " and reduce persistent inflation. Higher borrowing costs can slow housing ",
+      " and dampen business investment. Policymakers track wage growth, energy prices, and household ",
+      " to calibrate decisions. Clear guidance helps markets form stable ",
+      " about future policy. The goal is sustainable long-term economic ",
+      "."
+    ],
+    "options": [
+      "expansion",
+      "expectations",
+      "outlays",
+      "prices",
+      "certainty"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838419e",
+    "id": 64,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "activity",
+      "attempts",
+      "risk",
+      "updates",
+      "login checks"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e0201838419f",
+    "id": 65,
+    "role": 10,
+    "text": [
+      "In democratic systems, voter ",
+      " depends on trust in institutions and accessible polling ",
+      ". Transparent campaign finance rules reduce hidden funding ",
+      " and discourage misinformation. Independent electoral ",
+      " oversee voting procedures and publish results. After elections, peaceful transfers of power rely on public ",
+      "."
+    ],
+    "options": [
+      "authorities",
+      "stations",
+      "trust",
+      "routes",
+      "participation"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841a0",
+    "id": 66,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "movements",
+      "connections",
+      "resilience",
+      "management",
+      "communities"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841a1",
+    "id": 67,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "fertility",
+      "output",
+      "system",
+      "storage",
+      "markets"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841a2",
+    "id": 68,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "trade",
+      "production",
+      "structure",
+      "buffers",
+      "system"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841a3",
+    "id": 69,
+    "role": 10,
+    "text": [
+      "Central banks adjust interest rates to influence consumer ",
+      " and reduce persistent inflation. Higher borrowing costs can slow housing ",
+      " and dampen business investment. Policymakers track wage growth, energy prices, and household ",
+      " to calibrate decisions. Clear guidance helps markets form stable ",
+      " about future policy. The goal is sustainable long-term economic ",
+      "."
+    ],
+    "options": [
+      "expectations",
+      "spending",
+      "inflation",
+      "sentiment",
+      "progress"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841a4",
+    "id": 70,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "assertions",
+      "integrity",
+      "knowledge",
+      "bias",
+      "discipline"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841a5",
+    "id": 71,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "verification",
+      "risk",
+      "activity",
+      "messages",
+      "releases"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841a6",
+    "id": 72,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "buffers",
+      "supply",
+      "structure",
+      "system",
+      "production"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841a7",
+    "id": 73,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "integrity",
+      "evidence",
+      "distortion",
+      "claims",
+      "rigour"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841a8",
+    "id": 74,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "authentication",
+      "connections",
+      "risk",
+      "attempts",
+      "releases"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841a9",
+    "id": 75,
+    "role": 10,
+    "text": [
+      "Central banks adjust interest rates to influence consumer ",
+      " and reduce persistent inflation. Higher borrowing costs can slow housing ",
+      " and dampen business investment. Policymakers track wage growth, energy prices, and household ",
+      " to calibrate decisions. Clear guidance helps markets form stable ",
+      " about future policy. The goal is sustainable long-term economic ",
+      "."
+    ],
+    "options": [
+      "optimism",
+      "costs",
+      "demand",
+      "progress",
+      "expectations"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841aa",
+    "id": 76,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "scams",
+      "patches",
+      "connections",
+      "authentication",
+      "risk"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841ab",
+    "id": 77,
+    "role": 10,
+    "text": [
+      "Central banks adjust interest rates to influence consumer ",
+      " and reduce persistent inflation. Higher borrowing costs can slow housing ",
+      " and dampen business investment. Policymakers track wage growth, energy prices, and household ",
+      " to calibrate decisions. Clear guidance helps markets form stable ",
+      " about future policy. The goal is sustainable long-term economic ",
+      "."
+    ],
+    "options": [
+      "sentiment",
+      "spending",
+      "progress",
+      "expectations",
+      "prices"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841ac",
+    "id": 78,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "planning",
+      "patterns",
+      "health",
+      "connections",
+      "populations"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841ad",
+    "id": 79,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "policy",
+      "connections",
+      "patterns",
+      "resilience",
+      "populations"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841ae",
+    "id": 80,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "chain",
+      "imports",
+      "output",
+      "fertility",
+      "buffers"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841af",
+    "id": 81,
+    "role": 10,
+    "text": [
+      "Central banks adjust interest rates to influence consumer ",
+      " and reduce persistent inflation. Higher borrowing costs can slow housing ",
+      " and dampen business investment. Policymakers track wage growth, energy prices, and household ",
+      " to calibrate decisions. Clear guidance helps markets form stable ",
+      " about future policy. The goal is sustainable long-term economic ",
+      "."
+    ],
+    "options": [
+      "costs",
+      "spending",
+      "forecasts",
+      "stability",
+      "confidence"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841b0",
+    "id": 82,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "movements",
+      "planning",
+      "links",
+      "communities",
+      "resilience"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841b1",
+    "id": 83,
+    "role": 10,
+    "text": [
+      "Central banks adjust interest rates to influence consumer ",
+      " and reduce persistent inflation. Higher borrowing costs can slow housing ",
+      " and dampen business investment. Policymakers track wage growth, energy prices, and household ",
+      " to calibrate decisions. Clear guidance helps markets form stable ",
+      " about future policy. The goal is sustainable long-term economic ",
+      "."
+    ],
+    "options": [
+      "forecasts",
+      "sentiment",
+      "outlays",
+      "growth",
+      "costs"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841b2",
+    "id": 84,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "communities",
+      "stability",
+      "pathways",
+      "changes",
+      "policy"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841b3",
+    "id": 85,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "connections",
+      "communities",
+      "stability",
+      "changes",
+      "use"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841b4",
+    "id": 86,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "patches",
+      "messages",
+      "activity",
+      "loss",
+      "verification"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841b5",
+    "id": 87,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "login checks",
+      "signals",
+      "fixes",
+      "loss",
+      "messages"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841b6",
+    "id": 88,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "network",
+      "supply",
+      "production",
+      "moisture",
+      "storage"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841b7",
+    "id": 89,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "reliability",
+      "distortion",
+      "claims",
+      "consensus",
+      "rigour"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841b8",
+    "id": 90,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "loss",
+      "signals",
+      "attempts",
+      "login checks",
+      "patches"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841b9",
+    "id": 91,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "imports",
+      "network",
+      "structure",
+      "harvests",
+      "stocks"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841ba",
+    "id": 92,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "attacks",
+      "damage",
+      "login checks",
+      "fixes",
+      "traffic"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841bb",
+    "id": 93,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "loss",
+      "verification",
+      "connections",
+      "updates",
+      "attacks"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841bc",
+    "id": 94,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "use",
+      "communities",
+      "changes",
+      "corridors",
+      "stability"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841bd",
+    "id": 95,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "assertions",
+      "evidence",
+      "precision",
+      "reliability",
+      "error"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841be",
+    "id": 96,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "understanding",
+      "robustness",
+      "confounding",
+      "assertions",
+      "quality"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841bf",
+    "id": 97,
+    "role": 10,
+    "text": [
+      "Central banks adjust interest rates to influence consumer ",
+      " and reduce persistent inflation. Higher borrowing costs can slow housing ",
+      " and dampen business investment. Policymakers track wage growth, energy prices, and household ",
+      " to calibrate decisions. Clear guidance helps markets form stable ",
+      " about future policy. The goal is sustainable long-term economic ",
+      "."
+    ],
+    "options": [
+      "assumptions",
+      "confidence",
+      "inflation",
+      "progress",
+      "outlays"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841c0",
+    "id": 98,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "consensus",
+      "error",
+      "standards",
+      "statements",
+      "rigour"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841c1",
+    "id": 99,
+    "role": 10,
+    "text": [
+      "In democratic systems, voter ",
+      " depends on trust in institutions and accessible polling ",
+      ". Transparent campaign finance rules reduce hidden funding ",
+      " and discourage misinformation. Independent electoral ",
+      " oversee voting procedures and publish results. After elections, peaceful transfers of power rely on public ",
+      "."
+    ],
+    "options": [
+      "locations",
+      "acceptance",
+      "engagement",
+      "commissions",
+      "sources"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841c2",
+    "id": 100,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "evidence",
+      "standards",
+      "assertions",
+      "error",
+      "precision"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841c3",
+    "id": 101,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "bias",
+      "understanding",
+      "reliability",
+      "statements",
+      "precision"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841c4",
+    "id": 102,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "releases",
+      "messages",
+      "authentication",
+      "signals",
+      "damage"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841c5",
+    "id": 103,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "health",
+      "pathways",
+      "planning",
+      "trends",
+      "communities"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841c6",
+    "id": 104,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "disruption",
+      "updates",
+      "scams",
+      "traffic",
+      "login checks"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841c7",
+    "id": 105,
+    "role": 10,
+    "text": [
+      "In democratic systems, voter ",
+      " depends on trust in institutions and accessible polling ",
+      ". Transparent campaign finance rules reduce hidden funding ",
+      " and discourage misinformation. Independent electoral ",
+      " oversee voting procedures and publish results. After elections, peaceful transfers of power rely on public ",
+      "."
+    ],
+    "options": [
+      "bodies",
+      "stations",
+      "participation",
+      "routes",
+      "trust"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841c8",
+    "id": 106,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "distortion",
+      "claims",
+      "robustness",
+      "quality",
+      "knowledge"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841c9",
+    "id": 107,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "structure",
+      "trade",
+      "storage",
+      "network",
+      "yields"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841ca",
+    "id": 108,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "signals",
+      "authentication",
+      "fixes",
+      "attacks",
+      "damage"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841cb",
+    "id": 109,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "signals",
+      "messages",
+      "loss",
+      "releases",
+      "verification"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841cc",
+    "id": 110,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "connections",
+      "stability",
+      "movements",
+      "use",
+      "species"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841cd",
+    "id": 111,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "corridors",
+      "management",
+      "movements",
+      "species",
+      "resilience"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841ce",
+    "id": 112,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "conclusions",
+      "precision",
+      "error",
+      "standards",
+      "evidence"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841cf",
+    "id": 113,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "stability",
+      "changes",
+      "communities",
+      "planning",
+      "corridors"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841d0",
+    "id": 114,
+    "role": 10,
+    "text": [
+      "In democratic systems, voter ",
+      " depends on trust in institutions and accessible polling ",
+      ". Transparent campaign finance rules reduce hidden funding ",
+      " and discourage misinformation. Independent electoral ",
+      " oversee voting procedures and publish results. After elections, peaceful transfers of power rely on public ",
+      "."
+    ],
+    "options": [
+      "agencies",
+      "acceptance",
+      "participation",
+      "stations",
+      "streams"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841d1",
+    "id": 115,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "management",
+      "movements",
+      "pathways",
+      "balance",
+      "numbers"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841d2",
+    "id": 116,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "storage",
+      "markets",
+      "chain",
+      "health",
+      "production"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841d3",
+    "id": 117,
+    "role": 10,
+    "text": [
+      "Central banks adjust interest rates to influence consumer ",
+      " and reduce persistent inflation. Higher borrowing costs can slow housing ",
+      " and dampen business investment. Policymakers track wage growth, energy prices, and household ",
+      " to calibrate decisions. Clear guidance helps markets form stable ",
+      " about future policy. The goal is sustainable long-term economic ",
+      "."
+    ],
+    "options": [
+      "stability",
+      "costs",
+      "certainty",
+      "spending",
+      "expectations"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841d4",
+    "id": 118,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "species",
+      "planning",
+      "stability",
+      "corridors",
+      "patterns"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841d5",
+    "id": 119,
+    "role": 10,
+    "text": [
+      "Scientific peer review strengthens research ",
+      " by requiring independent evaluation of methods and data. Reviewers look for statistical ",
+      " and ask for revisions when conclusions exceed the evidence. Open data allows others to reproduce results and detect hidden ",
+      ". Although the process can be slow, it reduces the spread of unsupported ",
+      ". Over time, this builds confidence in scientific ",
+      "."
+    ],
+    "options": [
+      "integrity",
+      "robustness",
+      "evidence",
+      "confounding",
+      "statements"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841d6",
+    "id": 120,
+    "role": 10,
+    "text": [
+      "In democratic systems, voter ",
+      " depends on trust in institutions and accessible polling ",
+      ". Transparent campaign finance rules reduce hidden funding ",
+      " and discourage misinformation. Independent electoral ",
+      " oversee voting procedures and publish results. After elections, peaceful transfers of power rely on public ",
+      "."
+    ],
+    "options": [
+      "turnout",
+      "locations",
+      "trust",
+      "agencies",
+      "streams"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841d7",
+    "id": 121,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "health",
+      "links",
+      "policy",
+      "movements",
+      "populations"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841d8",
+    "id": 122,
+    "role": 10,
+    "text": [
+      "In democratic systems, voter ",
+      " depends on trust in institutions and accessible polling ",
+      ". Transparent campaign finance rules reduce hidden funding ",
+      " and discourage misinformation. Independent electoral ",
+      " oversee voting procedures and publish results. After elections, peaceful transfers of power rely on public ",
+      "."
+    ],
+    "options": [
+      "acceptance",
+      "sources",
+      "stations",
+      "bodies",
+      "involvement"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841d9",
+    "id": 123,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "markets",
+      "harvests",
+      "reserves",
+      "pipeline",
+      "health"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841da",
+    "id": 124,
+    "role": 10,
+    "text": [
+      "Central banks adjust interest rates to influence consumer ",
+      " and reduce persistent inflation. Higher borrowing costs can slow housing ",
+      " and dampen business investment. Policymakers track wage growth, energy prices, and household ",
+      " to calibrate decisions. Clear guidance helps markets form stable ",
+      " about future policy. The goal is sustainable long-term economic ",
+      "."
+    ],
+    "options": [
+      "signals",
+      "certainty",
+      "inflation",
+      "progress",
+      "demand"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841db",
+    "id": 125,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "authentication",
+      "activity",
+      "patches",
+      "attacks",
+      "disruption"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841dc",
+    "id": 126,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "signals",
+      "fixes",
+      "damage",
+      "login checks",
+      "attacks"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841dd",
+    "id": 127,
+    "role": 10,
+    "text": [
+      "In democratic systems, voter ",
+      " depends on trust in institutions and accessible polling ",
+      ". Transparent campaign finance rules reduce hidden funding ",
+      " and discourage misinformation. Independent electoral ",
+      " oversee voting procedures and publish results. After elections, peaceful transfers of power rely on public ",
+      "."
+    ],
+    "options": [
+      "agencies",
+      "channels",
+      "centres",
+      "confidence",
+      "turnout"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841de",
+    "id": 128,
+    "role": 10,
+    "text": [
+      "Biodiversity supports ecosystem ",
+      " by maintaining pollination and nutrient cycling. When habitats are fragmented, wildlife ",
+      " decline and food webs weaken. Protected areas are more effective when connected by ecological ",
+      ". Communities can support conservation through sustainable land ",
+      " and reduced illegal hunting. Monitoring programs track population ",
+      "."
+    ],
+    "options": [
+      "corridors",
+      "planning",
+      "balance",
+      "species",
+      "movements"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841df",
+    "id": 129,
+    "role": 10,
+    "text": [
+      "Cybersecurity improves when organizations apply software ",
+      " quickly and remove weak default passwords. Multi-factor ",
+      " reduces account takeover, while network monitoring detects unusual ",
+      ". Employee training lowers the success rate of phishing ",
+      ". After an incident, recovery plans restore systems and limit long-term ",
+      "."
+    ],
+    "options": [
+      "messages",
+      "fixes",
+      "disruption",
+      "traffic",
+      "login checks"
+    ],
+    "exists": false
+  },
+  {
+    "_id": "5c8795e7e645e020183841e0",
+    "id": 130,
+    "role": 10,
+    "text": [
+      "Food security depends on stable international ",
+      " and resilient supply chains. Drought and heat can reduce crop ",
+      " and push up staple prices. Farmers adapt through efficient irrigation and improved soil ",
+      ". Governments may use strategic grain ",
+      " to stabilize markets during shortages. Reducing waste across the supply ",
+      " also lowers pressure on land and water."
+    ],
+    "options": [
+      "system",
+      "trade",
+      "output",
+      "stocks",
+      "structure"
+    ],
+    "exists": false
   }
 ]

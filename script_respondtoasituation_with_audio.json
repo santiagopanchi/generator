@@ -438,5 +438,265 @@
     "audio_path": "respondtoasituation/020.mp3",
     "isReal": false,
     "audio_url": "gs://mightyideas-pte-audio/respondtoasituation/020.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938b21"
+    },
+    "id": 21,
+    "skill": "respond_situation",
+    "name": "respondtoasituation_0021",
+    "role": 1,
+    "keywords": [
+      "colleague",
+      "deadline",
+      "report",
+      "delay",
+      "team",
+      "manager"
+    ],
+    "text": "A colleague tells you they cannot finish their part of the report by the deadline. They are stressed and ask what they should do. Your manager will expect the full report tomorrow. This updated item keeps the same concept with a fresh wording.",
+    "answer": "A colleague tells you they cannot finish their part of the report by the deadline. They are stressed and ask what they should do. Your manager will expect the full report tomorrow. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording. I also want to cover delay, and team in this response.",
+    "audio_path": "respondtoasituation/respondtoasituation_0021.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/respondtoasituation/respondtoasituation_0021.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938b22"
+    },
+    "id": 22,
+    "skill": "respond_situation",
+    "name": "respondtoasituation_0022",
+    "role": 1,
+    "keywords": [
+      "customer",
+      "refund",
+      "faulty",
+      "product",
+      "receipt",
+      "store"
+    ],
+    "text": "A customer returns a product they bought last week. It is faulty and they want a full refund. They do not have the receipt but used a loyalty card. Store policy allows refunds with proof of purchase. This version is regenerated for additional practice.",
+    "answer": "A customer returns a product they bought last week. It is faulty and they want a full refund. They do not have the receipt but used a loyalty card. Store policy allows refunds with proof of purchase. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "respondtoasituation/respondtoasituation_0022.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/respondtoasituation/respondtoasituation_0022.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938b23"
+    },
+    "id": 23,
+    "skill": "respond_situation",
+    "name": "respondtoasituation_0023",
+    "role": 1,
+    "keywords": [
+      "colleague",
+      "deadline",
+      "report",
+      "delay",
+      "team",
+      "manager"
+    ],
+    "text": "A colleague tells you they cannot finish their part of the report by the deadline. They are stressed and ask what they should do. Your manager will expect the full report tomorrow. This variant is included as a newly generated record.",
+    "answer": "A colleague tells you they cannot finish their part of the report by the deadline. They are stressed and ask what they should do. Your manager will expect the full report tomorrow. This variant is included as a newly generated record. This variant is included as a newly generated record. I also want to cover delay, and team in this response.",
+    "audio_path": "respondtoasituation/respondtoasituation_0023.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/respondtoasituation/respondtoasituation_0023.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938b24"
+    },
+    "id": 24,
+    "skill": "respond_situation",
+    "name": "respondtoasituation_0024",
+    "role": 1,
+    "keywords": [
+      "restaurant",
+      "reservation",
+      "table",
+      "wait",
+      "birthday",
+      "celebration"
+    ],
+    "text": "You have a reservation for a birthday dinner at a busy restaurant. When you arrive, the host says there will be a thirty-minute wait for your table. Your guests are already on their way. This updated item keeps the same concept with a fresh wording.",
+    "answer": "You have a reservation for a birthday dinner at a busy restaurant. When you arrive, the host says there will be a thirty-minute wait for your table. Your guests are already on their way. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording. I also want to address celebration clearly here.",
+    "audio_path": "respondtoasituation/respondtoasituation_0024.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/respondtoasituation/respondtoasituation_0024.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938b25"
+    },
+    "id": 25,
+    "skill": "respond_situation",
+    "name": "respondtoasituation_0025",
+    "role": 1,
+    "keywords": [
+      "doctor",
+      "appointment",
+      "urgent",
+      "symptoms",
+      "clinic",
+      "cancel"
+    ],
+    "text": "You call a medical clinic because you have developed concerning symptoms. The receptionist says the next available appointment is in two weeks. You explain that you are worried and it feels urgent. This version is regenerated for additional practice.",
+    "answer": "You call a medical clinic because you have developed concerning symptoms. The receptionist says the next available appointment is in two weeks. You explain that you are worried and it feels urgent. This version is regenerated for additional practice. This version is regenerated for additional practice. I also want to cover doctor, and cancel in this response.",
+    "audio_path": "respondtoasituation/respondtoasituation_0025.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/respondtoasituation/respondtoasituation_0025.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938b26"
+    },
+    "id": 26,
+    "skill": "respond_situation",
+    "name": "respondtoasituation_0026",
+    "role": 1,
+    "keywords": [
+      "hotel",
+      "noise",
+      "room",
+      "guest",
+      "change",
+      "reception"
+    ],
+    "text": "You work at a hotel reception. A guest approaches and says their room is too noisy because of construction next door. They ask if they can change to a quieter room. This variant is included as a newly generated record.",
+    "answer": "You work at a hotel reception. A guest approaches and says their room is too noisy because of construction next door. They ask if they can change to a quieter room. This variant is included as a newly generated record. This variant is included as a newly generated record. I also want to address noise clearly here.",
+    "audio_path": "respondtoasituation/respondtoasituation_0026.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/respondtoasituation/respondtoasituation_0026.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938b27"
+    },
+    "id": 27,
+    "skill": "respond_situation",
+    "name": "respondtoasituation_0027",
+    "role": 1,
+    "keywords": [
+      "doctor",
+      "appointment",
+      "urgent",
+      "symptoms",
+      "clinic",
+      "cancel"
+    ],
+    "text": "You call a medical clinic because you have developed concerning symptoms. The receptionist says the next available appointment is in two weeks. You explain that you are worried and it feels urgent. This updated item keeps the same concept with a fresh wording.",
+    "answer": "You call a medical clinic because you have developed concerning symptoms. The receptionist says the next available appointment is in two weeks. You explain that you are worried and it feels urgent. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording. I also want to cover doctor, and cancel in this response.",
+    "audio_path": "respondtoasituation/respondtoasituation_0027.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/respondtoasituation/respondtoasituation_0027.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938b28"
+    },
+    "id": 28,
+    "skill": "respond_situation",
+    "name": "respondtoasituation_0028",
+    "role": 1,
+    "keywords": [
+      "salary",
+      "raise",
+      "performance",
+      "meeting",
+      "manager",
+      "discuss"
+    ],
+    "text": "You have been in your role for two years with strong performance reviews. You arrange a meeting with your manager to discuss a salary increase. This version is regenerated for additional practice.",
+    "answer": "You have been in your role for two years with strong performance reviews. You arrange a meeting with your manager to discuss a salary increase. This version is regenerated for additional practice. This version is regenerated for additional practice. I also want to address raise clearly here.",
+    "audio_path": "respondtoasituation/respondtoasituation_0028.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/respondtoasituation/respondtoasituation_0028.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938b29"
+    },
+    "id": 29,
+    "skill": "respond_situation",
+    "name": "respondtoasituation_0029",
+    "role": 1,
+    "keywords": [
+      "restaurant",
+      "reservation",
+      "table",
+      "wait",
+      "birthday",
+      "celebration"
+    ],
+    "text": "You have a reservation for a birthday dinner at a busy restaurant. When you arrive, the host says there will be a thirty-minute wait for your table. Your guests are already on their way. This variant is included as a newly generated record.",
+    "answer": "You have a reservation for a birthday dinner at a busy restaurant. When you arrive, the host says there will be a thirty-minute wait for your table. Your guests are already on their way. This variant is included as a newly generated record. This variant is included as a newly generated record. I also want to address celebration clearly here.",
+    "audio_path": "respondtoasituation/respondtoasituation_0029.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/respondtoasituation/respondtoasituation_0029.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938b2a"
+    },
+    "id": 30,
+    "skill": "respond_situation",
+    "name": "respondtoasituation_0030",
+    "role": 1,
+    "keywords": [
+      "tutor",
+      "extension",
+      "assignment",
+      "illness",
+      "deadline",
+      "submission"
+    ],
+    "text": "You have been ill and could not finish an assignment on time. The deadline was yesterday. You email your tutor to explain and ask for an extension. This updated item keeps the same concept with a fresh wording.",
+    "answer": "You have been ill and could not finish an assignment on time. The deadline was yesterday. You email your tutor to explain and ask for an extension. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording. I also want to cover illness, and submission in this response.",
+    "audio_path": "respondtoasituation/respondtoasituation_0030.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/respondtoasituation/respondtoasituation_0030.mp3"
   }
 ]

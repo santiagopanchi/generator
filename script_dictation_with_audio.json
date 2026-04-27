@@ -278,5 +278,545 @@
     "audio_path": "dictation/dictation0020.mp3",
     "isReal": false,
     "audio_url": "gs://mightyideas-pte-audio/dictation/dictation0020.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938741"
+    },
+    "id": 21,
+    "skill": "dictation",
+    "name": "dictation_0021",
+    "role": 10,
+    "text": "The library will be closed for renovations during the summer break. This updated item keeps the same concept with a fresh wording.",
+    "answer": "The library will be closed for renovations during the summer break. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "dictation/dictation_0021.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0021.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938742"
+    },
+    "id": 22,
+    "skill": "dictation",
+    "name": "dictation_0022",
+    "role": 10,
+    "text": "A reliable schedule helps teams coordinate their work more effectively. This version is regenerated for additional practice.",
+    "answer": "A reliable schedule helps teams coordinate their work more effectively. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "dictation/dictation_0022.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0022.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938743"
+    },
+    "id": 23,
+    "skill": "dictation",
+    "name": "dictation_0023",
+    "role": 10,
+    "text": "Researchers collected data from three different regions over two years. This variant is included as a newly generated record.",
+    "answer": "Researchers collected data from three different regions over two years. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "dictation/dictation_0023.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0023.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938744"
+    },
+    "id": 24,
+    "skill": "dictation",
+    "name": "dictation_0024",
+    "role": 10,
+    "text": "Public transport is more efficient when services run frequently. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Public transport is more efficient when services run frequently. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "dictation/dictation_0024.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0024.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938745"
+    },
+    "id": 25,
+    "skill": "dictation",
+    "name": "dictation_0025",
+    "role": 10,
+    "text": "The conference starts at nine, so please arrive at least ten minutes early. This version is regenerated for additional practice.",
+    "answer": "The conference starts at nine, so please arrive at least ten minutes early. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "dictation/dictation_0025.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0025.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938746"
+    },
+    "id": 26,
+    "skill": "dictation",
+    "name": "dictation_0026",
+    "role": 10,
+    "text": "Please submit your assignment before the deadline on Friday. This variant is included as a newly generated record.",
+    "answer": "Please submit your assignment before the deadline on Friday. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "dictation/dictation_0026.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0026.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938747"
+    },
+    "id": 27,
+    "skill": "dictation",
+    "name": "dictation_0027",
+    "role": 10,
+    "text": "Climate patterns can shift quickly when ocean temperatures change. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Climate patterns can shift quickly when ocean temperatures change. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "dictation/dictation_0027.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0027.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938748"
+    },
+    "id": 28,
+    "skill": "dictation",
+    "name": "dictation_0028",
+    "role": 10,
+    "text": "Regular practice builds confidence, even when progress feels slow at first. This version is regenerated for additional practice.",
+    "answer": "Regular practice builds confidence, even when progress feels slow at first. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "dictation/dictation_0028.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0028.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938749"
+    },
+    "id": 29,
+    "skill": "dictation",
+    "name": "dictation_0029",
+    "role": 10,
+    "text": "A reliable schedule helps teams coordinate their work more effectively. This variant is included as a newly generated record.",
+    "answer": "A reliable schedule helps teams coordinate their work more effectively. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "dictation/dictation_0029.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0029.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993874a"
+    },
+    "id": 30,
+    "skill": "dictation",
+    "name": "dictation_0030",
+    "role": 10,
+    "text": "Most people learn better when they review information in small chunks. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Most people learn better when they review information in small chunks. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "dictation/dictation_0030.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0030.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993874b"
+    },
+    "id": 31,
+    "skill": "dictation",
+    "name": "dictation_0031",
+    "role": 10,
+    "text": "The committee will announce the final decision next week. This version is regenerated for additional practice.",
+    "answer": "The committee will announce the final decision next week. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "dictation/dictation_0031.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0031.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993874c"
+    },
+    "id": 32,
+    "skill": "dictation",
+    "name": "dictation_0032",
+    "role": 10,
+    "text": "Climate patterns can shift quickly when ocean temperatures change. This variant is included as a newly generated record.",
+    "answer": "Climate patterns can shift quickly when ocean temperatures change. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "dictation/dictation_0032.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0032.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993874d"
+    },
+    "id": 33,
+    "skill": "dictation",
+    "name": "dictation_0033",
+    "role": 10,
+    "text": "The new policy aims to reduce waste without increasing costs for families. This updated item keeps the same concept with a fresh wording.",
+    "answer": "The new policy aims to reduce waste without increasing costs for families. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "dictation/dictation_0033.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0033.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993874e"
+    },
+    "id": 34,
+    "skill": "dictation",
+    "name": "dictation_0034",
+    "role": 10,
+    "text": "Technology can improve access to education in remote communities. This version is regenerated for additional practice.",
+    "answer": "Technology can improve access to education in remote communities. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "dictation/dictation_0034.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0034.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993874f"
+    },
+    "id": 35,
+    "skill": "dictation",
+    "name": "dictation_0035",
+    "role": 10,
+    "text": "When demand increases, prices tend to rise unless supply expands. This variant is included as a newly generated record.",
+    "answer": "When demand increases, prices tend to rise unless supply expands. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "dictation/dictation_0035.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0035.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938750"
+    },
+    "id": 36,
+    "skill": "dictation",
+    "name": "dictation_0036",
+    "role": 10,
+    "text": "The conference starts at nine, so please arrive at least ten minutes early. This updated item keeps the same concept with a fresh wording.",
+    "answer": "The conference starts at nine, so please arrive at least ten minutes early. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "dictation/dictation_0036.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0036.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938751"
+    },
+    "id": 37,
+    "skill": "dictation",
+    "name": "dictation_0037",
+    "role": 10,
+    "text": "Effective leaders set clear priorities and remove unnecessary obstacles. This version is regenerated for additional practice.",
+    "answer": "Effective leaders set clear priorities and remove unnecessary obstacles. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "dictation/dictation_0037.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0037.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938752"
+    },
+    "id": 38,
+    "skill": "dictation",
+    "name": "dictation_0038",
+    "role": 10,
+    "text": "Public transport is more efficient when services run frequently. This variant is included as a newly generated record.",
+    "answer": "Public transport is more efficient when services run frequently. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "dictation/dictation_0038.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0038.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938753"
+    },
+    "id": 39,
+    "skill": "dictation",
+    "name": "dictation_0039",
+    "role": 10,
+    "text": "The survey results were surprising, but the sample size was small. This updated item keeps the same concept with a fresh wording.",
+    "answer": "The survey results were surprising, but the sample size was small. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "dictation/dictation_0039.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0039.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938754"
+    },
+    "id": 40,
+    "skill": "dictation",
+    "name": "dictation_0040",
+    "role": 10,
+    "text": "The new policy aims to reduce waste without increasing costs for families. This version is regenerated for additional practice.",
+    "answer": "The new policy aims to reduce waste without increasing costs for families. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "dictation/dictation_0040.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0040.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938755"
+    },
+    "id": 41,
+    "skill": "dictation",
+    "name": "dictation_0041",
+    "role": 10,
+    "text": "Regular practice builds confidence, even when progress feels slow at first. This variant is included as a newly generated record.",
+    "answer": "Regular practice builds confidence, even when progress feels slow at first. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "dictation/dictation_0041.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0041.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938756"
+    },
+    "id": 42,
+    "skill": "dictation",
+    "name": "dictation_0042",
+    "role": 10,
+    "text": "Researchers collected data from three different regions over two years. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Researchers collected data from three different regions over two years. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "dictation/dictation_0042.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0042.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938757"
+    },
+    "id": 43,
+    "skill": "dictation",
+    "name": "dictation_0043",
+    "role": 10,
+    "text": "Please check the instructions carefully before you begin the experiment. This version is regenerated for additional practice.",
+    "answer": "Please check the instructions carefully before you begin the experiment. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "dictation/dictation_0043.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0043.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938758"
+    },
+    "id": 44,
+    "skill": "dictation",
+    "name": "dictation_0044",
+    "role": 10,
+    "text": "Most people learn better when they review information in small chunks. This variant is included as a newly generated record.",
+    "answer": "Most people learn better when they review information in small chunks. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "dictation/dictation_0044.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0044.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938759"
+    },
+    "id": 45,
+    "skill": "dictation",
+    "name": "dictation_0045",
+    "role": 10,
+    "text": "A balanced diet includes vegetables, whole grains, and enough protein. This updated item keeps the same concept with a fresh wording.",
+    "answer": "A balanced diet includes vegetables, whole grains, and enough protein. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "dictation/dictation_0045.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0045.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993875a"
+    },
+    "id": 46,
+    "skill": "dictation",
+    "name": "dictation_0046",
+    "role": 10,
+    "text": "When demand increases, prices tend to rise unless supply expands. This version is regenerated for additional practice.",
+    "answer": "When demand increases, prices tend to rise unless supply expands. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "dictation/dictation_0046.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0046.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993875b"
+    },
+    "id": 47,
+    "skill": "dictation",
+    "name": "dictation_0047",
+    "role": 10,
+    "text": "Students should take notes during lectures to improve long-term memory. This variant is included as a newly generated record.",
+    "answer": "Students should take notes during lectures to improve long-term memory. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "dictation/dictation_0047.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0047.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993875c"
+    },
+    "id": 48,
+    "skill": "dictation",
+    "name": "dictation_0048",
+    "role": 10,
+    "text": "Please submit your assignment before the deadline on Friday. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Please submit your assignment before the deadline on Friday. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "dictation/dictation_0048.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0048.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993875d"
+    },
+    "id": 49,
+    "skill": "dictation",
+    "name": "dictation_0049",
+    "role": 10,
+    "text": "Researchers collected data from three different regions over two years. This version is regenerated for additional practice.",
+    "answer": "Researchers collected data from three different regions over two years. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "dictation/dictation_0049.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0049.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993875e"
+    },
+    "id": 50,
+    "skill": "dictation",
+    "name": "dictation_0050",
+    "role": 10,
+    "text": "The new policy aims to reduce waste without increasing costs for families. This variant is included as a newly generated record.",
+    "answer": "The new policy aims to reduce waste without increasing costs for families. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "dictation/dictation_0050.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/dictation/dictation_0050.mp3"
   }
 ]

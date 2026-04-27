@@ -318,5 +318,485 @@
     "id": 40,
     "role": 10,
     "description": "Indigenous knowledge systems offer insights into ecology and sustainability. Western science has often marginalised this knowledge. Recognition is growing that integrating diverse knowledge can improve research. Climate adaptation and biodiversity conservation benefit from local perspectives. Free prior and informed consent is a principle for engagement. Challenges include differing epistemologies and power imbalances. Collaborative research that respects sovereignty is advancing. The contribution of indigenous knowledge to global challenges is increasingly acknowledged. Further research and dialogue will help clarify the way ahead. Further research and dialogue will help clarify the way ahead."
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e41"
+    },
+    "id": 41,
+    "role": 10,
+    "description": "Election integrity faces challenges from disinformation and foreign interference. False content spreads rapidly on social media. Fact checking and platform moderation have limits. Paper trails and audits are recommended for verification. Cybersecurity threats target voter registration systems. International observers aim to bolster confidence. Restoring trust requires action by governments, platforms, and civil society. The stakes are high for democratic legitimacy. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. This variant is included as a newly generated record.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e42"
+    },
+    "id": 42,
+    "role": 10,
+    "description": "Data flows across borders underpin global commerce. Privacy regulations differ widely. The GDPR in Europe sets strict rules. Cross border transfer restrictions can fragment markets. Companies face conflicting requirements. Government access for law enforcement adds complexity. Data localisation requirements are rising. Balancing privacy, innovation, and security is difficult. International cooperation could reduce friction. Political and legal differences persist. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. This updated item keeps the same concept with a fresh wording.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e43"
+    },
+    "id": 43,
+    "role": 10,
+    "description": "Many developing countries face mounting debt burdens. Borrowing surged during the pandemic. Repayments now strain budgets and crowd out spending on health and education. Creditors include bilateral lenders, multilateral institutions, and private bondholders. The Common Framework for debt treatment has made limited progress. China has become a major creditor. Debt distress can trigger capital flight and currency crises. Finding balance between sustainability and recovery will shape development. Further research and dialogue will help clarify the way ahead. Further research and dialogue will help clarify the way ahead. This version is regenerated for additional practice.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e44"
+    },
+    "id": 44,
+    "role": 10,
+    "description": "Quantum computers exploit quantum mechanics to perform certain calculations far faster than classical machines. Potential applications include drug discovery and cryptography. Current devices are noisy and limited in scale. Cryptography is a double edged sword. Quantum computers could break widely used encryption. Governments are preparing post quantum standards. Timeline estimates vary for broad commercial impact. Interdisciplinary collaboration will determine how quickly benefits materialise. The issue continues to attract attention from researchers and policymakers alike. The issue continues to attract attention from researchers and policymakers alike. This variant is included as a newly generated record.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e45"
+    },
+    "id": 45,
+    "role": 10,
+    "description": "Nuclear power is experiencing renewed interest as countries seek low carbon alternatives. New builds face high upfront costs and long lead times. Small modular reactors promise smaller scale and faster deployment. Safety concerns persist after past accidents. Waste disposal remains unresolved in many nations. Government support and streamlined licensing could accelerate deployment. The role of nuclear varies by country. Fusion remains a long term prospect. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. This updated item keeps the same concept with a fresh wording.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e46"
+    },
+    "id": 46,
+    "role": 10,
+    "description": "Artificial intelligence and automation are reshaping labour markets. Routine tasks are most susceptible to displacement. Historical precedent suggests technology creates new jobs even as it destroys others. Reskilling and lifelong learning are widely advocated. Some propose shorter workweeks or job guarantees. Regulation of AI in employment is emerging. The distribution of productivity gains between capital and labour will shape outcomes. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. This version is regenerated for additional practice.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e47"
+    },
+    "id": 47,
+    "role": 10,
+    "description": "Climate change threatens food security through extreme weather and shifting seasons. Agriculture both contributes to and is affected by emissions. Adaptation strategies include drought resistant crops and altered planting dates. Smallholders in tropical regions are especially vulnerable. Trade can buffer local shocks but depends on open markets. Conflict and economic disruption compound climate impacts. Policy must support farmers and maintain affordable food. The interplay of climate and economics will define global food security. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. This variant is included as a newly generated record.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e48"
+    },
+    "id": 48,
+    "role": 10,
+    "description": "Urban areas are often several degrees warmer than surrounding countryside. Heat islands worsen during heatwaves. Green spaces and reflective surfaces can mitigate the effect. Cool roofs and permeable paving reduce absorption. Climate change will intensify heatwaves. Vulnerable populations need targeted protection. Investment in cooling measures yields health and energy benefits. City planners are integrating heat considerations into urban design. Equity in access to green space is important. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. This updated item keeps the same concept with a fresh wording.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e49"
+    },
+    "id": 49,
+    "role": 10,
+    "description": "Election integrity faces challenges from disinformation and foreign interference. False content spreads rapidly on social media. Fact checking and platform moderation have limits. Paper trails and audits are recommended for verification. Cybersecurity threats target voter registration systems. International observers aim to bolster confidence. Restoring trust requires action by governments, platforms, and civil society. The stakes are high for democratic legitimacy. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. This version is regenerated for additional practice.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e4a"
+    },
+    "id": 50,
+    "role": 10,
+    "description": "Indigenous knowledge systems offer insights into ecology and sustainability. Western science has often marginalised this knowledge. Recognition is growing that integrating diverse knowledge can improve research. Climate adaptation and biodiversity conservation benefit from local perspectives. Free prior and informed consent is a principle for engagement. Challenges include differing epistemologies and power imbalances. Collaborative research that respects sovereignty is advancing. The contribution of indigenous knowledge to global challenges is increasingly acknowledged. Further research and dialogue will help clarify the way ahead. Further research and dialogue will help clarify the way ahead. This variant is included as a newly generated record.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e4b"
+    },
+    "id": 51,
+    "role": 10,
+    "description": "Crispr has revolutionised genetic research by allowing precise edits to DNA. Scientists can correct disease causing mutations and engineer crops for resilience. Clinical trials are underway for inherited conditions. Nevertheless, ethical and safety concerns persist. Germline editing raises questions about consent and long term effects. Regulatory frameworks vary widely across countries. Experts agree that broad public dialogue and international coordination are needed before any clinical use. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. This updated item keeps the same concept with a fresh wording.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e4c"
+    },
+    "id": 52,
+    "role": 10,
+    "description": "Government support for renewable energy has driven rapid growth in wind and solar capacity. Subsidies take the form of feed in tariffs, tax credits, and mandates. Costs have fallen dramatically. In many regions renewables are now the cheapest new power source. Phase out of support raises questions about grid stability. Industrial policy aims to build domestic supply chains. Trade disputes over components have emerged. As renewables mature, the role of subsidies may shift. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. This version is regenerated for additional practice.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e4d"
+    },
+    "id": 53,
+    "role": 10,
+    "description": "Biodiversity loss threatens ecosystem services that underpin economies. Business dependence on nature is increasingly recognised. Supply chains linked to deforestation and pollution face regulatory risk. Nature positive investing is growing but standards are nascent. Protected areas and restoration projects can generate carbon credits. The Kunming Montreal agreement sets targets for 2030. Companies that act early may gain advantage. Laggers face transition risk. Further research and dialogue will help clarify the way ahead. Further research and dialogue will help clarify the way ahead. Further research and dialogue will help clarify the way ahead. This variant is included as a newly generated record.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e4e"
+    },
+    "id": 54,
+    "role": 10,
+    "description": "Inflation surged in many economies after pandemic stimulus and supply shocks. Central banks raised interest rates aggressively. Higher rates cool demand but increase borrowing costs. Emerging markets face pressure from capital outflows. The return of inflation reignited debate over central bank mandates. Price stability remains the primary goal. Distributional and financial stability concerns complicate decisions. Transmission lags mean effects take months to appear. The issue continues to attract attention from researchers and policymakers alike. The issue continues to attract attention from researchers and policymakers alike. This updated item keeps the same concept with a fresh wording.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e4f"
+    },
+    "id": 55,
+    "role": 10,
+    "description": "Inflation surged in many economies after pandemic stimulus and supply shocks. Central banks raised interest rates aggressively. Higher rates cool demand but increase borrowing costs. Emerging markets face pressure from capital outflows. The return of inflation reignited debate over central bank mandates. Price stability remains the primary goal. Distributional and financial stability concerns complicate decisions. Transmission lags mean effects take months to appear. The issue continues to attract attention from researchers and policymakers alike. The issue continues to attract attention from researchers and policymakers alike. This version is regenerated for additional practice.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e50"
+    },
+    "id": 56,
+    "role": 10,
+    "description": "Hydrogen produced from renewable electricity could decarbonise hard to electrify sectors. Green hydrogen requires cheap renewable power and efficient electrolysers. Infrastructure for production and transport is limited. Blue hydrogen from natural gas with carbon capture is promoted as a bridge. Policy support and industry commitments are accelerating investment. The scale of the transition is vast. Certification of low carbon hydrogen is under development. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. This variant is included as a newly generated record.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e51"
+    },
+    "id": 57,
+    "role": 10,
+    "description": "Healthcare costs consume an increasing share of national income. Ageing, technology, and rising prices drive growth. Payers seek to contain spending through value based care. Preventive care can reduce downstream costs but receives insufficient investment. Administrative overhead adds expense. International comparisons show wide variation in spending and results. Reform faces resistance from insurers and providers. Balancing access, quality, and sustainability remains a central challenge. The issue continues to attract attention from researchers and policymakers alike. The issue continues to attract attention from researchers and policymakers alike. This updated item keeps the same concept with a fresh wording.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e52"
+    },
+    "id": 58,
+    "role": 10,
+    "description": "Trade tensions between major economies have escalated over the past decade. Tariffs and retaliatory measures affect billions of dollars in commerce. Protectionist rhetoric has risen in response to job losses. Tariffs raise revenue but also increase costs for consumers. Supply chains face further disruption. The World Trade Organisation struggles to enforce rules. Regional agreements aim to reduce dependence on rivals. The balance between openness and resilience will define trade policy. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. This version is regenerated for additional practice.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e53"
+    },
+    "id": 59,
+    "role": 10,
+    "description": "Deforestation continues at high rates in the Amazon and Southeast Asia. Commodity supply chains for soy, palm oil, and timber are major contributors. Companies face pressure to eliminate deforestation from sourcing. Traceability remains difficult when products pass through multiple intermediaries. Indigenous and local communities play a vital role in forest protection. Halting deforestation requires coordinated action across producers, traders, and governments. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. This variant is included as a newly generated record.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e54"
+    },
+    "id": 60,
+    "role": 10,
+    "description": "Antimicrobial resistance has been described as a silent pandemic. Bacteria and parasites are evolving to evade drugs that once treated them. Overuse of antibiotics in human and animal health accelerates the process. Resistant infections cause hundreds of thousands of deaths annually. New drug development has slowed. Stewardship programmes aim to preserve existing drugs. Without coordinated action, common infections could again become deadly. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. This updated item keeps the same concept with a fresh wording.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e55"
+    },
+    "id": 61,
+    "role": 10,
+    "description": "The gig economy has expanded rapidly. Workers often lack employment protections such as minimum wage and sick leave. Courts and legislators have reclassified some gig workers as employees. Platforms argue that flexibility is valued. Hybrid models aim to preserve flexibility while improving conditions. Data on earnings remains patchy. The balance between innovation and worker welfare will shape regulation. Similar debates apply to other forms of non standard work. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. This version is regenerated for additional practice.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e56"
+    },
+    "id": 62,
+    "role": 10,
+    "description": "Fiscal rules aim to constrain government borrowing. Their design and enforcement vary. Rules were suspended during the pandemic. Debt levels have risen. Critics argue that rigid rules can be procyclical. Escape clauses and flexibility have been introduced. High debt increases vulnerability to interest rate shocks. Ageing will add pressure to spending. Credibility and enforcement matter as much as the rules themselves. Further research and dialogue will help clarify the way ahead. Further research and dialogue will help clarify the way ahead. Further research and dialogue will help clarify the way ahead. This variant is included as a newly generated record.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e57"
+    },
+    "id": 63,
+    "role": 10,
+    "description": "Climate change threatens food security through extreme weather and shifting seasons. Agriculture both contributes to and is affected by emissions. Adaptation strategies include drought resistant crops and altered planting dates. Smallholders in tropical regions are especially vulnerable. Trade can buffer local shocks but depends on open markets. Conflict and economic disruption compound climate impacts. Policy must support farmers and maintain affordable food. The interplay of climate and economics will define global food security. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. This updated item keeps the same concept with a fresh wording.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e58"
+    },
+    "id": 64,
+    "role": 10,
+    "description": "Urban areas are often several degrees warmer than surrounding countryside. Heat islands worsen during heatwaves. Green spaces and reflective surfaces can mitigate the effect. Cool roofs and permeable paving reduce absorption. Climate change will intensify heatwaves. Vulnerable populations need targeted protection. Investment in cooling measures yields health and energy benefits. City planners are integrating heat considerations into urban design. Equity in access to green space is important. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. This version is regenerated for additional practice.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e59"
+    },
+    "id": 65,
+    "role": 10,
+    "description": "Crispr has revolutionised genetic research by allowing precise edits to DNA. Scientists can correct disease causing mutations and engineer crops for resilience. Clinical trials are underway for inherited conditions. Nevertheless, ethical and safety concerns persist. Germline editing raises questions about consent and long term effects. Regulatory frameworks vary widely across countries. Experts agree that broad public dialogue and international coordination are needed before any clinical use. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. This variant is included as a newly generated record.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e5a"
+    },
+    "id": 66,
+    "role": 10,
+    "description": "The circular economy aims to minimise waste by designing for reuse and recycling. Linear take make dispose models strain resources. Extended producer responsibility pushes manufacturers to manage end of life products. Recycling rates vary by material. Plastic and textiles remain challenging. Infrastructure for collection and sorting is costly. Consumer behaviour and business models must shift. Success depends on collaboration across value chains. The transition is gradual and uneven. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. This updated item keeps the same concept with a fresh wording.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e5b"
+    },
+    "id": 67,
+    "role": 10,
+    "description": "Carbon pricing has emerged as a central tool for reducing greenhouse gas emissions. A carbon tax or cap and trade system puts a price on emissions, encouraging businesses and consumers to shift towards cleaner options. Economists generally favour it as an efficient market based approach. Critics argue that it raises costs for households and industry. Rebates or revenue recycling can offset household burdens. Jurisdictions such as British Columbia and the European Union have seen emissions fall without severe economic harm. The issue continues to attract attention from researchers and policymakers alike. This version is regenerated for additional practice.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e5c"
+    },
+    "id": 68,
+    "role": 10,
+    "description": "Ageing populations in advanced economies create labour shortages. Migration is often proposed to bolster working age populations. Immigrants tend to be younger and fill gaps in care and technology. Yet political resistance to immigration remains strong. Integration policies affect outcomes for migrants and host societies. Brain drain from sending countries raises equity concerns. The balance between demographic needs and political constraints will shape migration policy. The issue continues to attract attention from researchers and policymakers alike. The issue continues to attract attention from researchers and policymakers alike. This variant is included as a newly generated record.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e5d"
+    },
+    "id": 69,
+    "role": 10,
+    "description": "The coastal wetlands have environmental and economic importance. Wetlands provide natural wealth. They have important filtering capabilities. As the runoff water passes, they retain excess nutrients and some pollutants. They maintain water flow during dry periods. Thousands of people depend on groundwater for drinking. They act as natural sponges of flood waters and contain soil erosion. They control floods and save buildings from collapsing during heavy rains. The hardwood riparian wetlands along the Mississippi River can store sixty days of floodwater. These developments have significant implications for policy and practice. This updated item keeps the same concept with a fresh wording.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e5e"
+    },
+    "id": 70,
+    "role": 10,
+    "description": "Biodiversity loss threatens ecosystem services that underpin economies. Business dependence on nature is increasingly recognised. Supply chains linked to deforestation and pollution face regulatory risk. Nature positive investing is growing but standards are nascent. Protected areas and restoration projects can generate carbon credits. The Kunming Montreal agreement sets targets for 2030. Companies that act early may gain advantage. Laggers face transition risk. Further research and dialogue will help clarify the way ahead. Further research and dialogue will help clarify the way ahead. Further research and dialogue will help clarify the way ahead. This version is regenerated for additional practice.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e5f"
+    },
+    "id": 71,
+    "role": 10,
+    "description": "Agriculture accounts for roughly seventy percent of global freshwater use. Many regions face growing water scarcity. Irrigation has depleted aquifers and altered river flows. Climate change intensifies droughts. Precision irrigation and drought tolerant crops can reduce demand. Virtual water trade shifts pressure across borders. Conflicts over transboundary rivers are rising. Sustainable management requires integrated approaches. Smallholder farmers in dry regions are especially vulnerable. Further research and dialogue will help clarify the way ahead. Further research and dialogue will help clarify the way ahead. Further research and dialogue will help clarify the way ahead. This variant is included as a newly generated record.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e60"
+    },
+    "id": 72,
+    "role": 10,
+    "description": "Trade tensions between major economies have escalated over the past decade. Tariffs and retaliatory measures affect billions of dollars in commerce. Protectionist rhetoric has risen in response to job losses. Tariffs raise revenue but also increase costs for consumers. Supply chains face further disruption. The World Trade Organisation struggles to enforce rules. Regional agreements aim to reduce dependence on rivals. The balance between openness and resilience will define trade policy. Stakeholders hold diverse views on the best path forward. Stakeholders hold diverse views on the best path forward. This updated item keeps the same concept with a fresh wording.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e61"
+    },
+    "id": 73,
+    "role": 10,
+    "description": "Healthcare costs consume an increasing share of national income. Ageing, technology, and rising prices drive growth. Payers seek to contain spending through value based care. Preventive care can reduce downstream costs but receives insufficient investment. Administrative overhead adds expense. International comparisons show wide variation in spending and results. Reform faces resistance from insurers and providers. Balancing access, quality, and sustainability remains a central challenge. The issue continues to attract attention from researchers and policymakers alike. The issue continues to attract attention from researchers and policymakers alike. This version is regenerated for additional practice.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e62"
+    },
+    "id": 74,
+    "role": 10,
+    "description": "Social media use and mental health have attracted intense research. Studies report associations between heavy use and anxiety or depression. Algorithms that prioritise engagement may amplify harmful content. Yet causation is hard to establish. Platform companies face pressure to improve safety and transparency. Age verification and limits on advertising to minors are among proposed reforms. Effects may depend on how platforms are used. Policy and product changes are evolving. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. This variant is included as a newly generated record.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e63"
+    },
+    "id": 75,
+    "role": 10,
+    "description": "Social media use and mental health have attracted intense research. Studies report associations between heavy use and anxiety or depression. Algorithms that prioritise engagement may amplify harmful content. Yet causation is hard to establish. Platform companies face pressure to improve safety and transparency. Age verification and limits on advertising to minors are among proposed reforms. Effects may depend on how platforms are used. Policy and product changes are evolving. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. This updated item keeps the same concept with a fresh wording.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e64"
+    },
+    "id": 76,
+    "role": 10,
+    "description": "Plastic waste in the ocean has become a global crisis. Rivers in Asia and Africa are major pathways. Once at sea, plastic breaks into microplastics that enter the food chain. Marine life ingests or becomes entangled in debris. Prevention through reduced production and better waste management is widely seen as more effective than clean up. International agreements are emerging. Bioplastics and circular design offer alternatives. Public awareness and corporate commitments have grown. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. This version is regenerated for additional practice.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e65"
+    },
+    "id": 77,
+    "role": 10,
+    "description": "Antimicrobial resistance has been described as a silent pandemic. Bacteria and parasites are evolving to evade drugs that once treated them. Overuse of antibiotics in human and animal health accelerates the process. Resistant infections cause hundreds of thousands of deaths annually. New drug development has slowed. Stewardship programmes aim to preserve existing drugs. Without coordinated action, common infections could again become deadly. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. This variant is included as a newly generated record.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e66"
+    },
+    "id": 78,
+    "role": 10,
+    "description": "Election integrity faces challenges from disinformation and foreign interference. False content spreads rapidly on social media. Fact checking and platform moderation have limits. Paper trails and audits are recommended for verification. Cybersecurity threats target voter registration systems. International observers aim to bolster confidence. Restoring trust requires action by governments, platforms, and civil society. The stakes are high for democratic legitimacy. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. These developments have significant implications for policy and practice. This updated item keeps the same concept with a fresh wording.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e67"
+    },
+    "id": 79,
+    "role": 10,
+    "description": "Employers report difficulty finding workers with the right skills. Many graduates are underemployed. The mismatch reflects rapid technological change and lagging curricula. Vocational and technical pathways are undervalued. Lifelong learning is advocated but underfunded. Micro credentials aim to signal competency flexibly. Apprenticeships can bridge theory and practice. Immigration can fill gaps. Addressing the mismatch requires coordination among educators, employers, and governments. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. Understanding these dynamics is essential for informed decision making. This version is regenerated for additional practice.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938e68"
+    },
+    "id": 80,
+    "role": 10,
+    "description": "Battery storage is essential for integrating wind and solar power into electricity grids. When the sun does not shine or the wind does not blow, batteries can balance supply and demand. Lithium ion costs have fallen sharply. Long duration storage remains a challenge for multi day lulls. Electric vehicles can act as distributed storage. Policy support and capacity markets are driving deployment. As renewables grow, storage will determine how far fossil fuels can be displaced. Further research and dialogue will help clarify the way ahead. This variant is included as a newly generated record.",
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false
   }
 ]

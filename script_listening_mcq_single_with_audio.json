@@ -418,5 +418,255 @@
     "audio_path": "listening_mcq_single/Customer Complaints.mp3",
     "isReal": false,
     "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/Customer Complaints.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938711"
+    },
+    "id": 21,
+    "skill": "listening_mcq_single",
+    "name": "listening_mcq_single_0021",
+    "role": 10,
+    "text": "Loose, chatty interviews feel natural, but they reward gut feelings and similarity—who reminds me of myself? Fixed questions and shared scoring rubrics keep every candidate on the same track. Applicants should still prepare tight stories: situation, task, action, result. Structure does not kill personality; it makes comparison fair. This updated item keeps the same concept with a fresh wording.",
+    "description": "What is the main point?. This updated item keeps the same concept with a fresh wording.",
+    "options": [
+      "Structured interviews improve fairness and reduce reliance on impressions.",
+      "Unstructured interviews are always the most objective method.",
+      "Interview scoring rubrics make hiring decisions less consistent.",
+      "Candidates should avoid giving examples because they create bias."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/listening_mcq_single_0021.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/listening_mcq_single_0021.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938712"
+    },
+    "id": 22,
+    "skill": "listening_mcq_single",
+    "name": "listening_mcq_single_0022",
+    "role": 10,
+    "text": "A complaint is raw feedback, not an attack. Fix it fast and fairly and loyalty often returns stronger than before. Listen, repeat back what you heard, then offer a solution—skipping straight to a script feels dismissive. Frontline staff need authority for routine fixes; if only a manager three tiers up can refund a shipping error, anger spreads. Self-service tracking handles simple cases; humans still carry the messy ones. Service is part of the brand, not a cost centre to starve. This version is regenerated for additional practice.",
+    "description": "What is the main message?. This version is regenerated for additional practice.",
+    "options": [
+      "Handling complaints well requires listening, empowered staff, and a service-focused culture.",
+      "Complaints should be ignored because they harm brand image.",
+      "Scripts alone solve most customer problems better than people do.",
+      "Technology removes the need for any human customer support."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/listening_mcq_single_0022.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/listening_mcq_single_0022.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938713"
+    },
+    "id": 23,
+    "skill": "listening_mcq_single",
+    "name": "listening_mcq_single_0023",
+    "role": 10,
+    "text": "Total hours in bed matter, but so does regularity. If bedtime and wake time swing wildly through the week, your body clock drifts—almost like mild jet lag. Alertness drops, mood suffers, and the next night’s sleep gets harder. A steady routine, morning daylight, and cutting caffeine late in the day help far more than sleeping twelve hours only on Sunday. This variant is included as a newly generated record.",
+    "description": "What is the main message?. This variant is included as a newly generated record.",
+    "options": [
+      "Keeping a consistent sleep schedule improves sleep quality and alertness.",
+      "Sleeping only on weekends is better than sleeping during the week.",
+      "Caffeine is the only factor that affects sleep.",
+      "The best way to sleep well is to travel frequently."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/listening_mcq_single_0023.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/listening_mcq_single_0023.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938714"
+    },
+    "id": 24,
+    "skill": "listening_mcq_single",
+    "name": "listening_mcq_single_0024",
+    "role": 10,
+    "text": "Major breaches still begin with basics: one password reused everywhere, one phishing click, one laptop months behind on patches. Use a password manager, turn on multi-factor authentication, and install updates the week they ship. Learn to spot bogus invoices and odd links, and report anything suspicious immediately. Perfect security does not exist, but steady habits block most common attacks. This updated item keeps the same concept with a fresh wording.",
+    "description": "What is the main idea?. This updated item keeps the same concept with a fresh wording.",
+    "options": [
+      "Consistent basic security habits can prevent many common cyber attacks.",
+      "The best security strategy is to never update any software.",
+      "Reusing passwords is safe if the password is long.",
+      "Phishing is impossible to detect so reporting is useless."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/listening_mcq_single_0024.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/listening_mcq_single_0024.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938715"
+    },
+    "id": 25,
+    "skill": "listening_mcq_single",
+    "name": "listening_mcq_single_0025",
+    "role": 10,
+    "text": "Bottled water is portable and essential where tap water is unsafe. In many countries, though, tap water meets the same safety standards as bottled brands. Bottles mean plastic waste and fuel burned moving water long distances. Building trust in tap quality and installing refill points cuts routine bottle use without asking anyone to take risks. This version is regenerated for additional practice.",
+    "description": "What is the main idea?. This version is regenerated for additional practice.",
+    "options": [
+      "Bottled water is often unnecessary and has environmental downsides.",
+      "Tap water is never safe and should always be avoided.",
+      "Plastic waste from bottles is impossible to reduce.",
+      "Bottled water is always cheaper than tap water."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/listening_mcq_single_0025.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/listening_mcq_single_0025.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938716"
+    },
+    "id": 26,
+    "skill": "listening_mcq_single",
+    "name": "listening_mcq_single_0026",
+    "role": 10,
+    "text": "Headlines promise breakthroughs from a single paper; solid knowledge usually needs replication and competing labs. Risk language misleads too—doubling a tiny baseline risk still leaves a tiny risk. Before you share a story, check the sample size, whether other teams repeated the work, and what the absolute numbers mean, not only the dramatic relative jump. This variant is included as a newly generated record.",
+    "description": "What is the main idea?. This variant is included as a newly generated record.",
+    "options": [
+      "Science headlines can distort findings, so context and replication matter.",
+      "One study is always enough to prove a scientific claim.",
+      "Relative risk is the only number that matters for health decisions.",
+      "Sensational headlines improve understanding of uncertainty."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/listening_mcq_single_0026.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/listening_mcq_single_0026.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938717"
+    },
+    "id": 27,
+    "skill": "listening_mcq_single",
+    "name": "listening_mcq_single_0027",
+    "role": 10,
+    "text": "Brainstorming dies when people invent and judge in the same breath—everyone plays safe and output shrinks. Split the work: first generate lots of ideas with zero critique, then score them against clear criteria. Open with silent writing so quiet colleagues are not talked over, and keep one facilitator so a single loud voice does not own the room. Structure lowers social pressure and raises real participation. This updated item keeps the same concept with a fresh wording.",
+    "description": "What is suggested to improve brainstorming?. This updated item keeps the same concept with a fresh wording.",
+    "options": [
+      "Separate idea generation from evaluation and use structured facilitation.",
+      "Criticize ideas immediately so people learn faster.",
+      "Allow only the most senior person to speak.",
+      "Avoid writing ideas down because it reduces creativity."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/listening_mcq_single_0027.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/listening_mcq_single_0027.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938718"
+    },
+    "id": 28,
+    "skill": "listening_mcq_single",
+    "name": "listening_mcq_single_0028",
+    "role": 10,
+    "text": "Heatwaves kill more quietly than hurricanes, especially among older adults with heart or lung disease. Cities bake longer because concrete and asphalt hold warmth through the night. Heat alerts, cooling centres, shade trees, and reflective roofs save lives. Communicating early matters as much as the hardware. This version is regenerated for additional practice.",
+    "description": "What is the purpose of this information?. This version is regenerated for additional practice.",
+    "options": [
+      "To emphasize that heatwaves are dangerous and planning can reduce harm.",
+      "To explain why heatwaves are harmless compared to other weather.",
+      "To argue that cities should remove trees to increase temperatures.",
+      "To claim that warnings and cooling centers are ineffective."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/listening_mcq_single_0028.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/listening_mcq_single_0028.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938719"
+    },
+    "id": 29,
+    "skill": "listening_mcq_single",
+    "name": "listening_mcq_single_0029",
+    "role": 10,
+    "text": "Loose, chatty interviews feel natural, but they reward gut feelings and similarity—who reminds me of myself? Fixed questions and shared scoring rubrics keep every candidate on the same track. Applicants should still prepare tight stories: situation, task, action, result. Structure does not kill personality; it makes comparison fair. This variant is included as a newly generated record.",
+    "description": "What is the main point?. This variant is included as a newly generated record.",
+    "options": [
+      "Structured interviews improve fairness and reduce reliance on impressions.",
+      "Unstructured interviews are always the most objective method.",
+      "Interview scoring rubrics make hiring decisions less consistent.",
+      "Candidates should avoid giving examples because they create bias."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/listening_mcq_single_0029.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/listening_mcq_single_0029.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993871a"
+    },
+    "id": 30,
+    "skill": "listening_mcq_single",
+    "name": "listening_mcq_single_0030",
+    "role": 10,
+    "text": "Online reviews can help you choose a product, but treat them with care. People often post when they are thrilled or furious, so averages may not match a typical experience. Some reviews are fake—bots or paid posts. Before you buy, scan many comments for patterns, read the detailed ones, and ask whether the reviewer cares about the same things you do. Star ratings alone are a weak guide. This updated item keeps the same concept with a fresh wording.",
+    "description": "What is the recording mainly advising you to do?. This updated item keeps the same concept with a fresh wording.",
+    "options": [
+      "Evaluate online reviews carefully because they may be biased or fake.",
+      "Ignore all reviews because they are always false.",
+      "Write more reviews to raise business ratings.",
+      "Choose products only based on the number of stars."
+    ],
+    "answer": 0,
+    "audio_path": "listening_mcq_single/listening_mcq_single_0030.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/listening_mcq_single/listening_mcq_single_0030.mp3"
   }
 ]

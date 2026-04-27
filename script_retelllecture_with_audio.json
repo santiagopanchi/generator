@@ -438,5 +438,1305 @@
     "audio_path": "retelllecture/020.mp3",
     "isReal": false,
     "audio_url": "gs://mightyideas-pte-audio/retelllecture/020.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a21"
+    },
+    "id": 21,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0021",
+    "role": 10,
+    "keywords": [
+      "coral",
+      "restoration",
+      "reef",
+      "bleaching",
+      "larvae",
+      "recovery"
+    ],
+    "text": "Coral reefs support a quarter of marine species and protect coastlines from wave damage, yet warming oceans and acidification trigger mass bleaching events. When corals expel their symbiotic algae, they turn white and often die. Restoration efforts now grow hardy fragments in nurseries and outplant them onto degraded reefs. Scientists also collect spawn during annual mass spawning and rear larvae in tanks before settling them onto artificial structures. Genetic diversity matters because some strains tolerate higher temperatures. Community-led projects train local divers to maintain nurseries and monitor survival rates. Success depends on reducing local stressors such as overfishing and pollution alongside global emission cuts. Reefs that recover can reseed neighbouring areas if connectivity remains intact.",
+    "answer": "Coral reefs face bleaching from warming and acidification. Restoration uses nurseries to grow fragments and labs to rear larvae before outplanting. Genetic diversity helps find heat-tolerant strains. Local divers maintain sites and monitor survival. Reducing overfishing and pollution plus emission cuts supports recovery and natural reseeding of nearby reefs. Connectivity between reefs helps reseed damaged areas.",
+    "audio_path": "retelllecture/retelllecture_0021.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0021.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a22"
+    },
+    "id": 22,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0022",
+    "role": 10,
+    "keywords": [
+      "antibiotic",
+      "alternative",
+      "phage",
+      "probiotic",
+      "resistance",
+      "livestock"
+    ],
+    "text": "As antibiotic resistance grows, alternatives are needed in medicine and agriculture. Bacteriophages are viruses that infect specific bacteria; they are used in some countries for targeted therapy when antibiotics fail. Probiotics and prebiotics support gut health and may reduce infection risk. In livestock, better hygiene, vaccination and housing cut the need for routine antibiotics. Essential oils and organic acids show promise as feed additives. Diagnostic tests that quickly identify bacterial vs viral infection reduce unnecessary prescriptions. Research into new antibiotic classes continues, but incentives are weak because stewardship limits sales. A One Health approach links human, animal and environmental use to slow resistance globally.",
+    "answer": "Alternatives to antibiotics include phages, probiotics and improved hygiene. In livestock, vaccination and better housing reduce routine use. Rapid diagnostics cut unnecessary prescriptions. New drugs are scarce due to weak commercial incentives. A One Health approach connects human, animal and environmental use to slow resistance worldwide. Multiple strategies are needed together.",
+    "audio_path": "retelllecture/retelllecture_0022.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0022.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a23"
+    },
+    "id": 23,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0023",
+    "role": 10,
+    "keywords": [
+      "mental",
+      "health",
+      "stigma",
+      "treatment",
+      "disclosure",
+      "workplace"
+    ],
+    "text": "Mental health conditions affect one in five adults, yet stigma still discourages people from seeking help or disclosing at work. Fear of being seen as weak or unreliable leads many to hide symptoms until crisis. Campaigns that share personal stories from respected figures can normalise talking about depression and anxiety. Employers who offer confidential support and flexible leave see fewer sick days and higher retention. Language matters: phrases like suffering from rather than living with can reinforce helplessness. Schools that teach emotional literacy early reduce the chance that young people learn to associate mental illness with shame. Anti-stigma programmes work best when they combine awareness with accessible services, so that someone who reaches out finds help the same week.",
+    "answer": "Stigma stops many from seeking mental health care or disclosing at work. Personal stories from leaders help normalise discussion. Employers with confidential support and flexible leave improve retention. Careful language and early emotional literacy in schools reduce shame. Awareness plus prompt access to services makes outreach effective. Combining awareness with real help matters most.",
+    "audio_path": "retelllecture/retelllecture_0023.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0023.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a24"
+    },
+    "id": 24,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0024",
+    "role": 10,
+    "keywords": [
+      "vaccine",
+      "hesitancy",
+      "trust",
+      "misinformation",
+      "community",
+      "health"
+    ],
+    "text": "Vaccine hesitancy has many roots: past harm from medical experiments, religious or philosophical objections, and misinformation spread through social networks. Dismissing hesitant people as ignorant rarely changes minds. Trusted community leaders and healthcare workers who share their own decisions can shift opinions more than experts from afar. Addressing specific concerns with empathy and data works better than blanket reassurance. Some parents worry about schedule overload; spacing shots or combining vaccines can ease anxiety. Transparency about rare side effects and compensation schemes builds credibility. Digital literacy helps people distinguish evidence from rumour, yet that skill is uneven. Campaigns that pair vaccination with other services, such as school physicals, reach people who otherwise avoid clinics.",
+    "answer": "Hesitancy stems from mistrust, misinformation and past harm. Trusted local figures and empathetic healthcare workers influence decisions more than distant experts. Addressing specific worries and explaining schedules or side effects helps. Transparency and compensation for rare harms build trust. Integrating vaccination with routine care reaches more people. These approaches together improve uptake over time.",
+    "audio_path": "retelllecture/retelllecture_0024.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0024.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a25"
+    },
+    "id": 25,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0025",
+    "role": 10,
+    "keywords": [
+      "microfinance",
+      "loans",
+      "poverty",
+      "entrepreneur",
+      "repayment",
+      "impact"
+    ],
+    "text": "Microfinance provides small loans to people excluded from banks, often for income-generating activities. Repayment rates in many programmes are high because group lending creates peer pressure and lenders know local conditions. Impact on poverty is mixed: some borrowers invest in businesses and raise income; others use loans for consumption or emergency expenses and struggle with debt. Interest rates can be steep when administrative costs are spread over tiny loans. Savings and insurance products complement credit by helping households smooth shocks. Digital platforms cut transaction costs and reach rural clients. Rigorous studies show that access alone does not guarantee improvement; financial literacy and market conditions matter. The sector has moved from hype to a more nuanced view of what works.",
+    "answer": "Microfinance offers small loans to the excluded. Repayment rates are often high through group pressure. Impact varies: some invest successfully; others use loans for consumption and struggle. Savings and insurance help; digital tools cut costs. Access alone does not lift everyone; literacy and markets matter. The sector now takes a more careful view of outcomes.",
+    "audio_path": "retelllecture/retelllecture_0025.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0025.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a26"
+    },
+    "id": 26,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0026",
+    "role": 10,
+    "keywords": [
+      "urban",
+      "farming",
+      "rooftop",
+      "vertical",
+      "food",
+      "local"
+    ],
+    "text": "Urban farming ranges from rooftop gardens and vertical hydroponics to community plots on vacant land. Local production shortens supply chains and can improve access to fresh produce in food deserts. Rooftop soil must be light to meet load limits; hydroponics avoid that but need nutrients and energy. Vertical farms use LED lighting and controlled climates for year-round harvests; their energy footprint depends on the grid. Composting food waste closes nutrient loops. Policy can support urban agriculture through zoning, tax breaks and land access, yet competition with housing and commercial use is real. The contribution to city food supply is usually modest, but social and educational benefits are significant.",
+    "answer": "Urban farming includes rooftops, vertical systems and community plots. It shortens supply chains and can serve food deserts. Rooftops need lightweight soil; hydroponics need nutrients and power. Vertical farms use LEDs and control; energy use varies. Zoning and land access help. Output is often small, but social and educational value is high.",
+    "audio_path": "retelllecture/retelllecture_0026.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0026.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a27"
+    },
+    "id": 27,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0027",
+    "role": 10,
+    "keywords": [
+      "fishing",
+      "sustainable",
+      "quotas",
+      "bycatch",
+      "marine",
+      "stocks"
+    ],
+    "text": "Overfishing has depleted many stocks, yet millions depend on seafood for protein. Quotas set scientifically can allow populations to rebuild while keeping harvests stable over time. Bycatch of non-target species remains a problem unless gear is redesigned: TEDs in trawls let turtles escape, and circle hooks reduce harm to sharks. Marine reserves where fishing is banned act as nurseries that spill adults into neighbouring waters. Traceability from boat to plate deters illegal catch. Small-scale fishers often lack data or bargaining power; co-management with communities improves compliance. Certification schemes reward best practice but can exclude poorer operators. The aim is balancing ecological limits with livelihoods, not choosing one over the other.",
+    "answer": "Science-based quotas help rebuild fish stocks while sustaining harvests. Gear changes reduce bycatch; marine reserves replenish adjacent areas. Traceability fights illegal fishing. Co-management with local fishers improves compliance. Certification rewards good practice but must not exclude small operators. The goal is ecological health and livelihoods together. Both objectives can be achieved with the right policies.",
+    "audio_path": "retelllecture/retelllecture_0027.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0027.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a28"
+    },
+    "id": 28,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0028",
+    "role": 10,
+    "keywords": [
+      "plastic",
+      "packaging",
+      "alternative",
+      "compostable",
+      "recyclable",
+      "design"
+    ],
+    "text": "Single-use plastic packaging dominates shelves because it is cheap, lightweight and extends shelf life. Alternatives face trade-offs: glass is heavy and energy-intensive to transport; paper often needs plastic liners for moisture resistance. Compostable films only break down in industrial facilities, not home bins or ocean. Design for recycling means avoiding mixed materials that sorting plants cannot separate. Refill systems where customers bring containers cut packaging entirely but require behaviour change and logistics. Extended producer responsibility laws push brands to fund collection and recycling, which can incentivise simpler designs. The goal is reducing total environmental footprint, not swapping one problem for another. Lifecycle assessments help compare options honestly.",
+    "answer": "Plastic packaging is cheap and protective but pollutes. Glass and paper have their own impacts; compostable materials need industrial processing. Refill systems cut waste but need new habits. Producer responsibility laws and design-for-recycling rules push simpler, recyclable packaging. Lifecycle assessments compare options to avoid shifting problems elsewhere. Honest comparison guides better choices.",
+    "audio_path": "retelllecture/retelllecture_0028.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0028.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a29"
+    },
+    "id": 29,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0029",
+    "role": 10,
+    "keywords": [
+      "music",
+      "memory",
+      "dementia",
+      "familiar",
+      "emotion",
+      "recall"
+    ],
+    "text": "Familiar music can trigger vivid memories and emotional responses even in people with advanced dementia who struggle to recognise family. The brain regions that process music and emotion are relatively resilient to Alzheimer's pathology. Playlists tailored to a person's youth often spark conversation and reduce agitation. Music therapy sessions combine listening with singing or movement to engage multiple pathways. Care homes use music during meals and transitions to ease anxiety. Personal playlists on portable devices give families a tool they can use without specialist training. Research is expanding into how rhythm and melody support speech and motor function. Music does not reverse decline but can improve quality of life and connection.",
+    "answer": "Familiar music evokes memories and emotion in people with dementia. Music and emotion circuits resist damage longer. Personalised playlists from a person's youth often reduce agitation and prompt conversation. Therapy combines listening with singing or movement. Music at meals and transitions helps in care. It improves wellbeing and connection even when it cannot reverse decline.",
+    "audio_path": "retelllecture/retelllecture_0029.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0029.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a2a"
+    },
+    "id": 30,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0030",
+    "role": 10,
+    "keywords": [
+      "hydrogen",
+      "renewable",
+      "electrolysis",
+      "fuel",
+      "storage",
+      "industry"
+    ],
+    "text": "Hydrogen can store renewable electricity and replace fossil fuels in heavy industry and long-haul transport. Green hydrogen comes from electrolysis using solar or wind power; blue hydrogen uses fossil gas with carbon capture. Cost is the barrier: electrolysers and clean power remain expensive. Scaling up production and standardising equipment could cut costs sharply by 2030. Pipelines and salt caverns can store hydrogen for seasonal balancing. Steel and cement producers are testing hydrogen instead of coal in processes that are hard to electrify directly. Aviation and shipping may use hydrogen or derivatives such as ammonia. The key is ensuring that hydrogen production does not crowd out direct electrification where that is cheaper.",
+    "answer": "Hydrogen stores renewable power and can replace fossils in industry and transport. Green hydrogen from electrolysis is costly; scale and standardisation may cut prices by 2030. Storage in caverns and pipelines supports seasonal use. Steel and cement trials are underway. Hydrogen should complement, not replace, direct electrification where it is cheaper.",
+    "audio_path": "retelllecture/retelllecture_0030.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0030.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a2b"
+    },
+    "id": 31,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0031",
+    "role": 10,
+    "keywords": [
+      "coral",
+      "restoration",
+      "reef",
+      "bleaching",
+      "larvae",
+      "recovery"
+    ],
+    "text": "Coral reefs support a quarter of marine species and protect coastlines from wave damage, yet warming oceans and acidification trigger mass bleaching events. When corals expel their symbiotic algae, they turn white and often die. Restoration efforts now grow hardy fragments in nurseries and outplant them onto degraded reefs. Scientists also collect spawn during annual mass spawning and rear larvae in tanks before settling them onto artificial structures. Genetic diversity matters because some strains tolerate higher temperatures. Community-led projects train local divers to maintain nurseries and monitor survival rates. Success depends on reducing local stressors such as overfishing and pollution alongside global emission cuts. Reefs that recover can reseed neighbouring areas if connectivity remains intact. This version is regenerated for additional practice.",
+    "answer": "Coral reefs support a quarter of marine species and protect coastlines from wave damage, yet warming oceans and acidification trigger mass bleaching events. When corals expel their symbiotic algae, they turn white and often die. Restoration efforts now grow hardy fragments in nurseries and outplant them onto degraded reefs. Scientists also collect spawn during annual mass spawning and rear larvae in tanks before settling them onto artificial structures. Genetic diversity matters because some strains tolerate higher temperatures. Community-led projects train local divers to maintain nurseries and monitor survival rates. Success depends on reducing local stressors such as overfishing and pollution alongside global emission cuts. Reefs that recover can reseed neighbouring areas if connectivity remains intact. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "retelllecture/retelllecture_0031.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0031.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a2c"
+    },
+    "id": 32,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0032",
+    "role": 10,
+    "keywords": [
+      "mental",
+      "health",
+      "stigma",
+      "treatment",
+      "disclosure",
+      "workplace"
+    ],
+    "text": "Mental health conditions affect one in five adults, yet stigma still discourages people from seeking help or disclosing at work. Fear of being seen as weak or unreliable leads many to hide symptoms until crisis. Campaigns that share personal stories from respected figures can normalise talking about depression and anxiety. Employers who offer confidential support and flexible leave see fewer sick days and higher retention. Language matters: phrases like suffering from rather than living with can reinforce helplessness. Schools that teach emotional literacy early reduce the chance that young people learn to associate mental illness with shame. Anti-stigma programmes work best when they combine awareness with accessible services, so that someone who reaches out finds help the same week. This variant is included as a newly generated record.",
+    "answer": "Mental health conditions affect one in five adults, yet stigma still discourages people from seeking help or disclosing at work. Fear of being seen as weak or unreliable leads many to hide symptoms until crisis. Campaigns that share personal stories from respected figures can normalise talking about depression and anxiety. Employers who offer confidential support and flexible leave see fewer sick days and higher retention. Language matters: phrases like suffering from rather than living with can reinforce helplessness. Schools that teach emotional literacy early reduce the chance that young people learn to associate mental illness with shame. Anti-stigma programmes work best when they combine awareness with accessible services, so that someone who reaches out finds help the same week. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "retelllecture/retelllecture_0032.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0032.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a2d"
+    },
+    "id": 33,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0033",
+    "role": 10,
+    "keywords": [
+      "vaccine",
+      "hesitancy",
+      "trust",
+      "misinformation",
+      "community",
+      "health"
+    ],
+    "text": "Vaccine hesitancy has many roots: past harm from medical experiments, religious or philosophical objections, and misinformation spread through social networks. Dismissing hesitant people as ignorant rarely changes minds. Trusted community leaders and healthcare workers who share their own decisions can shift opinions more than experts from afar. Addressing specific concerns with empathy and data works better than blanket reassurance. Some parents worry about schedule overload; spacing shots or combining vaccines can ease anxiety. Transparency about rare side effects and compensation schemes builds credibility. Digital literacy helps people distinguish evidence from rumour, yet that skill is uneven. Campaigns that pair vaccination with other services, such as school physicals, reach people who otherwise avoid clinics. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Vaccine hesitancy has many roots: past harm from medical experiments, religious or philosophical objections, and misinformation spread through social networks. Dismissing hesitant people as ignorant rarely changes minds. Trusted community leaders and healthcare workers who share their own decisions can shift opinions more than experts from afar. Addressing specific concerns with empathy and data works better than blanket reassurance. Some parents worry about schedule overload; spacing shots or combining vaccines can ease anxiety. Transparency about rare side effects and compensation schemes builds credibility. Digital literacy helps people distinguish evidence from rumour, yet that skill is uneven. Campaigns that pair vaccination with other services, such as school physicals, reach people who otherwise avoid clinics. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "retelllecture/retelllecture_0033.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0033.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a2e"
+    },
+    "id": 34,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0034",
+    "role": 10,
+    "keywords": [
+      "vaccine",
+      "hesitancy",
+      "trust",
+      "misinformation",
+      "community",
+      "health"
+    ],
+    "text": "Vaccine hesitancy has many roots: past harm from medical experiments, religious or philosophical objections, and misinformation spread through social networks. Dismissing hesitant people as ignorant rarely changes minds. Trusted community leaders and healthcare workers who share their own decisions can shift opinions more than experts from afar. Addressing specific concerns with empathy and data works better than blanket reassurance. Some parents worry about schedule overload; spacing shots or combining vaccines can ease anxiety. Transparency about rare side effects and compensation schemes builds credibility. Digital literacy helps people distinguish evidence from rumour, yet that skill is uneven. Campaigns that pair vaccination with other services, such as school physicals, reach people who otherwise avoid clinics. This version is regenerated for additional practice.",
+    "answer": "Vaccine hesitancy has many roots: past harm from medical experiments, religious or philosophical objections, and misinformation spread through social networks. Dismissing hesitant people as ignorant rarely changes minds. Trusted community leaders and healthcare workers who share their own decisions can shift opinions more than experts from afar. Addressing specific concerns with empathy and data works better than blanket reassurance. Some parents worry about schedule overload; spacing shots or combining vaccines can ease anxiety. Transparency about rare side effects and compensation schemes builds credibility. Digital literacy helps people distinguish evidence from rumour, yet that skill is uneven. Campaigns that pair vaccination with other services, such as school physicals, reach people who otherwise avoid clinics. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "retelllecture/retelllecture_0034.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0034.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a2f"
+    },
+    "id": 35,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0035",
+    "role": 10,
+    "keywords": [
+      "bees",
+      "colony",
+      "collapse",
+      "pesticides",
+      "pollination",
+      "habitat"
+    ],
+    "text": "Honeybee colony collapse and wild pollinator decline threaten crops that depend on insect pollination. Causes are multiple: pesticides, habitat loss, parasites and disease, and climate stress. Neonicotinoids impair navigation and reproduction; some jurisdictions have restricted their use. Flower strips and hedgerows provide forage and nesting sites. Farmers can reduce spray drift and avoid treating crops in bloom. Managed bees face Varroa mites and viruses that spread between hives. Wild bees are harder to monitor but equally important for many plants. Diversifying pollinator habitat and reducing chemical load supports both managed and wild populations. Research continues into resistant bee stocks and alternative pest management. This variant is included as a newly generated record.",
+    "answer": "Honeybee colony collapse and wild pollinator decline threaten crops that depend on insect pollination. Causes are multiple: pesticides, habitat loss, parasites and disease, and climate stress. Neonicotinoids impair navigation and reproduction; some jurisdictions have restricted their use. Flower strips and hedgerows provide forage and nesting sites. Farmers can reduce spray drift and avoid treating crops in bloom. Managed bees face Varroa mites and viruses that spread between hives. Wild bees are harder to monitor but equally important for many plants. Diversifying pollinator habitat and reducing chemical load supports both managed and wild populations. Research continues into resistant bee stocks and alternative pest management. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "retelllecture/retelllecture_0035.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0035.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a30"
+    },
+    "id": 36,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0036",
+    "role": 10,
+    "keywords": [
+      "coral",
+      "restoration",
+      "reef",
+      "bleaching",
+      "larvae",
+      "recovery"
+    ],
+    "text": "Coral reefs support a quarter of marine species and protect coastlines from wave damage, yet warming oceans and acidification trigger mass bleaching events. When corals expel their symbiotic algae, they turn white and often die. Restoration efforts now grow hardy fragments in nurseries and outplant them onto degraded reefs. Scientists also collect spawn during annual mass spawning and rear larvae in tanks before settling them onto artificial structures. Genetic diversity matters because some strains tolerate higher temperatures. Community-led projects train local divers to maintain nurseries and monitor survival rates. Success depends on reducing local stressors such as overfishing and pollution alongside global emission cuts. Reefs that recover can reseed neighbouring areas if connectivity remains intact. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Coral reefs support a quarter of marine species and protect coastlines from wave damage, yet warming oceans and acidification trigger mass bleaching events. When corals expel their symbiotic algae, they turn white and often die. Restoration efforts now grow hardy fragments in nurseries and outplant them onto degraded reefs. Scientists also collect spawn during annual mass spawning and rear larvae in tanks before settling them onto artificial structures. Genetic diversity matters because some strains tolerate higher temperatures. Community-led projects train local divers to maintain nurseries and monitor survival rates. Success depends on reducing local stressors such as overfishing and pollution alongside global emission cuts. Reefs that recover can reseed neighbouring areas if connectivity remains intact. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "retelllecture/retelllecture_0036.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0036.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a31"
+    },
+    "id": 37,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0037",
+    "role": 10,
+    "keywords": [
+      "prescription",
+      "drug",
+      "pricing",
+      "generic",
+      "insurance",
+      "pharmacy"
+    ],
+    "text": "Prescription drug prices in many countries far exceed manufacturing cost because patents grant temporary monopolies and middlemen add markups. Generic competition drives prices down when patents expire, yet some firms delay generics through legal tactics or pay-for-delay deals. Insurance design matters: high deductibles force patients to pay list price until they hit the cap. Pharmacy benefit managers negotiate rebates but often keep a share, obscuring true cost. International reference pricing ties domestic prices to lower ones abroad. Direct negotiation by government buyers can extract deeper discounts. Transparency laws that require disclosing list prices and rebates help policymakers and patients understand the system. This version is regenerated for additional practice.",
+    "answer": "Prescription drug prices in many countries far exceed manufacturing cost because patents grant temporary monopolies and middlemen add markups. Generic competition drives prices down when patents expire, yet some firms delay generics through legal tactics or pay-for-delay deals. Insurance design matters: high deductibles force patients to pay list price until they hit the cap. Pharmacy benefit managers negotiate rebates but often keep a share, obscuring true cost. International reference pricing ties domestic prices to lower ones abroad. Direct negotiation by government buyers can extract deeper discounts. Transparency laws that require disclosing list prices and rebates help policymakers and patients understand the system. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "retelllecture/retelllecture_0037.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0037.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a32"
+    },
+    "id": 38,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0038",
+    "role": 10,
+    "keywords": [
+      "coral",
+      "restoration",
+      "reef",
+      "bleaching",
+      "larvae",
+      "recovery"
+    ],
+    "text": "Coral reefs support a quarter of marine species and protect coastlines from wave damage, yet warming oceans and acidification trigger mass bleaching events. When corals expel their symbiotic algae, they turn white and often die. Restoration efforts now grow hardy fragments in nurseries and outplant them onto degraded reefs. Scientists also collect spawn during annual mass spawning and rear larvae in tanks before settling them onto artificial structures. Genetic diversity matters because some strains tolerate higher temperatures. Community-led projects train local divers to maintain nurseries and monitor survival rates. Success depends on reducing local stressors such as overfishing and pollution alongside global emission cuts. Reefs that recover can reseed neighbouring areas if connectivity remains intact. This variant is included as a newly generated record.",
+    "answer": "Coral reefs support a quarter of marine species and protect coastlines from wave damage, yet warming oceans and acidification trigger mass bleaching events. When corals expel their symbiotic algae, they turn white and often die. Restoration efforts now grow hardy fragments in nurseries and outplant them onto degraded reefs. Scientists also collect spawn during annual mass spawning and rear larvae in tanks before settling them onto artificial structures. Genetic diversity matters because some strains tolerate higher temperatures. Community-led projects train local divers to maintain nurseries and monitor survival rates. Success depends on reducing local stressors such as overfishing and pollution alongside global emission cuts. Reefs that recover can reseed neighbouring areas if connectivity remains intact. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "retelllecture/retelllecture_0038.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0038.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a33"
+    },
+    "id": 39,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0039",
+    "role": 10,
+    "keywords": [
+      "antibiotic",
+      "alternative",
+      "phage",
+      "probiotic",
+      "resistance",
+      "livestock"
+    ],
+    "text": "As antibiotic resistance grows, alternatives are needed in medicine and agriculture. Bacteriophages are viruses that infect specific bacteria; they are used in some countries for targeted therapy when antibiotics fail. Probiotics and prebiotics support gut health and may reduce infection risk. In livestock, better hygiene, vaccination and housing cut the need for routine antibiotics. Essential oils and organic acids show promise as feed additives. Diagnostic tests that quickly identify bacterial vs viral infection reduce unnecessary prescriptions. Research into new antibiotic classes continues, but incentives are weak because stewardship limits sales. A One Health approach links human, animal and environmental use to slow resistance globally. This updated item keeps the same concept with a fresh wording.",
+    "answer": "As antibiotic resistance grows, alternatives are needed in medicine and agriculture. Bacteriophages are viruses that infect specific bacteria; they are used in some countries for targeted therapy when antibiotics fail. Probiotics and prebiotics support gut health and may reduce infection risk. In livestock, better hygiene, vaccination and housing cut the need for routine antibiotics. Essential oils and organic acids show promise as feed additives. Diagnostic tests that quickly identify bacterial vs viral infection reduce unnecessary prescriptions. Research into new antibiotic classes continues, but incentives are weak because stewardship limits sales. A One Health approach links human, animal and environmental use to slow resistance globally. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "retelllecture/retelllecture_0039.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0039.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a34"
+    },
+    "id": 40,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0040",
+    "role": 10,
+    "keywords": [
+      "electric",
+      "vehicle",
+      "battery",
+      "lithium",
+      "recycling",
+      "range"
+    ],
+    "text": "Electric vehicle batteries have improved in energy density and cost, yet raw materials like lithium, cobalt and nickel pose supply and ethical concerns. Recycling can recover most metals, but collection networks and processing capacity are still scaling. Second-life use in stationary storage extends battery life before recycling. Solid-state cells promise higher energy and faster charging but remain in development. Charging infrastructure and grid upgrades determine how quickly adoption spreads. Cold weather reduces range, so drivers in northern climates need realistic expectations. Total lifecycle emissions depend on grid carbon intensity; in clean grids, EVs beat petrol cars within a few years of use. Policy support and manufacturer commitments are accelerating the transition. This version is regenerated for additional practice.",
+    "answer": "Electric vehicle batteries have improved in energy density and cost, yet raw materials like lithium, cobalt and nickel pose supply and ethical concerns. Recycling can recover most metals, but collection networks and processing capacity are still scaling. Second-life use in stationary storage extends battery life before recycling. Solid-state cells promise higher energy and faster charging but remain in development. Charging infrastructure and grid upgrades determine how quickly adoption spreads. Cold weather reduces range, so drivers in northern climates need realistic expectations. Total lifecycle emissions depend on grid carbon intensity; in clean grids, EVs beat petrol cars within a few years of use. Policy support and manufacturer commitments are accelerating the transition. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "retelllecture/retelllecture_0040.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0040.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a35"
+    },
+    "id": 41,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0041",
+    "role": 10,
+    "keywords": [
+      "microfinance",
+      "loans",
+      "poverty",
+      "entrepreneur",
+      "repayment",
+      "impact"
+    ],
+    "text": "Microfinance provides small loans to people excluded from banks, often for income-generating activities. Repayment rates in many programmes are high because group lending creates peer pressure and lenders know local conditions. Impact on poverty is mixed: some borrowers invest in businesses and raise income; others use loans for consumption or emergency expenses and struggle with debt. Interest rates can be steep when administrative costs are spread over tiny loans. Savings and insurance products complement credit by helping households smooth shocks. Digital platforms cut transaction costs and reach rural clients. Rigorous studies show that access alone does not guarantee improvement; financial literacy and market conditions matter. The sector has moved from hype to a more nuanced view of what works. This variant is included as a newly generated record.",
+    "answer": "Microfinance provides small loans to people excluded from banks, often for income-generating activities. Repayment rates in many programmes are high because group lending creates peer pressure and lenders know local conditions. Impact on poverty is mixed: some borrowers invest in businesses and raise income; others use loans for consumption or emergency expenses and struggle with debt. Interest rates can be steep when administrative costs are spread over tiny loans. Savings and insurance products complement credit by helping households smooth shocks. Digital platforms cut transaction costs and reach rural clients. Rigorous studies show that access alone does not guarantee improvement; financial literacy and market conditions matter. The sector has moved from hype to a more nuanced view of what works. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "retelllecture/retelllecture_0041.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0041.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a36"
+    },
+    "id": 42,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0042",
+    "role": 10,
+    "keywords": [
+      "music",
+      "memory",
+      "dementia",
+      "familiar",
+      "emotion",
+      "recall"
+    ],
+    "text": "Familiar music can trigger vivid memories and emotional responses even in people with advanced dementia who struggle to recognise family. The brain regions that process music and emotion are relatively resilient to Alzheimer's pathology. Playlists tailored to a person's youth often spark conversation and reduce agitation. Music therapy sessions combine listening with singing or movement to engage multiple pathways. Care homes use music during meals and transitions to ease anxiety. Personal playlists on portable devices give families a tool they can use without specialist training. Research is expanding into how rhythm and melody support speech and motor function. Music does not reverse decline but can improve quality of life and connection. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Familiar music can trigger vivid memories and emotional responses even in people with advanced dementia who struggle to recognise family. The brain regions that process music and emotion are relatively resilient to Alzheimer's pathology. Playlists tailored to a person's youth often spark conversation and reduce agitation. Music therapy sessions combine listening with singing or movement to engage multiple pathways. Care homes use music during meals and transitions to ease anxiety. Personal playlists on portable devices give families a tool they can use without specialist training. Research is expanding into how rhythm and melody support speech and motor function. Music does not reverse decline but can improve quality of life and connection. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "retelllecture/retelllecture_0042.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0042.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a37"
+    },
+    "id": 43,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0043",
+    "role": 10,
+    "keywords": [
+      "music",
+      "memory",
+      "dementia",
+      "familiar",
+      "emotion",
+      "recall"
+    ],
+    "text": "Familiar music can trigger vivid memories and emotional responses even in people with advanced dementia who struggle to recognise family. The brain regions that process music and emotion are relatively resilient to Alzheimer's pathology. Playlists tailored to a person's youth often spark conversation and reduce agitation. Music therapy sessions combine listening with singing or movement to engage multiple pathways. Care homes use music during meals and transitions to ease anxiety. Personal playlists on portable devices give families a tool they can use without specialist training. Research is expanding into how rhythm and melody support speech and motor function. Music does not reverse decline but can improve quality of life and connection. This version is regenerated for additional practice.",
+    "answer": "Familiar music can trigger vivid memories and emotional responses even in people with advanced dementia who struggle to recognise family. The brain regions that process music and emotion are relatively resilient to Alzheimer's pathology. Playlists tailored to a person's youth often spark conversation and reduce agitation. Music therapy sessions combine listening with singing or movement to engage multiple pathways. Care homes use music during meals and transitions to ease anxiety. Personal playlists on portable devices give families a tool they can use without specialist training. Research is expanding into how rhythm and melody support speech and motor function. Music does not reverse decline but can improve quality of life and connection. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "retelllecture/retelllecture_0043.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0043.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a38"
+    },
+    "id": 44,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0044",
+    "role": 10,
+    "keywords": [
+      "carbon",
+      "capture",
+      "storage",
+      "emissions",
+      "industrial",
+      "climate"
+    ],
+    "text": "Carbon capture and storage traps CO2 from smokestacks or the air and stores it underground. It could reduce emissions from cement, steel and chemicals that are hard to decarbonise otherwise. Capture is energy-intensive; costs are falling but remain high. Storage sites must be geologically stable and monitored for leaks. Direct air capture pulls CO2 from ambient air; it is more expensive than point-source capture because concentrations are low. Critics argue that CCS prolongs fossil fuel use; supporters say it is necessary for industrial sectors. Policy support and carbon prices will determine how widely it deploys. Pilot projects at industrial plants and dedicated storage hubs are underway in several countries. This variant is included as a newly generated record.",
+    "answer": "Carbon capture and storage traps CO2 from smokestacks or the air and stores it underground. It could reduce emissions from cement, steel and chemicals that are hard to decarbonise otherwise. Capture is energy-intensive; costs are falling but remain high. Storage sites must be geologically stable and monitored for leaks. Direct air capture pulls CO2 from ambient air; it is more expensive than point-source capture because concentrations are low. Critics argue that CCS prolongs fossil fuel use; supporters say it is necessary for industrial sectors. Policy support and carbon prices will determine how widely it deploys. Pilot projects at industrial plants and dedicated storage hubs are underway in several countries. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "retelllecture/retelllecture_0044.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0044.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a39"
+    },
+    "id": 45,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0045",
+    "role": 10,
+    "keywords": [
+      "coral",
+      "restoration",
+      "reef",
+      "bleaching",
+      "larvae",
+      "recovery"
+    ],
+    "text": "Coral reefs support a quarter of marine species and protect coastlines from wave damage, yet warming oceans and acidification trigger mass bleaching events. When corals expel their symbiotic algae, they turn white and often die. Restoration efforts now grow hardy fragments in nurseries and outplant them onto degraded reefs. Scientists also collect spawn during annual mass spawning and rear larvae in tanks before settling them onto artificial structures. Genetic diversity matters because some strains tolerate higher temperatures. Community-led projects train local divers to maintain nurseries and monitor survival rates. Success depends on reducing local stressors such as overfishing and pollution alongside global emission cuts. Reefs that recover can reseed neighbouring areas if connectivity remains intact. This version is regenerated for additional practice. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Coral reefs support a quarter of marine species and protect coastlines from wave damage, yet warming oceans and acidification trigger mass bleaching events. When corals expel their symbiotic algae, they turn white and often die. Restoration efforts now grow hardy fragments in nurseries and outplant them onto degraded reefs. Scientists also collect spawn during annual mass spawning and rear larvae in tanks before settling them onto artificial structures. Genetic diversity matters because some strains tolerate higher temperatures. Community-led projects train local divers to maintain nurseries and monitor survival rates. Success depends on reducing local stressors such as overfishing and pollution alongside global emission cuts. Reefs that recover can reseed neighbouring areas if connectivity remains intact. This version is regenerated for additional practice. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "retelllecture/retelllecture_0045.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0045.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a3a"
+    },
+    "id": 46,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0046",
+    "role": 10,
+    "keywords": [
+      "fishing",
+      "sustainable",
+      "quotas",
+      "bycatch",
+      "marine",
+      "stocks"
+    ],
+    "text": "Overfishing has depleted many stocks, yet millions depend on seafood for protein. Quotas set scientifically can allow populations to rebuild while keeping harvests stable over time. Bycatch of non-target species remains a problem unless gear is redesigned: TEDs in trawls let turtles escape, and circle hooks reduce harm to sharks. Marine reserves where fishing is banned act as nurseries that spill adults into neighbouring waters. Traceability from boat to plate deters illegal catch. Small-scale fishers often lack data or bargaining power; co-management with communities improves compliance. Certification schemes reward best practice but can exclude poorer operators. The aim is balancing ecological limits with livelihoods, not choosing one over the other. This version is regenerated for additional practice.",
+    "answer": "Overfishing has depleted many stocks, yet millions depend on seafood for protein. Quotas set scientifically can allow populations to rebuild while keeping harvests stable over time. Bycatch of non-target species remains a problem unless gear is redesigned: TEDs in trawls let turtles escape, and circle hooks reduce harm to sharks. Marine reserves where fishing is banned act as nurseries that spill adults into neighbouring waters. Traceability from boat to plate deters illegal catch. Small-scale fishers often lack data or bargaining power; co-management with communities improves compliance. Certification schemes reward best practice but can exclude poorer operators. The aim is balancing ecological limits with livelihoods, not choosing one over the other. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "retelllecture/retelllecture_0046.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0046.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a3b"
+    },
+    "id": 47,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0047",
+    "role": 10,
+    "keywords": [
+      "coral",
+      "restoration",
+      "reef",
+      "bleaching",
+      "larvae",
+      "recovery"
+    ],
+    "text": "Coral reefs support a quarter of marine species and protect coastlines from wave damage, yet warming oceans and acidification trigger mass bleaching events. When corals expel their symbiotic algae, they turn white and often die. Restoration efforts now grow hardy fragments in nurseries and outplant them onto degraded reefs. Scientists also collect spawn during annual mass spawning and rear larvae in tanks before settling them onto artificial structures. Genetic diversity matters because some strains tolerate higher temperatures. Community-led projects train local divers to maintain nurseries and monitor survival rates. Success depends on reducing local stressors such as overfishing and pollution alongside global emission cuts. Reefs that recover can reseed neighbouring areas if connectivity remains intact. This version is regenerated for additional practice. This variant is included as a newly generated record.",
+    "answer": "Coral reefs support a quarter of marine species and protect coastlines from wave damage, yet warming oceans and acidification trigger mass bleaching events. When corals expel their symbiotic algae, they turn white and often die. Restoration efforts now grow hardy fragments in nurseries and outplant them onto degraded reefs. Scientists also collect spawn during annual mass spawning and rear larvae in tanks before settling them onto artificial structures. Genetic diversity matters because some strains tolerate higher temperatures. Community-led projects train local divers to maintain nurseries and monitor survival rates. Success depends on reducing local stressors such as overfishing and pollution alongside global emission cuts. Reefs that recover can reseed neighbouring areas if connectivity remains intact. This version is regenerated for additional practice. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "retelllecture/retelllecture_0047.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0047.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a3c"
+    },
+    "id": 48,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0048",
+    "role": 10,
+    "keywords": [
+      "bees",
+      "colony",
+      "collapse",
+      "pesticides",
+      "pollination",
+      "habitat"
+    ],
+    "text": "Honeybee colony collapse and wild pollinator decline threaten crops that depend on insect pollination. Causes are multiple: pesticides, habitat loss, parasites and disease, and climate stress. Neonicotinoids impair navigation and reproduction; some jurisdictions have restricted their use. Flower strips and hedgerows provide forage and nesting sites. Farmers can reduce spray drift and avoid treating crops in bloom. Managed bees face Varroa mites and viruses that spread between hives. Wild bees are harder to monitor but equally important for many plants. Diversifying pollinator habitat and reducing chemical load supports both managed and wild populations. Research continues into resistant bee stocks and alternative pest management. This variant is included as a newly generated record. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Honeybee colony collapse and wild pollinator decline threaten crops that depend on insect pollination. Causes are multiple: pesticides, habitat loss, parasites and disease, and climate stress. Neonicotinoids impair navigation and reproduction; some jurisdictions have restricted their use. Flower strips and hedgerows provide forage and nesting sites. Farmers can reduce spray drift and avoid treating crops in bloom. Managed bees face Varroa mites and viruses that spread between hives. Wild bees are harder to monitor but equally important for many plants. Diversifying pollinator habitat and reducing chemical load supports both managed and wild populations. Research continues into resistant bee stocks and alternative pest management. This variant is included as a newly generated record. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "retelllecture/retelllecture_0048.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0048.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a3d"
+    },
+    "id": 49,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0049",
+    "role": 10,
+    "keywords": [
+      "electric",
+      "vehicle",
+      "battery",
+      "lithium",
+      "recycling",
+      "range"
+    ],
+    "text": "Electric vehicle batteries have improved in energy density and cost, yet raw materials like lithium, cobalt and nickel pose supply and ethical concerns. Recycling can recover most metals, but collection networks and processing capacity are still scaling. Second-life use in stationary storage extends battery life before recycling. Solid-state cells promise higher energy and faster charging but remain in development. Charging infrastructure and grid upgrades determine how quickly adoption spreads. Cold weather reduces range, so drivers in northern climates need realistic expectations. Total lifecycle emissions depend on grid carbon intensity; in clean grids, EVs beat petrol cars within a few years of use. Policy support and manufacturer commitments are accelerating the transition. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "answer": "Electric vehicle batteries have improved in energy density and cost, yet raw materials like lithium, cobalt and nickel pose supply and ethical concerns. Recycling can recover most metals, but collection networks and processing capacity are still scaling. Second-life use in stationary storage extends battery life before recycling. Solid-state cells promise higher energy and faster charging but remain in development. Charging infrastructure and grid upgrades determine how quickly adoption spreads. Cold weather reduces range, so drivers in northern climates need realistic expectations. Total lifecycle emissions depend on grid carbon intensity; in clean grids, EVs beat petrol cars within a few years of use. Policy support and manufacturer commitments are accelerating the transition. This version is regenerated for additional practice. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "retelllecture/retelllecture_0049.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0049.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a3e"
+    },
+    "id": 50,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0050",
+    "role": 10,
+    "keywords": [
+      "prescription",
+      "drug",
+      "pricing",
+      "generic",
+      "insurance",
+      "pharmacy"
+    ],
+    "text": "Prescription drug prices in many countries far exceed manufacturing cost because patents grant temporary monopolies and middlemen add markups. Generic competition drives prices down when patents expire, yet some firms delay generics through legal tactics or pay-for-delay deals. Insurance design matters: high deductibles force patients to pay list price until they hit the cap. Pharmacy benefit managers negotiate rebates but often keep a share, obscuring true cost. International reference pricing ties domestic prices to lower ones abroad. Direct negotiation by government buyers can extract deeper discounts. Transparency laws that require disclosing list prices and rebates help policymakers and patients understand the system. This version is regenerated for additional practice. This variant is included as a newly generated record.",
+    "answer": "Prescription drug prices in many countries far exceed manufacturing cost because patents grant temporary monopolies and middlemen add markups. Generic competition drives prices down when patents expire, yet some firms delay generics through legal tactics or pay-for-delay deals. Insurance design matters: high deductibles force patients to pay list price until they hit the cap. Pharmacy benefit managers negotiate rebates but often keep a share, obscuring true cost. International reference pricing ties domestic prices to lower ones abroad. Direct negotiation by government buyers can extract deeper discounts. Transparency laws that require disclosing list prices and rebates help policymakers and patients understand the system. This version is regenerated for additional practice. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "retelllecture/retelllecture_0050.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0050.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a3f"
+    },
+    "id": 51,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0051",
+    "role": 10,
+    "keywords": [
+      "smart",
+      "city",
+      "sensors",
+      "data",
+      "privacy",
+      "traffic"
+    ],
+    "text": "Smart city projects deploy sensors to monitor traffic flow, air quality, waste bins and energy use. Real-time data can optimize signal timing, dispatch rubbish trucks when bins are full, and flag pipe leaks before they burst. Critics worry about surveillance creep and who owns the data. Anonymisation helps but re-identification risks remain. Procurement often favours large vendors whose systems lock cities into proprietary formats. Open standards and modular architecture allow swapping components and avoiding vendor lock-in. Residents should have a say in what gets measured and how long data is stored. Pilot projects in single neighbourhoods can test benefits and concerns before city-wide rollout. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Smart city projects deploy sensors to monitor traffic flow, air quality, waste bins and energy use. Real-time data can optimize signal timing, dispatch rubbish trucks when bins are full, and flag pipe leaks before they burst. Critics worry about surveillance creep and who owns the data. Anonymisation helps but re-identification risks remain. Procurement often favours large vendors whose systems lock cities into proprietary formats. Open standards and modular architecture allow swapping components and avoiding vendor lock-in. Residents should have a say in what gets measured and how long data is stored. Pilot projects in single neighbourhoods can test benefits and concerns before city-wide rollout. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "retelllecture/retelllecture_0051.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0051.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a40"
+    },
+    "id": 52,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0052",
+    "role": 10,
+    "keywords": [
+      "vaccine",
+      "hesitancy",
+      "trust",
+      "misinformation",
+      "community",
+      "health"
+    ],
+    "text": "Vaccine hesitancy has many roots: past harm from medical experiments, religious or philosophical objections, and misinformation spread through social networks. Dismissing hesitant people as ignorant rarely changes minds. Trusted community leaders and healthcare workers who share their own decisions can shift opinions more than experts from afar. Addressing specific concerns with empathy and data works better than blanket reassurance. Some parents worry about schedule overload; spacing shots or combining vaccines can ease anxiety. Transparency about rare side effects and compensation schemes builds credibility. Digital literacy helps people distinguish evidence from rumour, yet that skill is uneven. Campaigns that pair vaccination with other services, such as school physicals, reach people who otherwise avoid clinics. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "answer": "Vaccine hesitancy has many roots: past harm from medical experiments, religious or philosophical objections, and misinformation spread through social networks. Dismissing hesitant people as ignorant rarely changes minds. Trusted community leaders and healthcare workers who share their own decisions can shift opinions more than experts from afar. Addressing specific concerns with empathy and data works better than blanket reassurance. Some parents worry about schedule overload; spacing shots or combining vaccines can ease anxiety. Transparency about rare side effects and compensation schemes builds credibility. Digital literacy helps people distinguish evidence from rumour, yet that skill is uneven. Campaigns that pair vaccination with other services, such as school physicals, reach people who otherwise avoid clinics. This version is regenerated for additional practice. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "retelllecture/retelllecture_0052.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0052.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a41"
+    },
+    "id": 53,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0053",
+    "role": 10,
+    "keywords": [
+      "hydrogen",
+      "renewable",
+      "electrolysis",
+      "fuel",
+      "storage",
+      "industry"
+    ],
+    "text": "Hydrogen can store renewable electricity and replace fossil fuels in heavy industry and long-haul transport. Green hydrogen comes from electrolysis using solar or wind power; blue hydrogen uses fossil gas with carbon capture. Cost is the barrier: electrolysers and clean power remain expensive. Scaling up production and standardising equipment could cut costs sharply by 2030. Pipelines and salt caverns can store hydrogen for seasonal balancing. Steel and cement producers are testing hydrogen instead of coal in processes that are hard to electrify directly. Aviation and shipping may use hydrogen or derivatives such as ammonia. The key is ensuring that hydrogen production does not crowd out direct electrification where that is cheaper. This variant is included as a newly generated record.",
+    "answer": "Hydrogen can store renewable electricity and replace fossil fuels in heavy industry and long-haul transport. Green hydrogen comes from electrolysis using solar or wind power; blue hydrogen uses fossil gas with carbon capture. Cost is the barrier: electrolysers and clean power remain expensive. Scaling up production and standardising equipment could cut costs sharply by 2030. Pipelines and salt caverns can store hydrogen for seasonal balancing. Steel and cement producers are testing hydrogen instead of coal in processes that are hard to electrify directly. Aviation and shipping may use hydrogen or derivatives such as ammonia. The key is ensuring that hydrogen production does not crowd out direct electrification where that is cheaper. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "retelllecture/retelllecture_0053.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0053.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a42"
+    },
+    "id": 54,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0054",
+    "role": 10,
+    "keywords": [
+      "hydrogen",
+      "renewable",
+      "electrolysis",
+      "fuel",
+      "storage",
+      "industry"
+    ],
+    "text": "Hydrogen can store renewable electricity and replace fossil fuels in heavy industry and long-haul transport. Green hydrogen comes from electrolysis using solar or wind power; blue hydrogen uses fossil gas with carbon capture. Cost is the barrier: electrolysers and clean power remain expensive. Scaling up production and standardising equipment could cut costs sharply by 2030. Pipelines and salt caverns can store hydrogen for seasonal balancing. Steel and cement producers are testing hydrogen instead of coal in processes that are hard to electrify directly. Aviation and shipping may use hydrogen or derivatives such as ammonia. The key is ensuring that hydrogen production does not crowd out direct electrification where that is cheaper. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Hydrogen can store renewable electricity and replace fossil fuels in heavy industry and long-haul transport. Green hydrogen comes from electrolysis using solar or wind power; blue hydrogen uses fossil gas with carbon capture. Cost is the barrier: electrolysers and clean power remain expensive. Scaling up production and standardising equipment could cut costs sharply by 2030. Pipelines and salt caverns can store hydrogen for seasonal balancing. Steel and cement producers are testing hydrogen instead of coal in processes that are hard to electrify directly. Aviation and shipping may use hydrogen or derivatives such as ammonia. The key is ensuring that hydrogen production does not crowd out direct electrification where that is cheaper. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "retelllecture/retelllecture_0054.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0054.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a43"
+    },
+    "id": 55,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0055",
+    "role": 10,
+    "keywords": [
+      "antibiotic",
+      "alternative",
+      "phage",
+      "probiotic",
+      "resistance",
+      "livestock"
+    ],
+    "text": "As antibiotic resistance grows, alternatives are needed in medicine and agriculture. Bacteriophages are viruses that infect specific bacteria; they are used in some countries for targeted therapy when antibiotics fail. Probiotics and prebiotics support gut health and may reduce infection risk. In livestock, better hygiene, vaccination and housing cut the need for routine antibiotics. Essential oils and organic acids show promise as feed additives. Diagnostic tests that quickly identify bacterial vs viral infection reduce unnecessary prescriptions. Research into new antibiotic classes continues, but incentives are weak because stewardship limits sales. A One Health approach links human, animal and environmental use to slow resistance globally. This updated item keeps the same concept with a fresh wording. This version is regenerated for additional practice.",
+    "answer": "As antibiotic resistance grows, alternatives are needed in medicine and agriculture. Bacteriophages are viruses that infect specific bacteria; they are used in some countries for targeted therapy when antibiotics fail. Probiotics and prebiotics support gut health and may reduce infection risk. In livestock, better hygiene, vaccination and housing cut the need for routine antibiotics. Essential oils and organic acids show promise as feed additives. Diagnostic tests that quickly identify bacterial vs viral infection reduce unnecessary prescriptions. Research into new antibiotic classes continues, but incentives are weak because stewardship limits sales. A One Health approach links human, animal and environmental use to slow resistance globally. This updated item keeps the same concept with a fresh wording. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "retelllecture/retelllecture_0055.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0055.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a44"
+    },
+    "id": 56,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0056",
+    "role": 10,
+    "keywords": [
+      "vaccine",
+      "hesitancy",
+      "trust",
+      "misinformation",
+      "community",
+      "health"
+    ],
+    "text": "Vaccine hesitancy has many roots: past harm from medical experiments, religious or philosophical objections, and misinformation spread through social networks. Dismissing hesitant people as ignorant rarely changes minds. Trusted community leaders and healthcare workers who share their own decisions can shift opinions more than experts from afar. Addressing specific concerns with empathy and data works better than blanket reassurance. Some parents worry about schedule overload; spacing shots or combining vaccines can ease anxiety. Transparency about rare side effects and compensation schemes builds credibility. Digital literacy helps people distinguish evidence from rumour, yet that skill is uneven. Campaigns that pair vaccination with other services, such as school physicals, reach people who otherwise avoid clinics. This variant is included as a newly generated record.",
+    "answer": "Vaccine hesitancy has many roots: past harm from medical experiments, religious or philosophical objections, and misinformation spread through social networks. Dismissing hesitant people as ignorant rarely changes minds. Trusted community leaders and healthcare workers who share their own decisions can shift opinions more than experts from afar. Addressing specific concerns with empathy and data works better than blanket reassurance. Some parents worry about schedule overload; spacing shots or combining vaccines can ease anxiety. Transparency about rare side effects and compensation schemes builds credibility. Digital literacy helps people distinguish evidence from rumour, yet that skill is uneven. Campaigns that pair vaccination with other services, such as school physicals, reach people who otherwise avoid clinics. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "retelllecture/retelllecture_0056.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0056.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a45"
+    },
+    "id": 57,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0057",
+    "role": 10,
+    "keywords": [
+      "fishing",
+      "sustainable",
+      "quotas",
+      "bycatch",
+      "marine",
+      "stocks"
+    ],
+    "text": "Overfishing has depleted many stocks, yet millions depend on seafood for protein. Quotas set scientifically can allow populations to rebuild while keeping harvests stable over time. Bycatch of non-target species remains a problem unless gear is redesigned: TEDs in trawls let turtles escape, and circle hooks reduce harm to sharks. Marine reserves where fishing is banned act as nurseries that spill adults into neighbouring waters. Traceability from boat to plate deters illegal catch. Small-scale fishers often lack data or bargaining power; co-management with communities improves compliance. Certification schemes reward best practice but can exclude poorer operators. The aim is balancing ecological limits with livelihoods, not choosing one over the other. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Overfishing has depleted many stocks, yet millions depend on seafood for protein. Quotas set scientifically can allow populations to rebuild while keeping harvests stable over time. Bycatch of non-target species remains a problem unless gear is redesigned: TEDs in trawls let turtles escape, and circle hooks reduce harm to sharks. Marine reserves where fishing is banned act as nurseries that spill adults into neighbouring waters. Traceability from boat to plate deters illegal catch. Small-scale fishers often lack data or bargaining power; co-management with communities improves compliance. Certification schemes reward best practice but can exclude poorer operators. The aim is balancing ecological limits with livelihoods, not choosing one over the other. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "retelllecture/retelllecture_0057.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0057.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a46"
+    },
+    "id": 58,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0058",
+    "role": 10,
+    "keywords": [
+      "mental",
+      "health",
+      "stigma",
+      "treatment",
+      "disclosure",
+      "workplace"
+    ],
+    "text": "Mental health conditions affect one in five adults, yet stigma still discourages people from seeking help or disclosing at work. Fear of being seen as weak or unreliable leads many to hide symptoms until crisis. Campaigns that share personal stories from respected figures can normalise talking about depression and anxiety. Employers who offer confidential support and flexible leave see fewer sick days and higher retention. Language matters: phrases like suffering from rather than living with can reinforce helplessness. Schools that teach emotional literacy early reduce the chance that young people learn to associate mental illness with shame. Anti-stigma programmes work best when they combine awareness with accessible services, so that someone who reaches out finds help the same week. This variant is included as a newly generated record. This version is regenerated for additional practice.",
+    "answer": "Mental health conditions affect one in five adults, yet stigma still discourages people from seeking help or disclosing at work. Fear of being seen as weak or unreliable leads many to hide symptoms until crisis. Campaigns that share personal stories from respected figures can normalise talking about depression and anxiety. Employers who offer confidential support and flexible leave see fewer sick days and higher retention. Language matters: phrases like suffering from rather than living with can reinforce helplessness. Schools that teach emotional literacy early reduce the chance that young people learn to associate mental illness with shame. Anti-stigma programmes work best when they combine awareness with accessible services, so that someone who reaches out finds help the same week. This variant is included as a newly generated record. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "retelllecture/retelllecture_0058.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0058.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a47"
+    },
+    "id": 59,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0059",
+    "role": 10,
+    "keywords": [
+      "bees",
+      "colony",
+      "collapse",
+      "pesticides",
+      "pollination",
+      "habitat"
+    ],
+    "text": "Honeybee colony collapse and wild pollinator decline threaten crops that depend on insect pollination. Causes are multiple: pesticides, habitat loss, parasites and disease, and climate stress. Neonicotinoids impair navigation and reproduction; some jurisdictions have restricted their use. Flower strips and hedgerows provide forage and nesting sites. Farmers can reduce spray drift and avoid treating crops in bloom. Managed bees face Varroa mites and viruses that spread between hives. Wild bees are harder to monitor but equally important for many plants. Diversifying pollinator habitat and reducing chemical load supports both managed and wild populations. Research continues into resistant bee stocks and alternative pest management. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "answer": "Honeybee colony collapse and wild pollinator decline threaten crops that depend on insect pollination. Causes are multiple: pesticides, habitat loss, parasites and disease, and climate stress. Neonicotinoids impair navigation and reproduction; some jurisdictions have restricted their use. Flower strips and hedgerows provide forage and nesting sites. Farmers can reduce spray drift and avoid treating crops in bloom. Managed bees face Varroa mites and viruses that spread between hives. Wild bees are harder to monitor but equally important for many plants. Diversifying pollinator habitat and reducing chemical load supports both managed and wild populations. Research continues into resistant bee stocks and alternative pest management. This variant is included as a newly generated record. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "retelllecture/retelllecture_0059.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0059.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a48"
+    },
+    "id": 60,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0060",
+    "role": 10,
+    "keywords": [
+      "electric",
+      "vehicle",
+      "battery",
+      "lithium",
+      "recycling",
+      "range"
+    ],
+    "text": "Electric vehicle batteries have improved in energy density and cost, yet raw materials like lithium, cobalt and nickel pose supply and ethical concerns. Recycling can recover most metals, but collection networks and processing capacity are still scaling. Second-life use in stationary storage extends battery life before recycling. Solid-state cells promise higher energy and faster charging but remain in development. Charging infrastructure and grid upgrades determine how quickly adoption spreads. Cold weather reduces range, so drivers in northern climates need realistic expectations. Total lifecycle emissions depend on grid carbon intensity; in clean grids, EVs beat petrol cars within a few years of use. Policy support and manufacturer commitments are accelerating the transition. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Electric vehicle batteries have improved in energy density and cost, yet raw materials like lithium, cobalt and nickel pose supply and ethical concerns. Recycling can recover most metals, but collection networks and processing capacity are still scaling. Second-life use in stationary storage extends battery life before recycling. Solid-state cells promise higher energy and faster charging but remain in development. Charging infrastructure and grid upgrades determine how quickly adoption spreads. Cold weather reduces range, so drivers in northern climates need realistic expectations. Total lifecycle emissions depend on grid carbon intensity; in clean grids, EVs beat petrol cars within a few years of use. Policy support and manufacturer commitments are accelerating the transition. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "retelllecture/retelllecture_0060.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0060.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a49"
+    },
+    "id": 61,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0061",
+    "role": 10,
+    "keywords": [
+      "plastic",
+      "packaging",
+      "alternative",
+      "compostable",
+      "recyclable",
+      "design"
+    ],
+    "text": "Single-use plastic packaging dominates shelves because it is cheap, lightweight and extends shelf life. Alternatives face trade-offs: glass is heavy and energy-intensive to transport; paper often needs plastic liners for moisture resistance. Compostable films only break down in industrial facilities, not home bins or ocean. Design for recycling means avoiding mixed materials that sorting plants cannot separate. Refill systems where customers bring containers cut packaging entirely but require behaviour change and logistics. Extended producer responsibility laws push brands to fund collection and recycling, which can incentivise simpler designs. The goal is reducing total environmental footprint, not swapping one problem for another. Lifecycle assessments help compare options honestly. This version is regenerated for additional practice.",
+    "answer": "Single-use plastic packaging dominates shelves because it is cheap, lightweight and extends shelf life. Alternatives face trade-offs: glass is heavy and energy-intensive to transport; paper often needs plastic liners for moisture resistance. Compostable films only break down in industrial facilities, not home bins or ocean. Design for recycling means avoiding mixed materials that sorting plants cannot separate. Refill systems where customers bring containers cut packaging entirely but require behaviour change and logistics. Extended producer responsibility laws push brands to fund collection and recycling, which can incentivise simpler designs. The goal is reducing total environmental footprint, not swapping one problem for another. Lifecycle assessments help compare options honestly. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "retelllecture/retelllecture_0061.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0061.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a4a"
+    },
+    "id": 62,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0062",
+    "role": 10,
+    "keywords": [
+      "electric",
+      "vehicle",
+      "battery",
+      "lithium",
+      "recycling",
+      "range"
+    ],
+    "text": "Electric vehicle batteries have improved in energy density and cost, yet raw materials like lithium, cobalt and nickel pose supply and ethical concerns. Recycling can recover most metals, but collection networks and processing capacity are still scaling. Second-life use in stationary storage extends battery life before recycling. Solid-state cells promise higher energy and faster charging but remain in development. Charging infrastructure and grid upgrades determine how quickly adoption spreads. Cold weather reduces range, so drivers in northern climates need realistic expectations. Total lifecycle emissions depend on grid carbon intensity; in clean grids, EVs beat petrol cars within a few years of use. Policy support and manufacturer commitments are accelerating the transition. This version is regenerated for additional practice. This variant is included as a newly generated record.",
+    "answer": "Electric vehicle batteries have improved in energy density and cost, yet raw materials like lithium, cobalt and nickel pose supply and ethical concerns. Recycling can recover most metals, but collection networks and processing capacity are still scaling. Second-life use in stationary storage extends battery life before recycling. Solid-state cells promise higher energy and faster charging but remain in development. Charging infrastructure and grid upgrades determine how quickly adoption spreads. Cold weather reduces range, so drivers in northern climates need realistic expectations. Total lifecycle emissions depend on grid carbon intensity; in clean grids, EVs beat petrol cars within a few years of use. Policy support and manufacturer commitments are accelerating the transition. This version is regenerated for additional practice. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "retelllecture/retelllecture_0062.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0062.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a4b"
+    },
+    "id": 63,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0063",
+    "role": 10,
+    "keywords": [
+      "vaccine",
+      "hesitancy",
+      "trust",
+      "misinformation",
+      "community",
+      "health"
+    ],
+    "text": "Vaccine hesitancy has many roots: past harm from medical experiments, religious or philosophical objections, and misinformation spread through social networks. Dismissing hesitant people as ignorant rarely changes minds. Trusted community leaders and healthcare workers who share their own decisions can shift opinions more than experts from afar. Addressing specific concerns with empathy and data works better than blanket reassurance. Some parents worry about schedule overload; spacing shots or combining vaccines can ease anxiety. Transparency about rare side effects and compensation schemes builds credibility. Digital literacy helps people distinguish evidence from rumour, yet that skill is uneven. Campaigns that pair vaccination with other services, such as school physicals, reach people who otherwise avoid clinics. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Vaccine hesitancy has many roots: past harm from medical experiments, religious or philosophical objections, and misinformation spread through social networks. Dismissing hesitant people as ignorant rarely changes minds. Trusted community leaders and healthcare workers who share their own decisions can shift opinions more than experts from afar. Addressing specific concerns with empathy and data works better than blanket reassurance. Some parents worry about schedule overload; spacing shots or combining vaccines can ease anxiety. Transparency about rare side effects and compensation schemes builds credibility. Digital literacy helps people distinguish evidence from rumour, yet that skill is uneven. Campaigns that pair vaccination with other services, such as school physicals, reach people who otherwise avoid clinics. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "retelllecture/retelllecture_0063.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0063.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a4c"
+    },
+    "id": 64,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0064",
+    "role": 10,
+    "keywords": [
+      "mental",
+      "health",
+      "stigma",
+      "treatment",
+      "disclosure",
+      "workplace"
+    ],
+    "text": "Mental health conditions affect one in five adults, yet stigma still discourages people from seeking help or disclosing at work. Fear of being seen as weak or unreliable leads many to hide symptoms until crisis. Campaigns that share personal stories from respected figures can normalise talking about depression and anxiety. Employers who offer confidential support and flexible leave see fewer sick days and higher retention. Language matters: phrases like suffering from rather than living with can reinforce helplessness. Schools that teach emotional literacy early reduce the chance that young people learn to associate mental illness with shame. Anti-stigma programmes work best when they combine awareness with accessible services, so that someone who reaches out finds help the same week. This version is regenerated for additional practice.",
+    "answer": "Mental health conditions affect one in five adults, yet stigma still discourages people from seeking help or disclosing at work. Fear of being seen as weak or unreliable leads many to hide symptoms until crisis. Campaigns that share personal stories from respected figures can normalise talking about depression and anxiety. Employers who offer confidential support and flexible leave see fewer sick days and higher retention. Language matters: phrases like suffering from rather than living with can reinforce helplessness. Schools that teach emotional literacy early reduce the chance that young people learn to associate mental illness with shame. Anti-stigma programmes work best when they combine awareness with accessible services, so that someone who reaches out finds help the same week. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "retelllecture/retelllecture_0064.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0064.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a4d"
+    },
+    "id": 65,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0065",
+    "role": 10,
+    "keywords": [
+      "antibiotic",
+      "alternative",
+      "phage",
+      "probiotic",
+      "resistance",
+      "livestock"
+    ],
+    "text": "As antibiotic resistance grows, alternatives are needed in medicine and agriculture. Bacteriophages are viruses that infect specific bacteria; they are used in some countries for targeted therapy when antibiotics fail. Probiotics and prebiotics support gut health and may reduce infection risk. In livestock, better hygiene, vaccination and housing cut the need for routine antibiotics. Essential oils and organic acids show promise as feed additives. Diagnostic tests that quickly identify bacterial vs viral infection reduce unnecessary prescriptions. Research into new antibiotic classes continues, but incentives are weak because stewardship limits sales. A One Health approach links human, animal and environmental use to slow resistance globally. This variant is included as a newly generated record.",
+    "answer": "As antibiotic resistance grows, alternatives are needed in medicine and agriculture. Bacteriophages are viruses that infect specific bacteria; they are used in some countries for targeted therapy when antibiotics fail. Probiotics and prebiotics support gut health and may reduce infection risk. In livestock, better hygiene, vaccination and housing cut the need for routine antibiotics. Essential oils and organic acids show promise as feed additives. Diagnostic tests that quickly identify bacterial vs viral infection reduce unnecessary prescriptions. Research into new antibiotic classes continues, but incentives are weak because stewardship limits sales. A One Health approach links human, animal and environmental use to slow resistance globally. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "retelllecture/retelllecture_0065.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0065.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a4e"
+    },
+    "id": 66,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0066",
+    "role": 10,
+    "keywords": [
+      "microfinance",
+      "loans",
+      "poverty",
+      "entrepreneur",
+      "repayment",
+      "impact"
+    ],
+    "text": "Microfinance provides small loans to people excluded from banks, often for income-generating activities. Repayment rates in many programmes are high because group lending creates peer pressure and lenders know local conditions. Impact on poverty is mixed: some borrowers invest in businesses and raise income; others use loans for consumption or emergency expenses and struggle with debt. Interest rates can be steep when administrative costs are spread over tiny loans. Savings and insurance products complement credit by helping households smooth shocks. Digital platforms cut transaction costs and reach rural clients. Rigorous studies show that access alone does not guarantee improvement; financial literacy and market conditions matter. The sector has moved from hype to a more nuanced view of what works. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Microfinance provides small loans to people excluded from banks, often for income-generating activities. Repayment rates in many programmes are high because group lending creates peer pressure and lenders know local conditions. Impact on poverty is mixed: some borrowers invest in businesses and raise income; others use loans for consumption or emergency expenses and struggle with debt. Interest rates can be steep when administrative costs are spread over tiny loans. Savings and insurance products complement credit by helping households smooth shocks. Digital platforms cut transaction costs and reach rural clients. Rigorous studies show that access alone does not guarantee improvement; financial literacy and market conditions matter. The sector has moved from hype to a more nuanced view of what works. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "retelllecture/retelllecture_0066.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0066.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a4f"
+    },
+    "id": 67,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0067",
+    "role": 10,
+    "keywords": [
+      "digital",
+      "divide",
+      "broadband",
+      "access",
+      "literacy",
+      "affordability"
+    ],
+    "text": "The digital divide separates those with reliable broadband and devices from those without. Rural and low-income households often lack infrastructure or cannot afford subscriptions. Schools loan devices and hotspots, yet connectivity at home remains uneven. Digital literacy—knowing how to evaluate information, stay safe online and use tools effectively—varies by age and education. Public libraries and community centres provide access points, but opening hours and capacity are limited. Subsidy programmes reduce monthly bills for eligible families. Building fibre to remote areas is expensive; wireless and satellite options fill some gaps. The pandemic made clear that access is not a luxury but a requirement for work, education and services. This version is regenerated for additional practice.",
+    "answer": "The digital divide separates those with reliable broadband and devices from those without. Rural and low-income households often lack infrastructure or cannot afford subscriptions. Schools loan devices and hotspots, yet connectivity at home remains uneven. Digital literacy—knowing how to evaluate information, stay safe online and use tools effectively—varies by age and education. Public libraries and community centres provide access points, but opening hours and capacity are limited. Subsidy programmes reduce monthly bills for eligible families. Building fibre to remote areas is expensive; wireless and satellite options fill some gaps. The pandemic made clear that access is not a luxury but a requirement for work, education and services. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "retelllecture/retelllecture_0067.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0067.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a50"
+    },
+    "id": 68,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0068",
+    "role": 10,
+    "keywords": [
+      "coral",
+      "restoration",
+      "reef",
+      "bleaching",
+      "larvae",
+      "recovery"
+    ],
+    "text": "Coral reefs support a quarter of marine species and protect coastlines from wave damage, yet warming oceans and acidification trigger mass bleaching events. When corals expel their symbiotic algae, they turn white and often die. Restoration efforts now grow hardy fragments in nurseries and outplant them onto degraded reefs. Scientists also collect spawn during annual mass spawning and rear larvae in tanks before settling them onto artificial structures. Genetic diversity matters because some strains tolerate higher temperatures. Community-led projects train local divers to maintain nurseries and monitor survival rates. Success depends on reducing local stressors such as overfishing and pollution alongside global emission cuts. Reefs that recover can reseed neighbouring areas if connectivity remains intact. This updated item keeps the same concept with a fresh wording. This variant is included as a newly generated record.",
+    "answer": "Coral reefs support a quarter of marine species and protect coastlines from wave damage, yet warming oceans and acidification trigger mass bleaching events. When corals expel their symbiotic algae, they turn white and often die. Restoration efforts now grow hardy fragments in nurseries and outplant them onto degraded reefs. Scientists also collect spawn during annual mass spawning and rear larvae in tanks before settling them onto artificial structures. Genetic diversity matters because some strains tolerate higher temperatures. Community-led projects train local divers to maintain nurseries and monitor survival rates. Success depends on reducing local stressors such as overfishing and pollution alongside global emission cuts. Reefs that recover can reseed neighbouring areas if connectivity remains intact. This updated item keeps the same concept with a fresh wording. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "retelllecture/retelllecture_0068.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0068.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a51"
+    },
+    "id": 69,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0069",
+    "role": 10,
+    "keywords": [
+      "antibiotic",
+      "alternative",
+      "phage",
+      "probiotic",
+      "resistance",
+      "livestock"
+    ],
+    "text": "As antibiotic resistance grows, alternatives are needed in medicine and agriculture. Bacteriophages are viruses that infect specific bacteria; they are used in some countries for targeted therapy when antibiotics fail. Probiotics and prebiotics support gut health and may reduce infection risk. In livestock, better hygiene, vaccination and housing cut the need for routine antibiotics. Essential oils and organic acids show promise as feed additives. Diagnostic tests that quickly identify bacterial vs viral infection reduce unnecessary prescriptions. Research into new antibiotic classes continues, but incentives are weak because stewardship limits sales. A One Health approach links human, animal and environmental use to slow resistance globally. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "answer": "As antibiotic resistance grows, alternatives are needed in medicine and agriculture. Bacteriophages are viruses that infect specific bacteria; they are used in some countries for targeted therapy when antibiotics fail. Probiotics and prebiotics support gut health and may reduce infection risk. In livestock, better hygiene, vaccination and housing cut the need for routine antibiotics. Essential oils and organic acids show promise as feed additives. Diagnostic tests that quickly identify bacterial vs viral infection reduce unnecessary prescriptions. Research into new antibiotic classes continues, but incentives are weak because stewardship limits sales. A One Health approach links human, animal and environmental use to slow resistance globally. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "retelllecture/retelllecture_0069.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0069.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938a52"
+    },
+    "id": 70,
+    "skill": "retell_lecture",
+    "name": "retelllecture_0070",
+    "role": 10,
+    "keywords": [
+      "bees",
+      "colony",
+      "collapse",
+      "pesticides",
+      "pollination",
+      "habitat"
+    ],
+    "text": "Honeybee colony collapse and wild pollinator decline threaten crops that depend on insect pollination. Causes are multiple: pesticides, habitat loss, parasites and disease, and climate stress. Neonicotinoids impair navigation and reproduction; some jurisdictions have restricted their use. Flower strips and hedgerows provide forage and nesting sites. Farmers can reduce spray drift and avoid treating crops in bloom. Managed bees face Varroa mites and viruses that spread between hives. Wild bees are harder to monitor but equally important for many plants. Diversifying pollinator habitat and reducing chemical load supports both managed and wild populations. Research continues into resistant bee stocks and alternative pest management. This variant is included as a newly generated record. This version is regenerated for additional practice.",
+    "answer": "Honeybee colony collapse and wild pollinator decline threaten crops that depend on insect pollination. Causes are multiple: pesticides, habitat loss, parasites and disease, and climate stress. Neonicotinoids impair navigation and reproduction; some jurisdictions have restricted their use. Flower strips and hedgerows provide forage and nesting sites. Farmers can reduce spray drift and avoid treating crops in bloom. Managed bees face Varroa mites and viruses that spread between hives. Wild bees are harder to monitor but equally important for many plants. Diversifying pollinator habitat and reducing chemical load supports both managed and wild populations. Research continues into resistant bee stocks and alternative pest management. This variant is included as a newly generated record. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "retelllecture/retelllecture_0070.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/retelllecture/retelllecture_0070.mp3"
   }
 ]

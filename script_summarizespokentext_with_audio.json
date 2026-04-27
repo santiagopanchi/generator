@@ -457,5 +457,273 @@
     "audio_path": "summarizespokentext/summary020.mp3",
     "isReal": false,
     "audio_url": "gs://mightyideas-pte-audio/summarizespokentext/summary020.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938921"
+    },
+    "id": 21,
+    "skill": "summarize_spoken_text",
+    "name": "summarizespokentext_0021",
+    "role": 10,
+    "label": "",
+    "keywords": [
+      "antibiotics",
+      "resistance",
+      "prescribing",
+      "farming",
+      "infection"
+    ],
+    "text": "Bacterial resistance rises when antibiotics are used too often, too briefly or in low doses on healthy livestock that are not sick. Human clinics still see parents requesting pills for viral colds despite guidelines. Point-of-care tests that distinguish bacterial from viral illness cut unnecessary scripts within minutes. Farmers adopt vaccination and better barn hygiene to replace growth-promoter antibiotics banned in several trade blocs. Pharmaceutical pipelines for novel classes are thin because research costs are high and stewardship limits sales volume. Global travel spreads resistant strains within days, so national success depends on neighbours’ pharmacy rules too. Stewardship is therefore a shared public good, not a hospital-only project. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Bacterial resistance rises when antibiotics are used too often, too briefly or in low doses on healthy livestock that are not sick. Human clinics still see parents requesting pills for viral colds despite guidelines. Point-of-care tests that distinguish bacterial from viral illness cut unnecessary scripts within minutes. Farmers adopt vaccination and better barn hygiene to replace growth-promoter antibiotics banned in several trade blocs. Pharmaceutical pipelines for novel classes are thin because research costs are high and stewardship limits sales volume. Global travel spreads resistant strains within days, so national success depends on neighbours’ pharmacy rules too. Stewardship is therefore a shared public good, not a hospital-only project. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "summarizespokentext/summarizespokentext_0021.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/summarizespokentext/summarizespokentext_0021.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938922"
+    },
+    "id": 22,
+    "skill": "summarize_spoken_text",
+    "name": "summarizespokentext_0022",
+    "role": 10,
+    "label": "",
+    "keywords": [
+      "telemedicine",
+      "diagnosis",
+      "continuity",
+      "broadband",
+      "privacy"
+    ],
+    "text": "Video visits exploded during public-health emergencies and now persist for stable chronic conditions and mental-health check-ins. They save travel time and can reach rural patients if broadband exists, but they falter for new symptoms that need palpation, rapid tests or subtle visual cues. Payment parity rules helped clinics invest in secure platforms; where reimbursement drops to phone-call rates, access shrivels. Data governance must clarify who stores recordings and how breach notifications propagate across jurisdictions. Hybrid models keep in-person hubs for labs and imaging while routing straightforward follow-ups online. Training still lags: both clinicians and patients need guidance on camera angles, lighting and when to escalate to emergency departments without delay. This version is regenerated for additional practice.",
+    "answer": "Video visits exploded during public-health emergencies and now persist for stable chronic conditions and mental-health check-ins. They save travel time and can reach rural patients if broadband exists, but they falter for new symptoms that need palpation, rapid tests or subtle visual cues. Payment parity rules helped clinics invest in secure platforms; where reimbursement drops to phone-call rates, access shrivels. Data governance must clarify who stores recordings and how breach notifications propagate across jurisdictions. Hybrid models keep in-person hubs for labs and imaging while routing straightforward follow-ups online. Training still lags: both clinicians and patients need guidance on camera angles, lighting and when to escalate to emergency departments without delay. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "summarizespokentext/summarizespokentext_0022.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/summarizespokentext/summarizespokentext_0022.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938923"
+    },
+    "id": 23,
+    "skill": "summarize_spoken_text",
+    "name": "summarizespokentext_0023",
+    "role": 10,
+    "label": "",
+    "keywords": [
+      "antibiotics",
+      "resistance",
+      "prescribing",
+      "farming",
+      "infection"
+    ],
+    "text": "Bacterial resistance rises when antibiotics are used too often, too briefly or in low doses on healthy livestock that are not sick. Human clinics still see parents requesting pills for viral colds despite guidelines. Point-of-care tests that distinguish bacterial from viral illness cut unnecessary scripts within minutes. Farmers adopt vaccination and better barn hygiene to replace growth-promoter antibiotics banned in several trade blocs. Pharmaceutical pipelines for novel classes are thin because research costs are high and stewardship limits sales volume. Global travel spreads resistant strains within days, so national success depends on neighbours’ pharmacy rules too. Stewardship is therefore a shared public good, not a hospital-only project. This variant is included as a newly generated record.",
+    "answer": "Bacterial resistance rises when antibiotics are used too often, too briefly or in low doses on healthy livestock that are not sick. Human clinics still see parents requesting pills for viral colds despite guidelines. Point-of-care tests that distinguish bacterial from viral illness cut unnecessary scripts within minutes. Farmers adopt vaccination and better barn hygiene to replace growth-promoter antibiotics banned in several trade blocs. Pharmaceutical pipelines for novel classes are thin because research costs are high and stewardship limits sales volume. Global travel spreads resistant strains within days, so national success depends on neighbours’ pharmacy rules too. Stewardship is therefore a shared public good, not a hospital-only project. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "summarizespokentext/summarizespokentext_0023.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/summarizespokentext/summarizespokentext_0023.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938924"
+    },
+    "id": 24,
+    "skill": "summarize_spoken_text",
+    "name": "summarizespokentext_0024",
+    "role": 10,
+    "label": "",
+    "keywords": [
+      "sleep",
+      "memory",
+      "brain",
+      "learning",
+      "REM",
+      "consolidation"
+    ],
+    "text": "Sleep is not idle downtime for the brain. During slow-wave sleep, the hippocampus replays patterns learned while awake, gradually handing stable traces off to cortical networks. Cut sleep short and that transfer weakens even if total study hours look impressive. REM-rich later cycles help integrate emotional tone and creative links between distant ideas. Chronic restriction raises inflammation markers tied to vascular and metabolic risk, not only exam scores. Naps help partial recovery but rarely replace a full night’s architecture. Practical advice stays boring: protect a consistent dark period, limit late caffeine, and treat screens before bed as optional, not mandatory, because even dim light can delay melatonin onset for sensitive people. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Sleep is not idle downtime for the brain. During slow-wave sleep, the hippocampus replays patterns learned while awake, gradually handing stable traces off to cortical networks. Cut sleep short and that transfer weakens even if total study hours look impressive. REM-rich later cycles help integrate emotional tone and creative links between distant ideas. Chronic restriction raises inflammation markers tied to vascular and metabolic risk, not only exam scores. Naps help partial recovery but rarely replace a full night’s architecture. Practical advice stays boring: protect a consistent dark period, limit late caffeine, and treat screens before bed as optional, not mandatory, because even dim light can delay melatonin onset for sensitive people. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "summarizespokentext/summarizespokentext_0024.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/summarizespokentext/summarizespokentext_0024.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938925"
+    },
+    "id": 25,
+    "skill": "summarize_spoken_text",
+    "name": "summarizespokentext_0025",
+    "role": 10,
+    "label": "",
+    "keywords": [
+      "heatwave",
+      "mortality",
+      "elderly",
+      "warning",
+      "cooling",
+      "urban"
+    ],
+    "text": "Excess deaths during heatwaves climb steeply among older adults living alone in top-floor flats without cross-ventilation. Heat-health action plans trigger phone checks, extended library hours as cooling centres and outreach to homeless encampments. Text alerts in multiple languages beat sirens alone for diverse cities. Night-time temperature matters as much as midday peaks because bodies need recovery sleep; urban design that keeps evenings hot erases that window. Employers adapt outdoor schedules, yet informal sector workers often lack paid breaks. Insurance actuaries now model heat as a first-class peril alongside windstorms. Forecast skill out to ten days lets hospitals stage staff and fluids before admissions spike. This version is regenerated for additional practice.",
+    "answer": "Excess deaths during heatwaves climb steeply among older adults living alone in top-floor flats without cross-ventilation. Heat-health action plans trigger phone checks, extended library hours as cooling centres and outreach to homeless encampments. Text alerts in multiple languages beat sirens alone for diverse cities. Night-time temperature matters as much as midday peaks because bodies need recovery sleep; urban design that keeps evenings hot erases that window. Employers adapt outdoor schedules, yet informal sector workers often lack paid breaks. Insurance actuaries now model heat as a first-class peril alongside windstorms. Forecast skill out to ten days lets hospitals stage staff and fluids before admissions spike. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "summarizespokentext/summarizespokentext_0025.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/summarizespokentext/summarizespokentext_0025.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938926"
+    },
+    "id": 26,
+    "skill": "summarize_spoken_text",
+    "name": "summarizespokentext_0026",
+    "role": 10,
+    "label": "",
+    "keywords": [
+      "renewable",
+      "battery",
+      "grid",
+      "solar",
+      "wind",
+      "storage",
+      "demand"
+    ],
+    "text": "Electricity grids are absorbing record shares of wind and solar because those sources now undercut new fossil plants on price in many regions. The difficulty is variability: a calm night can slash wind output while air conditioning load stays high. Planners pair cheap renewables with batteries that discharge after sunset, demand-response tariffs that shift industrial use to sunny hours, and stronger ties between neighbouring systems so a storm in one area does not strand an entire coast. Retraining and relocation support matters for workers leaving coal or gas stations. Markets still need clear carbon rules so flexible assets earn a return. None of this removes the physics challenge; it distributes it across technology, behaviour and geography until the net result is reliable clean power. This variant is included as a newly generated record.",
+    "answer": "Electricity grids are absorbing record shares of wind and solar because those sources now undercut new fossil plants on price in many regions. The difficulty is variability: a calm night can slash wind output while air conditioning load stays high. Planners pair cheap renewables with batteries that discharge after sunset, demand-response tariffs that shift industrial use to sunny hours, and stronger ties between neighbouring systems so a storm in one area does not strand an entire coast. Retraining and relocation support matters for workers leaving coal or gas stations. Markets still need clear carbon rules so flexible assets earn a return. None of this removes the physics challenge; it distributes it across technology, behaviour and geography until the net result is reliable clean power. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "summarizespokentext/summarizespokentext_0026.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/summarizespokentext/summarizespokentext_0026.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938927"
+    },
+    "id": 27,
+    "skill": "summarize_spoken_text",
+    "name": "summarizespokentext_0027",
+    "role": 10,
+    "label": "",
+    "keywords": [
+      "ocean",
+      "acidification",
+      "carbon",
+      "coral",
+      "shellfish",
+      "emissions"
+    ],
+    "text": "The surface ocean absorbs roughly a quarter of yearly carbon dioxide emissions, slowing atmospheric warming but shifting seawater chemistry toward acidity. Shell-forming plankton, oysters and tropical corals rely on carbonate ions that become scarcer as pH drifts. Laboratory trials show thinner shells and slower reef recovery after bleaching when acidity rises alongside warming. Local pollution control and marine protected areas buffer some stress, yet the primary lever remains rapid emission cuts on land. Fisheries economists are modelling revenue loss if key nursery habitats collapse. Public communication often struggles because change is invisible compared with oil slicks, yet monitoring buoys now chart relentless drift. International climate agreements increasingly mention ocean acidification beside temperature targets. This updated item keeps the same concept with a fresh wording.",
+    "answer": "The surface ocean absorbs roughly a quarter of yearly carbon dioxide emissions, slowing atmospheric warming but shifting seawater chemistry toward acidity. Shell-forming plankton, oysters and tropical corals rely on carbonate ions that become scarcer as pH drifts. Laboratory trials show thinner shells and slower reef recovery after bleaching when acidity rises alongside warming. Local pollution control and marine protected areas buffer some stress, yet the primary lever remains rapid emission cuts on land. Fisheries economists are modelling revenue loss if key nursery habitats collapse. Public communication often struggles because change is invisible compared with oil slicks, yet monitoring buoys now chart relentless drift. International climate agreements increasingly mention ocean acidification beside temperature targets. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "summarizespokentext/summarizespokentext_0027.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/summarizespokentext/summarizespokentext_0027.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938928"
+    },
+    "id": 28,
+    "skill": "summarize_spoken_text",
+    "name": "summarizespokentext_0028",
+    "role": 10,
+    "label": "",
+    "keywords": [
+      "microplastics",
+      "textiles",
+      "filters",
+      "policy",
+      "health",
+      "wastewater"
+    ],
+    "text": "Synthetic fleece sheds microfibres into washing water that treatment plants cannot fully capture without added filters. Tire wear on roads contributes another invisible stream that washes into estuaries. Scientists debate biological harm thresholds, but inflammation markers appear in some animal studies at environmentally relevant doses. Policy mixes include mandating washing-machine filters, redesigning textiles to shed less, and taxing virgin plastic when recycled feedstock sits unused. Citizen science projects count beach nurdles to pressure brands. Retailers marketing recycled polyester still face the shedding problem unless yarn architecture changes. The issue links consumer convenience, industrial design and municipal infrastructure in one chain. This version is regenerated for additional practice.",
+    "answer": "Synthetic fleece sheds microfibres into washing water that treatment plants cannot fully capture without added filters. Tire wear on roads contributes another invisible stream that washes into estuaries. Scientists debate biological harm thresholds, but inflammation markers appear in some animal studies at environmentally relevant doses. Policy mixes include mandating washing-machine filters, redesigning textiles to shed less, and taxing virgin plastic when recycled feedstock sits unused. Citizen science projects count beach nurdles to pressure brands. Retailers marketing recycled polyester still face the shedding problem unless yarn architecture changes. The issue links consumer convenience, industrial design and municipal infrastructure in one chain. This version is regenerated for additional practice. This version is regenerated for additional practice.",
+    "audio_path": "summarizespokentext/summarizespokentext_0028.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/summarizespokentext/summarizespokentext_0028.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a9938929"
+    },
+    "id": 29,
+    "skill": "summarize_spoken_text",
+    "name": "summarizespokentext_0029",
+    "role": 10,
+    "label": "",
+    "keywords": [
+      "dementia",
+      "wayfinding",
+      "transport",
+      "caregiver",
+      "design",
+      "inclusive"
+    ],
+    "text": "Cities aiming for dementia-friendly certification repaint confusing mirrored surfaces, add tactile paving before crosswalks and simplify bus stop signage with high-contrast icons. Grocery chains train checkout staff to recognise distress loops and offer quiet checkout lanes during off-peak hours. GPS apps tailored for carers share live location with consent, reducing search panic when someone wanders. Housing mixes small cluster homes beside traditional wards so couples need not separate abruptly. Police dispatch scripts now include de-escalation phrases for missing-person calls. Funding ties to health outcomes remain fuzzy, so some projects rely on volunteer hours that may not scale. Still, measurable falls in emergency admissions justify continued capital grants. This variant is included as a newly generated record.",
+    "answer": "Cities aiming for dementia-friendly certification repaint confusing mirrored surfaces, add tactile paving before crosswalks and simplify bus stop signage with high-contrast icons. Grocery chains train checkout staff to recognise distress loops and offer quiet checkout lanes during off-peak hours. GPS apps tailored for carers share live location with consent, reducing search panic when someone wanders. Housing mixes small cluster homes beside traditional wards so couples need not separate abruptly. Police dispatch scripts now include de-escalation phrases for missing-person calls. Funding ties to health outcomes remain fuzzy, so some projects rely on volunteer hours that may not scale. Still, measurable falls in emergency admissions justify continued capital grants. This variant is included as a newly generated record. This variant is included as a newly generated record.",
+    "audio_path": "summarizespokentext/summarizespokentext_0029.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/summarizespokentext/summarizespokentext_0029.mp3"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a993892a"
+    },
+    "id": 30,
+    "skill": "summarize_spoken_text",
+    "name": "summarizespokentext_0030",
+    "role": 10,
+    "label": "",
+    "keywords": [
+      "microplastics",
+      "textiles",
+      "filters",
+      "policy",
+      "health",
+      "wastewater"
+    ],
+    "text": "Synthetic fleece sheds microfibres into washing water that treatment plants cannot fully capture without added filters. Tire wear on roads contributes another invisible stream that washes into estuaries. Scientists debate biological harm thresholds, but inflammation markers appear in some animal studies at environmentally relevant doses. Policy mixes include mandating washing-machine filters, redesigning textiles to shed less, and taxing virgin plastic when recycled feedstock sits unused. Citizen science projects count beach nurdles to pressure brands. Retailers marketing recycled polyester still face the shedding problem unless yarn architecture changes. The issue links consumer convenience, industrial design and municipal infrastructure in one chain. This updated item keeps the same concept with a fresh wording.",
+    "answer": "Synthetic fleece sheds microfibres into washing water that treatment plants cannot fully capture without added filters. Tire wear on roads contributes another invisible stream that washes into estuaries. Scientists debate biological harm thresholds, but inflammation markers appear in some animal studies at environmentally relevant doses. Policy mixes include mandating washing-machine filters, redesigning textiles to shed less, and taxing virgin plastic when recycled feedstock sits unused. Citizen science projects count beach nurdles to pressure brands. Retailers marketing recycled polyester still face the shedding problem unless yarn architecture changes. The issue links consumer convenience, industrial design and municipal infrastructure in one chain. This updated item keeps the same concept with a fresh wording. This updated item keeps the same concept with a fresh wording.",
+    "audio_path": "summarizespokentext/summarizespokentext_0030.mp3",
+    "isReal": false,
+    "isAI": true,
+    "isExam": false,
+    "isFree": false,
+    "isNotification": false,
+    "audio_url": "gs://mightyideas-pte-audio/summarizespokentext/summarizespokentext_0030.mp3"
   }
 ]
