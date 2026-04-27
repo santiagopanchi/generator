@@ -74,11 +74,37 @@
   },
   {
     "_id": {
-      "$oid": "602229079e5ba4f0a99394a2"
+      "$oid": "602229079e5ba4f0a99394bf"
     },
     "id": 2,
     "skill": "describe_image",
-    "name": "image2.png",
+    "name": "image2.jpg",
+    "role": 1,
+    "keywords": [
+      "Paris",
+      "Eiffel Tower",
+      "France",
+      "landmark",
+      "city",
+      "tourism"
+    ],
+    "test": "A photo of the Eiffel Tower in Paris, France.",
+    "summary": "A photo of the Eiffel Tower in Paris, France. Themes: Paris, Eiffel Tower, France, landmark, city, tourism. The layout supports quick comparison without listing every underlying value. Overall emphasis is on structure, axes, and how groups relate rather than exhaustive figures.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Paris Eiffel Tower"
+    },
+    "image_path": "describeimage/image2.jpg",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image2.jpg"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394a2"
+    },
+    "id": 3,
+    "skill": "describe_image",
+    "name": "image3.png",
     "role": 1,
     "keywords": [
       "energy",
@@ -110,17 +136,43 @@
         2
       ]
     },
-    "image_path": "describeimage/image2.png",
+    "image_path": "describeimage/image3.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image2.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image3.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c0"
+    },
+    "id": 4,
+    "skill": "describe_image",
+    "name": "image4.jpg",
+    "role": 1,
+    "keywords": [
+      "London",
+      "bridge",
+      "river",
+      "UK",
+      "cityscape",
+      "Thames"
+    ],
+    "test": "A photo of Tower Bridge or a bridge over the River Thames in London.",
+    "summary": "A photo of Tower Bridge or a bridge over the River Thames in London. Themes: London, bridge, river, UK, cityscape, Thames. The layout supports quick comparison without listing every underlying value. Overall emphasis is on structure, axes, and how groups relate rather than exhaustive figures.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "London Bridge Thames"
+    },
+    "image_path": "describeimage/image4.jpg",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image4.jpg"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394a3"
     },
-    "id": 3,
+    "id": 5,
     "skill": "describe_image",
-    "name": "image3.png",
+    "name": "image5.png",
     "role": 1,
     "keywords": [
       "population",
@@ -156,17 +208,43 @@
         }
       ]
     },
-    "image_path": "describeimage/image3.png",
+    "image_path": "describeimage/image5.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image3.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image5.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c1"
+    },
+    "id": 6,
+    "skill": "describe_image",
+    "name": "image6.jpg",
+    "role": 1,
+    "keywords": [
+      "New York",
+      "skyline",
+      "city",
+      "skyscrapers",
+      "Manhattan",
+      "urban"
+    ],
+    "test": "A photo of the New York City skyline with skyscrapers.",
+    "summary": "A photo of the New York City skyline with skyscrapers. Themes: New York, skyline, city, skyscrapers, Manhattan, urban. The layout supports quick comparison without listing every underlying value. Overall emphasis is on structure, axes, and how groups relate rather than exhaustive figures.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "New York City skyline"
+    },
+    "image_path": "describeimage/image6.jpg",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image6.jpg"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394a4"
     },
-    "id": 4,
+    "id": 7,
     "skill": "describe_image",
-    "name": "image4.png",
+    "name": "image7.png",
     "role": 1,
     "keywords": [
       "rainfall",
@@ -216,17 +294,44 @@
         }
       ]
     },
-    "image_path": "describeimage/image4.png",
+    "image_path": "describeimage/image7.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image4.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image7.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c2"
+    },
+    "id": 8,
+    "skill": "describe_image",
+    "name": "image8.jpg",
+    "role": 1,
+    "keywords": [
+      "Tokyo",
+      "Japan",
+      "city",
+      "street",
+      "urban",
+      "neon",
+      "Asia"
+    ],
+    "test": "A photo of a busy street in Tokyo, Japan.",
+    "summary": "A photo of a busy street in Tokyo, Japan. Themes: Tokyo, Japan, city, street, urban, neon, Asia. The layout supports quick comparison without listing every underlying value. Overall emphasis is on structure, axes, and how groups relate rather than exhaustive figures.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Tokyo street Japan"
+    },
+    "image_path": "describeimage/image8.jpg",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image8.jpg"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394a5"
     },
-    "id": 5,
+    "id": 9,
     "skill": "describe_image",
-    "name": "image5.png",
+    "name": "image9.png",
     "role": 1,
     "keywords": [
       "export",
@@ -262,17 +367,43 @@
         }
       ]
     },
-    "image_path": "describeimage/image5.png",
+    "image_path": "describeimage/image9.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image5.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image9.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c3"
+    },
+    "id": 10,
+    "skill": "describe_image",
+    "name": "image10.jpg",
+    "role": 1,
+    "keywords": [
+      "Sydney",
+      "Opera House",
+      "Australia",
+      "landmark",
+      "harbour",
+      "architecture"
+    ],
+    "test": "A photo of the Sydney Opera House by the harbour.",
+    "summary": "A photo of the Sydney Opera House by the harbour. Themes: Sydney, Opera House, Australia, landmark, harbour, architecture. The layout supports quick comparison without listing every underlying value. Overall emphasis is on structure, axes, and how groups relate rather than exhaustive figures.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Sydney Opera House"
+    },
+    "image_path": "describeimage/image10.jpg",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image10.jpg"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394a6"
     },
-    "id": 6,
+    "id": 11,
     "skill": "describe_image",
-    "name": "image6.png",
+    "name": "image11.png",
     "role": 1,
     "keywords": [
       "market",
@@ -301,17 +432,43 @@
         7
       ]
     },
-    "image_path": "describeimage/image6.png",
+    "image_path": "describeimage/image11.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image6.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image11.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c4"
+    },
+    "id": 12,
+    "skill": "describe_image",
+    "name": "image12.jpg",
+    "role": 1,
+    "keywords": [
+      "Venice",
+      "canal",
+      "Italy",
+      "gondola",
+      "water",
+      "Europe"
+    ],
+    "test": "A photo of a canal in Venice with boats.",
+    "summary": "A photo of a canal in Venice with boats. Themes: Venice, canal, Italy, gondola, water, Europe. The layout supports quick comparison without listing every underlying value. Overall emphasis is on structure, axes, and how groups relate rather than exhaustive figures.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Venice canal Italy"
+    },
+    "image_path": "describeimage/image12.jpg",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image12.jpg"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394a7"
     },
-    "id": 7,
+    "id": 13,
     "skill": "describe_image",
-    "name": "image7.png",
+    "name": "image13.png",
     "role": 1,
     "keywords": [
       "traffic",
@@ -347,17 +504,43 @@
         }
       ]
     },
-    "image_path": "describeimage/image7.png",
+    "image_path": "describeimage/image13.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image7.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image13.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c5"
+    },
+    "id": 14,
+    "skill": "describe_image",
+    "name": "image14.jpg",
+    "role": 1,
+    "keywords": [
+      "Dubai",
+      "UAE",
+      "skyscrapers",
+      "city",
+      "modern",
+      "Middle East"
+    ],
+    "test": "A photo of the Dubai skyline with modern skyscrapers.",
+    "summary": "A photo of the Dubai skyline with modern skyscrapers. Themes: Dubai, UAE, skyscrapers, city, modern, Middle East. The layout supports quick comparison without listing every underlying value. Overall emphasis is on structure, axes, and how groups relate rather than exhaustive figures.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Dubai skyline"
+    },
+    "image_path": "describeimage/image14.jpg",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image14.jpg"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394a8"
     },
-    "id": 8,
+    "id": 15,
     "skill": "describe_image",
-    "name": "image8.png",
+    "name": "image15.png",
     "role": 1,
     "keywords": [
       "temperature",
@@ -395,17 +578,43 @@
         }
       ]
     },
-    "image_path": "describeimage/image8.png",
+    "image_path": "describeimage/image15.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image8.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image15.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c6"
+    },
+    "id": 16,
+    "skill": "describe_image",
+    "name": "image16.jpg",
+    "role": 1,
+    "keywords": [
+      "Barcelona",
+      "Spain",
+      "architecture",
+      "city",
+      "Gaudi",
+      "Europe"
+    ],
+    "test": "A photo of architecture in Barcelona, Spain.",
+    "summary": "A photo of architecture in Barcelona, Spain. Themes: Barcelona, Spain, architecture, city, Gaudi, Europe. The layout supports quick comparison without listing every underlying value. Overall emphasis is on structure, axes, and how groups relate rather than exhaustive figures. The graphic suits PTE-style description focused on trends and thematic vocabulary.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Barcelona architecture Spain"
+    },
+    "image_path": "describeimage/image16.jpg",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image16.jpg"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394a9"
     },
-    "id": 9,
+    "id": 17,
     "skill": "describe_image",
-    "name": "image9.png",
+    "name": "image17.png",
     "role": 1,
     "keywords": [
       "budget",
@@ -434,17 +643,43 @@
         8
       ]
     },
-    "image_path": "describeimage/image9.png",
+    "image_path": "describeimage/image17.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image9.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image17.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c7"
+    },
+    "id": 18,
+    "skill": "describe_image",
+    "name": "image18.jpg",
+    "role": 1,
+    "keywords": [
+      "San Francisco",
+      "Golden Gate",
+      "bridge",
+      "USA",
+      "landmark",
+      "California"
+    ],
+    "test": "A photo of the Golden Gate Bridge in San Francisco.",
+    "summary": "A photo of the Golden Gate Bridge in San Francisco. Themes: San Francisco, Golden Gate, bridge, USA, landmark, California. The layout supports quick comparison without listing every underlying value. Overall emphasis is on structure, axes, and how groups relate rather than exhaustive figures.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Golden Gate Bridge San Francisco"
+    },
+    "image_path": "describeimage/image18.jpg",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image18.jpg"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394aa"
     },
-    "id": 10,
+    "id": 19,
     "skill": "describe_image",
-    "name": "image10.png",
+    "name": "image19.png",
     "role": 1,
     "keywords": [
       "enrollment",
@@ -482,17 +717,43 @@
         }
       ]
     },
-    "image_path": "describeimage/image10.png",
+    "image_path": "describeimage/image19.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image10.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image19.png"
+  },
+  {
+    "_id": {
+      "$oid": "602229079e5ba4f0a99394c8"
+    },
+    "id": 20,
+    "skill": "describe_image",
+    "name": "image20.jpg",
+    "role": 1,
+    "keywords": [
+      "Rome",
+      "Colosseum",
+      "Italy",
+      "ancient",
+      "landmark",
+      "Europe"
+    ],
+    "test": "A photo of the Colosseum in Rome, Italy.",
+    "summary": "A photo of the Colosseum in Rome, Italy. Themes: Rome, Colosseum, Italy, ancient, landmark, Europe. The layout supports quick comparison without listing every underlying value. Overall emphasis is on structure, axes, and how groups relate rather than exhaustive figures. The graphic suits PTE-style description focused on trends and thematic vocabulary.",
+    "image": {
+      "type": "photo",
+      "pexels_query": "Rome Colosseum"
+    },
+    "image_path": "describeimage/image20.jpg",
+    "isReal": false,
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image20.jpg"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394ab"
     },
-    "id": 11,
+    "id": 21,
     "skill": "describe_image",
-    "name": "image11.png",
+    "name": "image21.png",
     "role": 1,
     "keywords": [
       "carbon",
@@ -530,17 +791,17 @@
         }
       ]
     },
-    "image_path": "describeimage/image11.png",
+    "image_path": "describeimage/image21.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image11.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image21.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394ac"
     },
-    "id": 12,
+    "id": 22,
     "skill": "describe_image",
-    "name": "image12.png",
+    "name": "image22.png",
     "role": 1,
     "keywords": [
       "internet",
@@ -569,17 +830,17 @@
         6
       ]
     },
-    "image_path": "describeimage/image12.png",
+    "image_path": "describeimage/image22.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image12.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image22.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394ad"
     },
-    "id": 13,
+    "id": 23,
     "skill": "describe_image",
-    "name": "image13.png",
+    "name": "image23.png",
     "role": 1,
     "keywords": [
       "retail",
@@ -622,17 +883,17 @@
         }
       ]
     },
-    "image_path": "describeimage/image13.png",
+    "image_path": "describeimage/image23.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image13.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image23.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394ae"
     },
-    "id": 14,
+    "id": 24,
     "skill": "describe_image",
-    "name": "image14.png",
+    "name": "image24.png",
     "role": 1,
     "keywords": [
       "tourist",
@@ -668,17 +929,17 @@
         }
       ]
     },
-    "image_path": "describeimage/image14.png",
+    "image_path": "describeimage/image24.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image14.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image24.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394af"
     },
-    "id": 15,
+    "id": 25,
     "skill": "describe_image",
-    "name": "image15.png",
+    "name": "image25.png",
     "role": 1,
     "keywords": [
       "employment",
@@ -707,17 +968,17 @@
         14
       ]
     },
-    "image_path": "describeimage/image15.png",
+    "image_path": "describeimage/image25.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image15.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image25.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394b0"
     },
-    "id": 16,
+    "id": 26,
     "skill": "describe_image",
-    "name": "image16.png",
+    "name": "image26.png",
     "role": 1,
     "keywords": [
       "electricity",
@@ -755,17 +1016,17 @@
         }
       ]
     },
-    "image_path": "describeimage/image16.png",
+    "image_path": "describeimage/image26.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image16.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image26.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394b1"
     },
-    "id": 17,
+    "id": 27,
     "skill": "describe_image",
-    "name": "image17.png",
+    "name": "image27.png",
     "role": 1,
     "keywords": [
       "product",
@@ -801,17 +1062,17 @@
         }
       ]
     },
-    "image_path": "describeimage/image17.png",
+    "image_path": "describeimage/image27.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image17.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image27.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394b2"
     },
-    "id": 18,
+    "id": 28,
     "skill": "describe_image",
-    "name": "image18.png",
+    "name": "image28.png",
     "role": 1,
     "keywords": [
       "water",
@@ -838,17 +1099,17 @@
         2
       ]
     },
-    "image_path": "describeimage/image18.png",
+    "image_path": "describeimage/image28.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image18.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image28.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394b3"
     },
-    "id": 19,
+    "id": 29,
     "skill": "describe_image",
-    "name": "image19.png",
+    "name": "image29.png",
     "role": 1,
     "keywords": [
       "house",
@@ -888,17 +1149,17 @@
         }
       ]
     },
-    "image_path": "describeimage/image19.png",
+    "image_path": "describeimage/image29.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image19.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image29.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394b4"
     },
-    "id": 20,
+    "id": 30,
     "skill": "describe_image",
-    "name": "image20.png",
+    "name": "image30.png",
     "role": 1,
     "keywords": [
       "vehicle",
@@ -934,17 +1195,17 @@
         }
       ]
     },
-    "image_path": "describeimage/image20.png",
+    "image_path": "describeimage/image30.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image20.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image30.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394b5"
     },
-    "id": 21,
+    "id": 31,
     "skill": "describe_image",
-    "name": "image21.png",
+    "name": "image31.png",
     "role": 1,
     "keywords": [
       "research",
@@ -973,17 +1234,17 @@
         8
       ]
     },
-    "image_path": "describeimage/image21.png",
+    "image_path": "describeimage/image31.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image21.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image31.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394b6"
     },
-    "id": 22,
+    "id": 32,
     "skill": "describe_image",
-    "name": "image22.png",
+    "name": "image32.png",
     "role": 1,
     "keywords": [
       "unemployment",
@@ -1025,17 +1286,17 @@
         }
       ]
     },
-    "image_path": "describeimage/image22.png",
+    "image_path": "describeimage/image32.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image22.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image32.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394b7"
     },
-    "id": 23,
+    "id": 33,
     "skill": "describe_image",
-    "name": "image23.png",
+    "name": "image33.png",
     "role": 1,
     "keywords": [
       "coffee",
@@ -1071,17 +1332,17 @@
         }
       ]
     },
-    "image_path": "describeimage/image23.png",
+    "image_path": "describeimage/image33.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image23.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image33.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394b8"
     },
-    "id": 24,
+    "id": 34,
     "skill": "describe_image",
-    "name": "image24.png",
+    "name": "image34.png",
     "role": 1,
     "keywords": [
       "mobile",
@@ -1110,17 +1371,17 @@
         20
       ]
     },
-    "image_path": "describeimage/image24.png",
+    "image_path": "describeimage/image34.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image24.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image34.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394b9"
     },
-    "id": 25,
+    "id": 35,
     "skill": "describe_image",
-    "name": "image25.png",
+    "name": "image35.png",
     "role": 1,
     "keywords": [
       "solar",
@@ -1158,17 +1419,17 @@
         }
       ]
     },
-    "image_path": "describeimage/image25.png",
+    "image_path": "describeimage/image35.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image25.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image35.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394ba"
     },
-    "id": 26,
+    "id": 36,
     "skill": "describe_image",
-    "name": "image26.png",
+    "name": "image36.png",
     "role": 1,
     "keywords": [
       "book",
@@ -1204,17 +1465,17 @@
         }
       ]
     },
-    "image_path": "describeimage/image26.png",
+    "image_path": "describeimage/image36.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image26.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image36.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394bb"
     },
-    "id": 27,
+    "id": 37,
     "skill": "describe_image",
-    "name": "image27.png",
+    "name": "image37.png",
     "role": 1,
     "keywords": [
       "transport",
@@ -1243,17 +1504,17 @@
         7
       ]
     },
-    "image_path": "describeimage/image27.png",
+    "image_path": "describeimage/image37.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image27.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image37.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394bc"
     },
-    "id": 28,
+    "id": 38,
     "skill": "describe_image",
-    "name": "image28.png",
+    "name": "image38.png",
     "role": 1,
     "keywords": [
       "revenue",
@@ -1296,17 +1557,17 @@
         }
       ]
     },
-    "image_path": "describeimage/image28.png",
+    "image_path": "describeimage/image38.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image28.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image38.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394bd"
     },
-    "id": 29,
+    "id": 39,
     "skill": "describe_image",
-    "name": "image29.png",
+    "name": "image39.png",
     "role": 1,
     "keywords": [
       "air",
@@ -1342,17 +1603,17 @@
         }
       ]
     },
-    "image_path": "describeimage/image29.png",
+    "image_path": "describeimage/image39.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image29.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image39.png"
   },
   {
     "_id": {
       "$oid": "602229079e5ba4f0a99394be"
     },
-    "id": 30,
+    "id": 40,
     "skill": "describe_image",
-    "name": "image30.png",
+    "name": "image40.png",
     "role": 1,
     "keywords": [
       "healthcare",
@@ -1383,8 +1644,8 @@
         39
       ]
     },
-    "image_path": "describeimage/image30.png",
+    "image_path": "describeimage/image40.png",
     "isReal": false,
-    "image_url": "gs://mightyideas-pte-audio/describeimage/image30.png"
+    "image_url": "gs://mightyideas-pte-audio/describeimage/image40.png"
   }
 ]

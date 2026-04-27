@@ -221,6 +221,31 @@ MANUAL_SKILL_CONFIG = {
 
 EXCLUDED_MANUAL_FIELDS = {"_id", "id", "audio_path", "audio_url", "image_path", "image_url"}
 
+# Extra place/city photo prompts for Describe Image generation.
+DESCRIBE_IMAGE_CITY_PHOTOS = [
+    ("Paris", "Paris city skyline"),
+    ("London", "London city skyline Thames"),
+    ("New York", "New York Manhattan skyline"),
+    ("Tokyo", "Tokyo city street night"),
+    ("Sydney", "Sydney Opera House harbour"),
+    ("Singapore", "Singapore Marina Bay skyline"),
+    ("Dubai", "Dubai city skyline"),
+    ("Barcelona", "Barcelona city architecture"),
+    ("Rome", "Rome city street"),
+    ("Istanbul", "Istanbul Bosphorus city"),
+    ("Hong Kong", "Hong Kong skyline"),
+    ("San Francisco", "San Francisco Golden Gate Bridge"),
+]
+
+DESCRIBE_IMAGE_LANDSCAPES = [
+    ("Swiss Alps", "Swiss Alps mountain landscape"),
+    ("Santorini Coast", "Santorini coastal landscape Greece"),
+    ("Banff Lake", "Banff National Park lake mountains"),
+    ("Iceland Waterfall", "Iceland waterfall landscape"),
+    ("Scottish Highlands", "Scottish Highlands valley landscape"),
+    ("New Zealand Fjord", "Milford Sound New Zealand landscape"),
+]
+
 
 def _table_name_for_skill(skill_key: str) -> str:
     cfg = MANUAL_SKILL_CONFIG.get(skill_key)
@@ -353,6 +378,8 @@ def _try_append_new_records_for_skill(skill_key: str, n: int, script_path: Path)
         new_docs = _generate_reading_drag_drop_records(n, existing_docs=existing)
     elif skill_key == "repeatsentence":
         new_docs = _generate_repeat_sentence_records(n, existing_docs=existing)
+    elif skill_key == "describeimage":
+        new_docs = _generate_describe_image_records(n, existing_docs=existing)
     else:
         new_docs = _generate_generic_skill_records(skill_key, n, existing_docs=existing)
 
@@ -738,6 +765,35 @@ def _next_hex_oid(existing_docs: list[dict], default_start: str) -> str:
     return f"{max_int + 1:024x}"
 
 
+def _title_from_content(text: str, *, min_words: int = 3, max_words: int = 5) -> str:
+    """Create a short readable title from content text."""
+    stop = {
+        "a", "an", "the", "of", "to", "in", "on", "at", "for", "from", "with", "by",
+        "and", "or", "as", "is", "are", "was", "were", "be", "been", "being",
+        "this", "that", "these", "those", "it", "its", "there", "here",
+        "showing", "shows", "show", "chart", "photo", "image",
+    }
+    words: list[str] = []
+    seen: set[str] = set()
+    for token in (text or "").split():
+        cleaned = "".join(ch for ch in token if ch.isalnum()).lower()
+        if not cleaned or cleaned in stop or len(cleaned) <= 2:
+            continue
+        if cleaned in seen:
+            continue
+        seen.add(cleaned)
+        words.append(cleaned)
+        if len(words) >= max_words:
+            break
+    if len(words) < min_words:
+        for extra in ("practice", "topic", "item"):
+            if extra not in seen:
+                words.append(extra)
+            if len(words) >= min_words:
+                break
+    return " ".join(w.capitalize() for w in words[:max_words])
+
+
 def _generate_reading_drag_drop_records(n: int, *, existing_docs: list[dict]) -> list[dict]:
     """
     Generate n unique records for script_reading_drag_drop.json schema:
@@ -921,6 +977,7 @@ def _generate_reading_drag_drop_records(n: int, *, existing_docs: list[dict]) ->
         doc = {
             "_id": next_hex,
             "id": next_num,
+            "name": _title_from_content(" ".join(text_segments)),
             "role": 10,
             "text": text_segments,
             "options": options,
@@ -1015,7 +1072,7 @@ def _generate_repeat_sentence_records(n: int, *, existing_docs: list[dict]) -> l
         if key in existing_texts:
             continue
 
-        name = f"repeat{next_num:04d}"
+        name = _title_from_content(sentence)
         new_docs.append(
             {
                 "_id": {"$oid": next_hex},
@@ -1036,6 +1093,89 @@ def _generate_repeat_sentence_records(n: int, *, existing_docs: list[dict]) -> l
     return new_docs
 
 
+def _generate_describe_image_records(n: int, *, existing_docs: list[dict]) -> list[dict]:
+    """Generate describe_image docs with explicit 50/50 chart and photo mix."""
+    if n <= 0:
+        return []
+
+    next_hex = _next_hex_oid(existing_docs, "602229079e5ba4f0a9939a01")
+    next_num = _dd_next_numeric_id(existing_docs)
+    rng = random.Random()
+    rng.seed(int.from_bytes(os.urandom(8), "big"))
+
+    chart_sources = [d for d in existing_docs if isinstance(d.get("chart"), dict)]
+    if not chart_sources:
+        raise RuntimeError("No chart templates found for describeimage generation.")
+
+    photo_topics = [*DESCRIBE_IMAGE_CITY_PHOTOS, *DESCRIBE_IMAGE_LANDSCAPES]
+    new_docs: list[dict] = []
+    existing_names = {str(d.get("name", "")).strip().lower() for d in existing_docs}
+
+    for i in range(n):
+        doc_id = next_num + i
+        oid = f"{int(next_hex, 16) + i:024x}"
+
+        if i % 2 == 0:
+            # Photo record: city/landscape focus.
+            label, query = photo_topics[(doc_id - 1) % len(photo_topics)]
+            test = f"A photo of {label}, showing notable scenery and surroundings."
+            title = _title_from_content(test)
+            name = title
+            base_name = f"{title}.jpg"
+            suffix = 1
+            file_name = base_name
+            while file_name.lower() in existing_names:
+                suffix += 1
+                file_name = f"{title} {suffix}.jpg"
+            existing_names.add(file_name.lower())
+            keywords = [
+                label,
+                "landscape" if label in {x[0] for x in DESCRIBE_IMAGE_LANDSCAPES} else "city",
+                "travel",
+                "scenery",
+                "architecture" if "city" in query.lower() else "nature",
+            ]
+            rec = {
+                "_id": {"$oid": oid},
+                "id": doc_id,
+                "skill": "describe_image",
+                "name": name,
+                "role": 1,
+                "keywords": keywords,
+                "test": test,
+                "summary": build_describe_image_summary(keywords, test, None),
+                "image": {"type": "photo", "pexels_query": query},
+                "image_path": f"describeimage/{file_name}",
+                "isReal": False,
+            }
+        else:
+            # Chart record cloned from a chart template.
+            src = dict(rng.choice(chart_sources))
+            chart = dict(src["chart"])
+            keywords = list(src.get("keywords") or ["chart", "data", "trend"])
+            test = str(src.get("test") or "A chart showing trends across categories.")
+            name = _title_from_content(test)
+            file_name = f"{name}.png"
+            while file_name.lower() in existing_names:
+                file_name = f"{name} {rng.randint(2, 99)}.png"
+            existing_names.add(file_name.lower())
+            rec = {
+                "_id": {"$oid": oid},
+                "id": doc_id,
+                "skill": "describe_image",
+                "name": name,
+                "role": 1,
+                "keywords": keywords,
+                "test": test,
+                "summary": build_describe_image_summary(keywords, test, chart),
+                "chart": chart,
+                "image_path": f"describeimage/{file_name}",
+                "isReal": False,
+            }
+        new_docs.append(rec)
+    return new_docs
+
+
 def _generate_generic_skill_records(
     skill_key: str, n: int, *, existing_docs: list[dict]
 ) -> list[dict]:
@@ -1049,11 +1189,10 @@ def _generate_generic_skill_records(
         raise RuntimeError(f"No source records found for {skill_key}; cannot generate.")
 
     def _normalize_for_signature(doc: dict) -> str:
-        # Ignore identity/path fields so we detect real content duplicates.
+        # Ignore transport fields; keep id/name so generated rows can be unique
+        # without mutating text content.
         ignored = {
             "_id",
-            "id",
-            "name",
             "audio_path",
             "audio_url",
             "image_path",
@@ -1061,20 +1200,6 @@ def _generate_generic_skill_records(
         }
         cleaned = {k: v for k, v in doc.items() if k not in ignored}
         return json.dumps(cleaned, ensure_ascii=False, sort_keys=True)
-
-    def _mutate_text_field(base: str, suffix_idx: int) -> str:
-        base = (base or "").strip()
-        if not base:
-            return base
-        addon_pool = [
-            "This updated item keeps the same concept with a fresh wording.",
-            "This version is regenerated for additional practice.",
-            "This variant is included as a newly generated record.",
-        ]
-        addon = addon_pool[suffix_idx % len(addon_pool)]
-        if base.endswith("."):
-            return f"{base} {addon}"
-        return f"{base}. {addon}"
 
     rng = random.Random()
     rng.seed(int.from_bytes(os.urandom(8), "big"))
@@ -1096,8 +1221,30 @@ def _generate_generic_skill_records(
         src["_id"] = {"$oid": next_hex}
         src["id"] = next_num
 
-        if "name" in src:
-            src["name"] = f"{skill_key}_{next_num:04d}"
+        title_source = str(
+            src.get("text")
+            or src.get("test")
+            or src.get("description")
+            or src.get("topic")
+            or skill_key
+        )
+        src["name"] = _title_from_content(title_source)
+        if skill_key == "describeimage":
+            # Enforce a 50/50 mix of city/place photos and charts.
+            if next_num % 2 == 0:
+                city_name, query = DESCRIBE_IMAGE_CITY_PHOTOS[
+                    (next_num // 2) % len(DESCRIBE_IMAGE_CITY_PHOTOS)
+                ]
+                src.pop("chart", None)
+                src["keywords"] = [city_name, "city", "landmark", "urban", "travel", "architecture"]
+                src["test"] = f"A photo of {city_name}, highlighting city scenery and landmarks."
+                src["name"] = _title_from_content(src["test"])
+                src["summary"] = build_describe_image_summary(
+                    src["keywords"], src["test"], None
+                )
+                src["image"] = {"type": "photo", "pexels_query": query}
+            else:
+                src.pop("image", None)
         if "audio_path" in src:
             stem = src.get("name", str(next_num))
             src["audio_path"] = f"{audio_prefix}/{stem}.mp3"
@@ -1110,14 +1257,6 @@ def _generate_generic_skill_records(
             src["image_url"] = ""
         if "isReal" in src:
             src["isReal"] = False
-
-        # Mutate key text-bearing fields to avoid content duplicates.
-        for field in ("text", "description", "topic", "title", "answer", "summary"):
-            if isinstance(src.get(field), str) and src[field].strip():
-                src[field] = _mutate_text_field(src[field], next_num)
-                # Keep answer aligned when source skills expect exact repetition.
-                if field == "text" and "answer" in src and isinstance(src.get("answer"), str):
-                    src["answer"] = src[field]
 
         for fk, fv in DEFAULT_DOC_FLAGS.items():
             if fk not in src:
